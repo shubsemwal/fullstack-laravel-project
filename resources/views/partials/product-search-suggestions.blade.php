@@ -1,0 +1,14 @@
+@if ($products->isEmpty())
+    <div class="text-muted px-3 py-2">No results found.</div>
+@else
+    @foreach($products as $product)
+        <div class="search-item">
+            <a href="{{ route('products.details', $product->slug) }}" class="d-flex align-items-center gap-3 px-2 text-decoration-none text-dark">
+                <img src="{{ asset('storage/'. $product->image_url) }}" alt="{{ $product->name }}" width="60" height="60" class="rounded object-fit-cover" style="flex-shrink: 0;">
+                <div class="flex-grow-1">
+                    <div class="fw-semibold">{{ Str::limit($product->name, 50) }}</div>
+                </div>
+            </a>
+        </div>
+    @endforeach
+@endif
