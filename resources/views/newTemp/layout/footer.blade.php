@@ -23,7 +23,7 @@
         <div class="container">
             <div class="row justify-content-between">
                 <div class="col-lg-3 col-sm-6  ftr-brand-pp">
-                    <a class="navbar-brand mt30 mb25" href="#"> <img src="{{ asset('newTemp/images/logo.png') }}" alt="Logo" width="100" /></a>
+                    <a class="navbar-brand mt30 mb25" href="#"> <img src="{{ asset('images/t_and_a.png') }}" alt="Logo" width="100" /></a>
                     <p>News letter dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt. Enter your email</p>
                     <a href="#" class="btn-main bg-btn3 lnk mt20">Company Brochure <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>

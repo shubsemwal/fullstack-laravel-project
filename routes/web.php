@@ -11,7 +11,11 @@ use App\Http\Controllers\CertificateController;
 use Illuminate\Support\Facades\Cookie;
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
-Route::get('/about', function () { return view('newTemp/pages/about'); })->name('about');
+Route::get('/about', [HomeController::class, 'about'])->name('about');
+Route::get('/services', [HomeController::class, 'services'])->name('services');
+Route::get('/career', [HomeController::class, 'career'])->name('career');
+Route::get('/team', [HomeController::class, 'team'])->name('team');
+Route::get('/contact', [HomeController::class, 'contact'])->name('contact');
 
 
 // Route::get('/contact', function () { return view('contact'); })->name('contact');

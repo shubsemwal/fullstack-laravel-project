@@ -1,18 +1,18 @@
-<header class="header-pr nav-bg-b main-header navfix fixed-top menu-dark">
+<header class="header-pr nav-bg-b main-header navfix fixed-top menu-dark dark-color-nav">
 	<div class="container-fluid m-pad">
 		<div class="menu-header">
-			<div class="dsk-logo"><a class="nav-brand" href="index-2.html">
-					<img src="{{ asset('images/t_and_a_dark.png') }}" width="120" alt="Logo" class="mega-white-logo" />
-					<img src="{{ asset('images/t_and_a.png') }}" width="120" alt="Logo" class="mega-darks-logo" />
+			<div class="dsk-logo"><a class="nav-brand" href="{{ route('home') }}">
+					<img src="{{ asset('images/t_and_a_dark.png') }}"  alt="Logo" class="mega-white-logo" />
+					<img src="{{ asset('images/t_and_a.png') }}" alt="Logo" class="mega-darks-logo" />
 				</a></div>
 			<div class="custom-nav" role="navigation">
 				<ul class="nav-list onepge">
-					<li><a href="#home" class="menu-links">Home</a></li>
+					<li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
 					<li><a href="{{ route('about') }}" class="menu-links">About</a></li>
-					<li><a href="#services" class="menu-links">Services</a></li>
-					<li><a href="#work" class="menu-links">Work</a></li>
-					<li><a href="#clients" class="menu-links">Clients</a></li>
-					<li><a href="#review" class="menu-links">Review</a></li>
+					<li><a href="{{ route('services') }}" class="menu-links">Services</a></li>
+					<li><a href="{{ route('career') }}" class="menu-links">Career</a></li>
+					<li><a href="{{ route('team') }}" class="menu-links">Team</a></li>
+					<li><a href="{{ route('contact')}}" class="menu-links">Contact</a></li>
 					<li><a href="get-quote.html" class="btn-br bg-btn5 btshad-b2 lnk" data-bs-toggle="modal"
 							data-bs-target="#menu-popup">Request A Quote <span class="circle"></span></a> </li>
 				</ul>
