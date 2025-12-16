@@ -59,7 +59,7 @@
                                 <i class="fas fa-envelope"></i>
                             </div>
                             <div class="text pl-4">
-                                <p><span>Email:</span> <a href="mailto:info@niwax.com">info@niwax.com</a></p>
+                                <p><span>Email:</span> <a href="mailto:info@tandaitsolutions.com">info@tandaitsolutions.com</a></p>
                             </div>
                         </div>
                         <div class="dbox d-flex align-items-start">
@@ -67,7 +67,7 @@
                                 <i class="fa fa-globe"></i>
                             </div>
                             <div class="text pl-4">
-                                <p><span>Website</span> <a href="#">www.niwax.com</a></p>
+                                <p><span>Website</span> <a href="#">www.tandaitsolutions.com</a></p>
                             </div>
                         </div>
                     </div>

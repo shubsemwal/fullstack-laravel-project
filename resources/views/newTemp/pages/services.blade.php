@@ -95,7 +95,6 @@
     <div class="container">
         <ul class="h-scroll tech-icons">
             <li><a href="#"><img src="{{ asset('newTemp/images/icons/stack-icon1.png') }}" alt="icon"></a></li>
-            <li><a href="#"><img src="{{ asset('newTemp/images/icons/stack-icon1.png') }}" alt="icon"></a></li>
             <li><a href="#"><img src="{{ asset('newTemp/images/icons/stack-icon3.png') }}" alt="icon"></a></li>
             <li><a href="#"><img src="{{ asset('newTemp/images/icons/stack-icon4.png') }}" alt="icon"></a></li>
             <li><a href="#"><img src="{{ asset('newTemp/images/icons/stack-icon5.png') }}" alt="icon"></a></li>
@@ -249,7 +248,7 @@
             <div class="col-lg-8">
                 <div class="common-heading ptag">
                     <span>We Deliver Our Best</span>
-                    <h2>Why Choose Niwax</h2>
+                    <h2>Why Choose T&A IT SOLUTIONS</h2>
                     <p class="mb30">Donec metus lorem, vulputate at sapien sit amet, auctor iaculis lorem. In vel hendrerit nisi. Vestibulum eget risus velit.</p>
                 </div>
             </div>

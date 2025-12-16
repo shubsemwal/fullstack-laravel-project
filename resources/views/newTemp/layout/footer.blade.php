@@ -55,7 +55,7 @@
                         <li><a href="javascript:void(0)">License & Copyright</a></li>
                     </ul>
                 </div>
-                <div class="col-lg-4 col-sm-6 footer-blog-">
+                {{-- <div class="col-lg-4 col-sm-6 footer-blog-">
                     <h5>Latest Blogs</h5>
                     <div class="single-blog-">
                         <div class="post-thumb"><a href="#"><img src="{{ asset('newTemp/img/blog-small.jpg') }}" alt="blog"></a></div>
@@ -71,7 +71,7 @@
                             <h4 class="title"><a href="https://separateweb.com/">We Provide you Best &amp; Creative Consulting Service</a></h4>
                         </div>
                     </div>
-                </div>
+                </div> --}}
             </div>
         </div>
     </div>
@@ -98,7 +98,7 @@
             <div class="container">
                 <div class="row">
                     <div class="col-lg-12">
-                        <div class="footer-social-media-icons">
+                        {{-- <div class="footer-social-media-icons">
                             <a href="javascript:void(0)" target="blank"><i class="fab fa-facebook"></i></a>
                             <a href="javascript:void(0)" target="blank"><i class="fab fa-twitter"></i></a>
                             <a href="javascript:void(0)" target="blank"><i class="fab fa-instagram"></i></a>
@@ -108,9 +108,9 @@
                             <a href="javascript:void(0)" target="blank"><i class="fab fa-vimeo-v"></i></a>
                             <a href="javascript:void(0)" target="blank"><i class="fab fa-dribbble"></i></a>
                             <a href="javascript:void(0)" target="blank"><i class="fab fa-behance"></i></a>
-                        </div>
+                        </div> --}}
                         <div class="footer-">
-                            <p>© 2020-2022. All Rights Reserved By <a href="https://themeforest.net/user/rajesh-doot/portfolio" target="blank">Rajesh Doot</a></p>
+                            <p>© 2025-2026. All Rights Reserved By T&A IT SOLUTIONS</p>
                         </div>
                     </div>
                 </div>

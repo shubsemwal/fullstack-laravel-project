@@ -33,7 +33,7 @@
     <div class="row justify-content-between">
         <div class="col-lg-6">
             <div class="common-heading text-l">
-                <h2 class="mb20">Career and Culture at Niwax</h2>
+                <h2 class="mb20">Career and Culture at T&A IT SOLUTIONS</h2>
                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.  Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
                 <a href="#jobs" class="btn-main bg-btn2 lnk mt30"> View Opening <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
@@ -54,8 +54,8 @@
     <div class="row justify-content-center">
         <div class="col-lg-8">
             <div class="common-heading ptag">
-                <span>Welcome to Niwax</span>
-                <h2>Perks To Work With Niwax</h2>
+                <span>Welcome to T&A IT SOLUTIONS</span>
+                <h2>Perks To Work With T&A IT SOLUTIONS</h2>
                 <p class="mb30">Donec metus lorem, vulputate at sapien sit amet, auctor iaculis lorem. In vel hendrerit nisi. Vestibulum eget risus velit.</p>
             </div>
         </div>

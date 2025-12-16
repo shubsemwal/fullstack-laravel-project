@@ -11,7 +11,7 @@
             <div class="col-lg-6 v-center">
                 <div class="hero-heading-sec2 niwax" data-rellax-speed="3">
                     <h1 class="wow fadeIn" data-wow-delay="0.2s">Top Rated Mobile App Development Company</h1>
-                    <p class="wow fadeIn" data-wow-delay="0.4s">Niwax is one of the most creative and experienced mobile app development companies in India.</p>
+                    <p class="wow fadeIn" data-wow-delay="0.4s">T&A IT SOLUTIONS is one of the most creative and experienced mobile app development companies in India.</p>
                     <div class="content-sec  d-flex mt30 v-center text-w wow fadeIn" data-wow-delay="0.6s">
                         <div class="mr25"><a href="#" class="btn-main bg-btn4 lnk">GET STARTED<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a></div>
                         <div class="video-intro-pp v-center"><a class="video-link play-video" href="https://www.youtube.com/watch?v=SZEflIVnhH8?autoplay=1&amp;rel=0"><span class="triangle-play"></span></a></div>
@@ -20,16 +20,16 @@
                     <div class="awrd-sec text-w mt40 wow fadeIn" data-wow-delay="0.8s">
                         <h5>Our Achievements</h5>
                         <div class="bages-slider owl-carousel mt20">
-                            <div class="img-badge-"><a href="#"> <img src="{{ asset('newTemp/images/icons/badge1.png') }}" alt="niwax mobile app development company" class="img100w"></a> </div>
-                            <div class="img-badge-"><a href="#"> <img src="{{ asset('newTemp/images/icons/badge2.png') }}" alt="niwax mobile app development company" class="img100w"></a> </div>
-                            <div class="img-badge-"><a href="#"> <img src="{{ asset('newTemp/images/icons/badge3.png') }}" alt="niwax mobile app development company" class="img100w"></a> </div>
-                            <div class="img-badge-"><a href="#"> <img src="{{ asset('newTemp/images/icons/badge4.png') }}" alt="niwax mobile app development company" class="img100w"></a> </div>
+                            <div class="img-badge-"><a href="#"> <img src="{{ asset('newTemp/images/icons/badge1.png') }}" alt="T&A IT SOLUTIONS mobile app development company" class="img100w"></a> </div>
+                            <div class="img-badge-"><a href="#"> <img src="{{ asset('newTemp/images/icons/badge2.png') }}" alt="T&A IT SOLUTIONS mobile app development company" class="img100w"></a> </div>
+                            <div class="img-badge-"><a href="#"> <img src="{{ asset('newTemp/images/icons/badge3.png') }}" alt="T&A IT SOLUTIONS mobile app development company" class="img100w"></a> </div>
+                            <div class="img-badge-"><a href="#"> <img src="{{ asset('newTemp/images/icons/badge4.png') }}" alt="T&A IT SOLUTIONS mobile app development company" class="img100w"></a> </div>
                         </div>
                     </div>
                 </div>
             </div>
             <div class="col-lg-6 v-center">
-                <div class="app-hero-bnr wow fadeIn" data-wow-delay="0.4s"> <img src="{{ asset('newTemp/images/hero/mobile_hero_banner.png') }}" alt="niwax mobile app development company" class="img-fluid"> </div>
+                <div class="app-hero-bnr wow fadeIn" data-wow-delay="0.4s"> <img src="{{ asset('newTemp/images/hero/mobile_hero_banner.png') }}" alt="T&A IT SOLUTIONS mobile app development company" class="img-fluid"> </div>
             </div>
         </div>
     </div>
@@ -38,14 +38,14 @@
 <div class="weworkfor pt20 pb20 dark-bg2">
     <div class="container">
         <div class="logo-weworkfor owl-carousel">
-            <div class="items"><img src="{{ asset('newTemp/images/client/clients-1.png') }}" alt="niwax html template" class="img100w"></div>
-            <div class="items"><img src="{{ asset('newTemp/images/client/clients-2.png') }}" alt="niwax html template" class="img100w"></div>
-            <div class="items"><img src="{{ asset('newTemp/images/client/clients-3.png') }}" alt="niwax html template" class="img100w"></div>
-            <div class="items"><img src="{{ asset('newTemp/images/client/clients-4.png') }}" alt="niwax html template" class="img100w"></div>
-            <div class="items"><img src="{{ asset('newTemp/images/client/clients-5.png') }}" alt="niwax html template" class="img100w"></div>
-            <div class="items"><img src="{{ asset('newTemp/images/client/clients-6.png') }}" alt="niwax html template" class="img100w"></div>
-            <div class="items"><img src="{{ asset('newTemp/images/client/clients-7.png') }}" alt="niwax html template" class="img100w"></div>
-            <div class="items"><img src="{{ asset('newTemp/images/client/clients-8.png') }}" alt="niwax html template" class="img100w"></div>
+            <div class="items"><img src="{{ asset('newTemp/images/client/clients-1.png') }}" alt="T&A IT SOLUTIONS html template" class="img100w"></div>
+            <div class="items"><img src="{{ asset('newTemp/images/client/clients-2.png') }}" alt="T&A IT SOLUTIONS html template" class="img100w"></div>
+            <div class="items"><img src="{{ asset('newTemp/images/client/clients-3.png') }}" alt="T&A IT SOLUTIONS html template" class="img100w"></div>
+            <div class="items"><img src="{{ asset('newTemp/images/client/clients-4.png') }}" alt="T&A IT SOLUTIONS html template" class="img100w"></div>
+            <div class="items"><img src="{{ asset('newTemp/images/client/clients-5.png') }}" alt="T&A IT SOLUTIONS html template" class="img100w"></div>
+            <div class="items"><img src="{{ asset('newTemp/images/client/clients-6.png') }}" alt="T&A IT SOLUTIONS html template" class="img100w"></div>
+            <div class="items"><img src="{{ asset('newTemp/images/client/clients-7.png') }}" alt="T&A IT SOLUTIONS html template" class="img100w"></div>
+            <div class="items"><img src="{{ asset('newTemp/images/client/clients-8.png') }}" alt="T&A IT SOLUTIONS html template" class="img100w"></div>
         </div>
     </div>
 </div>
@@ -55,7 +55,7 @@
         <div class="row">
             <div class="col-lg-6">
                 <div class="common-heading text-l">
-                    <h2 class="mb30"><span class="text-second text-bold">Niwax</span> Mobile App Development Company</h2>
+                    <h2 class="mb30"><span class="text-second text-bold">T&A IT SOLUTIONS</span> Mobile App Development Company</h2>
                     <p>Lorem Ipsum is text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
 
                     <p class="mt10">Lorem Ipsum is text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
@@ -70,42 +70,42 @@
                     <div class="row">
                         <div class="col-lg-4 col-md-6 col-sm-12 col-6">
                             <div class="funfct srcl1">
-                                <img src="{{ asset('newTemp/images/icons/startup.svg') }}" alt="niwax app development template">
+                                <img src="{{ asset('newTemp/images/icons/startup.svg') }}" alt="T&A IT SOLUTIONS app development template">
                                 <span class="services-cuntr counter">20</span><span class="services-cuntr">+</span>
                                 <p>Years Experience</p>
                             </div>
                         </div>
                         <div class="col-lg-4 col-md-6 col-sm-12 col-6">
                             <div class="funfct srcl2">
-                                <img src="{{ asset('newTemp/images/icons/team.svg') }}" alt="niwax app development template">
+                                <img src="{{ asset('newTemp/images/icons/team.svg') }}" alt="T&A IT SOLUTIONS app development template">
                                 <span class="services-cuntr counter">250</span><span class="services-cuntr">+</span>
                                 <p>Talented Squad</p>
                             </div>
                         </div>
                         <div class="col-lg-4 col-md-6 col-sm-12 col-6">
                             <div class="funfct srcl3">
-                                <img src="{{ asset('newTemp/images/icons/mobile.svg') }}" alt="niwax app development template">
+                                <img src="{{ asset('newTemp/images/icons/mobile.svg') }}" alt="T&A IT SOLUTIONS app development template">
                                 <span class="services-cuntr counter">1200</span><span class="services-cuntr">+</span>
                                 <p>Apps Developed</p>
                             </div>
                         </div>
                         <div class="col-lg-4 col-md-6 col-sm-12 col-6">
                             <div class="funfct srcl4">
-                                <img src="{{ asset('newTemp/images/icons/computers.svg') }}" alt="niwax app development template">
+                                <img src="{{ asset('newTemp/images/icons/computers.svg') }}" alt="T&A IT SOLUTIONS app development template">
                                 <span class="services-cuntr counter">100</span><span class="services-cuntr">%</span>
                                 <p>Projects Delivered</p>
                             </div>
                         </div>
                         <div class="col-lg-4 col-md-6 col-sm-12 col-6">
                             <div class="funfct srcl5">
-                                <img src="{{ asset('newTemp/images/icons/world.svg') }}" alt="niwax app development template">
+                                <img src="{{ asset('newTemp/images/icons/world.svg') }}" alt="T&A IT SOLUTIONS app development template">
                                 <span class="services-cuntr counter">120</span><span class="services-cuntr">+</span>
                                 <p>Countries Served</p>
                             </div>
                         </div>
                         <div class="col-lg-4 col-md-6 col-sm-12 col-6">
                             <div class="funfct srcl1">
-                                <img src="{{ asset('newTemp/images/icons/deal.svg') }}" alt="niwax app development template">
+                                <img src="{{ asset('newTemp/images/icons/deal.svg') }}" alt="T&A IT SOLUTIONS app development template">
                                 <span class="services-cuntr counter">100</span><span class="services-cuntr">%</span>
                                 <p>Client Satisfaction</p>
                             </div>
@@ -201,7 +201,7 @@
             <div class="col-lg-6">
                 <div class="common-heading text-l">
                     <span>Why Choose Us</span>
-                    <h2 class="mb20">Why The Niwax <span class="text-second text-bold">Ranked Top</span> Among The Leading Web & App Development Companies</h2>
+                    <h2 class="mb20">Why The T&A IT SOLUTIONS <span class="text-second text-bold">Ranked Top</span> Among The Leading Web & App Development Companies</h2>
                     <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
                     <div class="itm-media-object mt40 tilt-3d">
                         <div class="media">
@@ -517,13 +517,32 @@
     </div>
 </section>
 <!--End  work-category-->
+<!--Start CTA-->
+<section class="app-cta pad-tb">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="common-heading text-w">
+                    <span>Let's work together</span>
+                    <h2>We Love to Listen to Your Requirements</h2>
+                    <a href="#" class="btn-main bg-btn4 lnk">GET STARTED<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
+                    <p class="cta-call">Or call us now <a href="tel:+1234567890"><i class="fas fa-phone-alt"></i> (123) 456 7890</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="shape shape-c1"></div>
+    <div class="shape shape-c2"></div>
+    <div class="shape shape-c3"></div>
+</section>
+<!--End CTA-->
 <!--Start Testinomial-->
 <section class="testinomial-section-app bg-none pad-tb" id="review">
     <div class="container">
         <div class="row">
             <div class="col-lg-5">
                 <div class="common-heading text-l">
-                    <span>What our clients say about Niwax.</span>
+                    <span>What our clients say about T&A IT SOLUTIONS.</span>
                     <h2>Over 1200+ Satisfied Clients and Growing</h2>
                 </div>
                 <div class="review-title-ref mt40">
@@ -577,27 +596,9 @@
     </div>
 </section>
 <!--End Testinomial-->
-<!--Start CTA-->
-<section class="app-cta pad-tb">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-8">
-                <div class="common-heading text-w">
-                    <span>Let's work together</span>
-                    <h2>We Love to Listen to Your Requirements</h2>
-                    <a href="#" class="btn-main bg-btn4 lnk">GET STARTED<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
-                    <p class="cta-call">Or call us now <a href="tel:+1234567890"><i class="fas fa-phone-alt"></i> (123) 456 7890</a></p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="shape shape-c1"></div>
-    <div class="shape shape-c2"></div>
-    <div class="shape shape-c3"></div>
-</section>
-<!--End CTA-->
+
 <!--Start Location-->
-<section class="our-office pad-tb">
+{{-- <section class="our-office pad-tb">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-8">
@@ -661,7 +662,7 @@
             </div>
         </div>
     </div>
-</section>
+</section> --}}
 <!--End Location-->
 
 @endsection
