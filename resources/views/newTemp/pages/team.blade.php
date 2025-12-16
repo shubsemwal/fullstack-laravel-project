@@ -8,21 +8,15 @@
   <section class="breadcrumb-area banner-4">
       <div class="text-block">
           <div class="container">
-              <div class="row">
-                  <div class="col-lg-12 v-center">
-                      <div class="bread-inner">
-                          <div class="bread-menu text-light">
-                              <ul>
-                                  <li><a class="text-light" href="{{ route('home') }}">Home</a></li>
-                                  <li><a class="text-light" href="#">Team</a></li>
-                              </ul>
-                          </div>
-                          <div class="bread-title">
-                              <h2 class="text-light">Our Leaders</h2>
-                          </div>
-                      </div>
-                  </div>
-              </div>
+               <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <div class="bread-titlev2">
+                    <h1 class="wow fadeInUp text-light" data-wow-delay=".2s">The minds shaping our digital solutions</h1>
+                    <p class="mt20 wow fadeInUp text-light" data-wow-delay=".4s">Our team is always ready for any challenge</p>
+                    <a href="{{ route('contact') }}" class="btn-main bg-btn2 lnk mt20 wow zoomInDown" data-wow-delay=".6s">Get Quote <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
+                </div>
+            </div>
+        </div>
           </div>
       </div>
   </section>

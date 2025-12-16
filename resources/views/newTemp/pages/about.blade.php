@@ -8,35 +8,15 @@
     <section class="breadcrumb-area text-l banner-1">
         <div class="text-block">
             <div class="container">
-                <div class="row">
-                    <div class="col-lg-5 v-center">
-                        <div class="bread-inner">
-                            <div class="bread-menu text-light">
-                                <ul>
-                                    <li><a class="text-light" href="{{ route('home') }}">Home</a></li>
-                                    <li><a class="text-light" href="#">About Us</a></li>
-                                </ul>
-                            </div>
-                            <div class="bread-title">
-                                <h2 class="text-light">About T&A IT SOLUTIONS Company</h2>
-                                <p class="pt20 text-light">Lorem Ipsum is simply dummy text of the printing and typesetting
-                                    industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
-                                    when an unknown printer took a galley of type and scrambled it to make a type specimen
-                                    book. </p>
-                                <a href="#" class="btn-main bg-btn lnk mt30">Contact Us <i
-                                        class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-7 v-center">
-                        <div class="img-design h-scl-">
-                            <div class="imgac "> <img src="{{ asset('newTemp/images/banner/office-view-2.jpg') }}"
-                                    alt="creative agnecy html template" class="ag-dg1 img-fluid h-scl-base"></div>
-                            <div class="imgac h-scl-base"><img src="{{ asset('newTemp/images/banner/office-view-1.jpg') }}"
-                                    alt="creative agnecy html template" class="ag-dg2 img-fluid "></div>
-                        </div>
-                    </div>
+             <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <div class="bread-titlev2">
+                    <h1 class="wow fadeInUp text-light" data-wow-delay=".2s">Build your future with a growing team</h1>
+                    <p class="mt20 wow fadeInUp text-light" data-wow-delay=".4s">From startup to enterprise, seamless design guaranteed</p>
+                    <a href="{{ route('contact') }}" class="btn-main bg-btn2 lnk mt20 wow zoomInDown" data-wow-delay=".6s">Get Quote <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>
+            </div>
+        </div>
             </div>
         </div>
     </section>
@@ -362,105 +342,7 @@
         </div>
     </section>
     <!--End timeline-->
-    <!--Start Team-->
-    <section class="dg-testinomial-section bg-gradient5 dark-bg4  pb80 pt80">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="common-heading">
-                        <h2 class="mb20">Meet our Team</h2>
-                        <p class="mb30">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
-                            Ipsum is simply dummy text of the printing and typesetting industry.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="single-slide owl-carousel mt60">
-                <div class="row justify-content-center">
-                    <div class="col-lg-4 col-md-4">
-                        <div class="image-block upset h-scl-">
-                            <div class="image-div h-scl-base"><img
-                                    src="{{ asset('newTemp/images/team/team-single.jpg') }}" alt="team"
-                                    class="img-fluid" /></div>
-                        </div>
-                    </div>
-                    <div class="col-lg-5 col-md-5">
-                        <div class="full-image-card mt0">
-                            <div class="info-text-block">
-                                <h3><a href="#">Anna Rexia</a></h3>
-                                <p>Company CTO</p>
-                                <div class="social-media-profile">
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-facebook"></i></a>
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-twitter"></i></a>
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-instagram"></i></a>
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-linkedin"></i></a>
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-dribbble"></i></a>
-                                </div>
-                            </div>
-                            <div class="otherinfo">
-                                <p>"Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
-                                    has been the industry's standard dummy text ever since the 1500s.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="row justify-content-center">
-                    <div class="col-lg-4 col-md-4">
-                        <div class="image-block upset">
-                            <div class="image-div"><a href="#"><img
-                                        src="{{ asset('newTemp/images/team/team-single.jpg') }}" alt="team"
-                                        class="img-fluid" /></a></div>
-                        </div>
-                    </div>
-                    <div class="col-lg-5 col-md-5">
-                        <div class="full-image-card mt0">
-                            <div class="info-text-block">
-                                <h3><a href="#">Anna Rexia</a></h3>
-                                <p>Company CTO</p>
-                                <div class="social-media-profile">
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-facebook"></i></a>
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-twitter"></i></a>
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-instagram"></i></a>
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-linkedin"></i></a>
-                                    <a href="javascript:void(0)" target="blank"><i class="fab fa-dribbble"></i></a>
-                                </div>
-                            </div>
-                            <div class="otherinfo">
-                                <p>"Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
-                                    has been the industry's standard dummy text ever since the 1500s.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row justify-content-center mt60">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-lg-5 mt30 h-scl-">
-                            <div class="img-ca2set h-scl-base"><img
-                                    src="{{ asset('newTemp/images/about/office-1.jpg') }}" alt="companyname"
-                                    class="img-fluid w-100"></div>
-                        </div>
-                        <div class="col-lg-7 mt30 h-scl-">
-                            <div class="img-ca2set h-scl-base"><img
-                                    src="{{ asset('newTemp/images/about/office-2.jpg') }}" alt="companyname"
-                                    class="img-fluid w-100"></div>
-                        </div>
-                        <div class="col-lg-7 mt30 h-scl-">
-                            <div class="img-ca2set h-scl-base"><img
-                                    src="{{ asset('newTemp/images/about/office-3.jpg') }}" alt="companyname"
-                                    class="img-fluid w-100"></div>
-                        </div>
-                        <div class="col-lg-5 mt30 h-scl-">
-                            <div class="img-ca2set h-scl-base"><img
-                                    src="{{ asset('newTemp/images/about/office-4.jpg') }}" alt="companyname"
-                                    class="img-fluid w-100"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!--End Team-->
+   
     <!--Start Location-->
     <section class="our-office pad-tb">
         <div class="container">

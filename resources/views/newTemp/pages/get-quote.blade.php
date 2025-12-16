@@ -8,21 +8,16 @@
     <section class="breadcrumb-area banner-6">
         <div class="text-block">
             <div class="container">
-                <div class="row">
-                    <div class="col-lg-12 v-center">
-                        <div class="bread-inner">
-                            <div class="bread-menu wow fadeInUp text-light" data-wow-delay=".2s">
-                                <ul>
-                                    <li><a class="text-light" href="{{ route('home') }}">Home</a></li>
-                                    <li><a class="text-light" href="#">Contact</a></li>
-                                </ul>
-                            </div>
-                            <div class="bread-title wow fadeInUp" data-wow-delay=".5s">
-                                <h2 class="text-light">Contact</h2>
-                            </div>
-                        </div>
-                    </div>
+              <div class="container">
+               <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <div class="bread-titlev2">
+                    <h1 class="wow fadeInUp text-light" data-wow-delay=".2s">Connect with us for smart solutions</h1>
+                    <p class="mt20 wow fadeInUp text-light" data-wow-delay=".4s">We value every message and respond quickly.</p>
+                    <a href="{{ route('contact') }}" class="btn-main bg-btn2 lnk mt20 wow zoomInDown" data-wow-delay=".6s">Get Quote <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>
+            </div>
+        </div>   
             </div>
         </div>
     </section>

@@ -5,12 +5,11 @@
 
 <head>
     <meta charset="utf-8" />
-    <title>@yield('title', 'COFE Solutions')</title>
+    <title>@yield('title', 'T&A IT Solutions')</title>
     {{-- <meta name="description" content="Creative Agency, Marketing Agency Template">
     <meta name="keywords" content="Creative Agency, Marketing Agency">
     <meta name="author" content="rajesh-doot"> --}}
-    <meta name="description"
-    content="{{ $metaDescription ?? 'COFE Solutions - Your partner in OEM and ODM services for networking devices, security systems, and solar-powered solutions.' }}">
+    <meta name="description">
     <meta name="keywords"
         content="{{ $metaKeywords ?? 'Cofe Solution, Camera, CCtv Camera, Camera manufacturers India, OEM ODM manufacturers India, Wi-Fi router OEM ODM services, CCTV ODM manufacturer India, modem OEM India, UPS OEM ODM services, OEM router manufacturers in Delhi, ODM for security devices India, networking product customization India, original equipment manufacturer for internet devices, customized surveillance systems India' }}">
     <meta name="author" content="Awaiken">
@@ -36,7 +35,7 @@
 
 <body>
     <!--Start Preloader -->
-    @extends('newTemp.layout.loder')
+   
     <!--End Preloader -->
 
     <!--Start header -->

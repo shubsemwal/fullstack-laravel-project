@@ -2337,7 +2337,7 @@ footer.ftshap:before {
 
 .breadcrumb-area {
     padding: 150px 0 90px;
-    position: relative
+    position: relative;
 }
 
 .breadcrumb-areav2 {
@@ -2376,9 +2376,9 @@ footer.ftshap:before {
 }
 
 .breadcrumb-area:after {
-    background: url(../images/banner/banner-shap-2.png) center right no-repeat;
-    z-index: 1;
-    background-size: contain
+    background: url(../images/banner/6.jpg) center right no-repeat;
+    z-index: -1;
+    background-size: contain;
 }
 
 .breadcrumb-area ul li {
@@ -2406,6 +2406,7 @@ footer.ftshap:before {
 
 .text-block {
     position: relative;
+    height: 276px;
     z-index: 55
 }
 
@@ -2442,7 +2443,7 @@ footer.ftshap:before {
 }
 
 .banner-4 {
-    background: url(../images/banner/2.jpg) center center no-repeat;
+    background: url(../images/banner/6.jpg) center center no-repeat;
     background-size: cover
 }
 
@@ -2665,7 +2666,9 @@ footer.ftshap:before {
 
 .banner-2 {
     background: url(../images/banner/6.jpg) center center no-repeat;
-    background-size: cover
+    background-size: cover;
+        height: 100%;
+    width: 100%;
 }
 
 .service .common-heading h2 {
@@ -3303,7 +3306,7 @@ footer.ftshap:before {
 }
 
 .banner-6 {
-    background: url(../images/banner/4.jpg) center center no-repeat;
+    background: url(../images/banner/6.jpg) center center no-repeat;
     background-size: cover
 }
 
