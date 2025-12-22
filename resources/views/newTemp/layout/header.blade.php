@@ -1,21 +1,21 @@
 <header class="header-pr nav-bg-b main-header navfix fixed-top menu-dark dark-color-nav">
-	<div class="container-fluid m-pad">
-		<div class="menu-header">
-			<div class="dsk-logo"><a class="nav-brand" href="{{ route('home') }}">
-					<img src="{{ asset('images/t_and_a_dark.png') }}"  alt="Logo" class="mega-white-logo" />
-					<img src="{{ asset('images/t_and_a.png') }}" alt="Logo" class="mega-darks-logo" />
-				</a></div>
-			<div class="custom-nav" role="navigation">
-				<ul class="nav-list onepge">
-					<li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
-					<li><a href="{{ route('about') }}" class="menu-links">About</a></li>
-					<li><a href="{{ route('services') }}" class="menu-links">Services</a></li>
-					<li><a href="{{ route('career') }}" class="menu-links">Career</a></li>
-					<li><a href="{{ route('team') }}" class="menu-links">Team</a></li>
-					<li><a href="{{ route('contact')}}" class="menu-links">Contact</a></li>
-				</ul>
-			</div>
-			{{-- <div class="mobile-menu2">
+    <div class="container-fluid m-pad">
+        <div class="menu-header">
+            <div class="dsk-logo"><a class="nav-brand" href="{{ route('home') }}">
+                    <img src="{{ asset('images/t_and_a_dark.png') }}" alt="Logo" class="mega-white-logo" />
+                    <img src="{{ asset('images/t_and_a.png') }}" alt="Logo" class="mega-darks-logo" />
+                </a></div>
+            <div class="custom-nav" role="navigation">
+                <ul class="nav-list onepge">
+                    <li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
+                    <li><a href="{{ route('about') }}" class="menu-links">About</a></li>
+                    <li><a href="{{ route('services') }}" class="menu-links">Services</a></li>
+                    <li><a href="{{ route('career') }}" class="menu-links">Career</a></li>
+                    <li><a href="{{ route('team') }}" class="menu-links">Team</a></li>
+                    <li><a href="{{ route('contact') }}" class="menu-links">Contact</a></li>
+                </ul>
+            </div>
+            {{-- <div class="mobile-menu2">
 				<ul class="mob-nav2">
 					<li class="navm-">
 						<a class="toggle" href="#" id="menuToggle">
@@ -24,13 +24,13 @@
 					</li>
 				</ul>
 			</div> --}}
-		</div>
-		<!--Mobile Menu-->
-		<!-- Navigation Overlay -->
-		{{-- <div class="nav-overlay" id="navOverlay"></div> --}}
+        </div>
+        <!--Mobile Menu-->
+        <!-- Navigation Overlay -->
+        {{-- <div class="nav-overlay" id="navOverlay"></div> --}}
 
-		<!-- Main Navigation -->
-		{{-- <nav id="main-nav">
+        <!-- Main Navigation -->
+        {{-- <nav id="main-nav">
 			<ul class="first-nav">
 				<li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
 				<li><a href="{{ route('about') }}" class="menu-links">About</a></li>
@@ -68,7 +68,7 @@
 			</ul>
 		</nav> --}}
 
-		{{-- <nav id="main-nav">
+        {{-- <nav id="main-nav">
 			<ul class="first-nav">
 				<li><a href="#home" class="menu-links">Home</a></li>
 				<li><a href="#about" class="menu-links">About</a></li>
@@ -109,100 +109,104 @@
 				</li>
 			</ul>
 		</nav> --}}
-	</div>
+    </div>
 </header>
 
 <!--Mobile contact-->
 <div class="popup-modal1">
-	<div class="modal" id="menu-popup">
-		<div class="modal-dialog">
-			<div class="modal-content">
-				<div class="modal-header">
-					<div class="common-heading">
-						<h4 class="mt0 mb0">Write a Message</h4>
-					</div>
-					<button type="button" class="closes" data-bs-dismiss="modal">&times;</button>
-				</div>
-				<!-- Modal body -->
-				<div class="modal-body">
-					<div class="form-block fdgn2 mt10 mb10">
-						<form action="#" method="post" name="feedback-form">
-							<div class="fieldsets row">
-								<div class="col-md-12"><input type="text" placeholder="Full Name" name="name"></div>
-								<div class="col-md-12"><input type="email" placeholder="Email Address" name="email">
-								</div>
-								<div class="col-md-12"><input type="number" placeholder="Contact Number" name="phone">
-								</div>
-								<div class="col-md-12"><input type="text" placeholder="Subject" name="subject"></div>
-								<div class="col-md-12"><textarea placeholder="Message" name="message"></textarea></div>
-							</div>
-							<div class="fieldsets mt20 pb20">
-								<button type="submit" name="submit" class="lnk btn-main bg-btn"
-									data-bs-dismiss="modal">Submit <i class="fas fa-chevron-right fa-icon"></i><span
-										class="circle"></span></button>
-							</div>
-						</form>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+    <div class="modal" id="menu-popup">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div class="common-heading">
+                        <h4 class="mt0 mb0">Write a Message</h4>
+                    </div>
+                    <button type="button" class="closes" data-bs-dismiss="modal">&times;</button>
+                </div>
+                <!-- Modal body -->
+                <div class="modal-body">
+                    <div class="form-block fdgn2 mt10 mb10">
+                        <form action="#" method="post" name="feedback-form">
+                            <div class="fieldsets row">
+                                <div class="col-md-12"><input type="text" placeholder="Full Name" name="name">
+                                </div>
+                                <div class="col-md-12"><input type="email" placeholder="Email Address" name="email">
+                                </div>
+                                <div class="col-md-12"><input type="number" placeholder="Contact Number"
+                                        name="phone">
+                                </div>
+                                <div class="col-md-12"><input type="text" placeholder="Subject" name="subject"></div>
+                                <div class="col-md-12">
+                                    <textarea placeholder="Message" name="message"></textarea>
+                                </div>
+                            </div>
+                            <div class="fieldsets mt20 pb20">
+                                <button type="submit" name="submit" class="lnk btn-main bg-btn"
+                                    data-bs-dismiss="modal">Submit <i class="fas fa-chevron-right fa-icon"></i><span
+                                        class="circle"></span></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
 <!--Mobile contact-->
 
-   <script>
-        // Menu Toggle Functionality
-        const menuToggle = document.getElementById('menuToggle');
-        const mainNav = document.getElementById('main-nav');
-        const navOverlay = document.getElementById('navOverlay');
-        const menuLinks = document.querySelectorAll('.menu-links');
+{{-- <script>
+    // Menu Toggle Functionality
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('main-nav');
+    const navOverlay = document.getElementById('navOverlay');
+    const menuLinks = document.querySelectorAll('.menu-links');
 
-        // Toggle menu on button click
-        menuToggle.addEventListener('click', function(e) {
+    // Toggle menu on button click
+    menuToggle.addEventListener('click', function(e) {
+        e.preventDefault();
+        toggleMenu();
+    });
+
+    // Close menu when clicking overlay
+    navOverlay.addEventListener('click', function() {
+        toggleMenu();
+    });
+
+    // Close menu when clicking menu links
+    menuLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            toggleMenu();
+        });
+    });
+
+    // Toggle function
+    function toggleMenu() {
+        menuToggle.classList.toggle('active');
+        mainNav.classList.toggle('active');
+        navOverlay.classList.toggle('active');
+        document.body.style.overflow = mainNav.classList.contains('active') ? 'hidden' : '';
+    }
+
+    // Smooth scroll for anchor links
+    menuLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
             e.preventDefault();
-            toggleMenu();
-        });
+            const targetId = this.getAttribute('href');
+            const targetSection = document.querySelector(targetId);
 
-        // Close menu when clicking overlay
-        navOverlay.addEventListener('click', function() {
-            toggleMenu();
-        });
-
-        // Close menu when clicking menu links
-        menuLinks.forEach(link => {
-            link.addEventListener('click', function() {
-                toggleMenu();
-            });
-        });
-
-        // Toggle function
-        function toggleMenu() {
-            menuToggle.classList.toggle('active');
-            mainNav.classList.toggle('active');
-            navOverlay.classList.toggle('active');
-            document.body.style.overflow = mainNav.classList.contains('active') ? 'hidden' : '';
-        }
-
-        // Smooth scroll for anchor links
-        menuLinks.forEach(link => {
-            link.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetSection = document.querySelector(targetId);
-                
-                if (targetSection) {
-                    targetSection.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Close menu on ESC key
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && mainNav.classList.contains('active')) {
-                toggleMenu();
+            if (targetSection) {
+                targetSection.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
             }
         });
-    </script>
+    });
+
+    // Close menu on ESC key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && mainNav.classList.contains('active')) {
+            toggleMenu();
+        }
+    });
+</script> --}}

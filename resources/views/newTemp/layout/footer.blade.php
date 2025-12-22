@@ -24,7 +24,7 @@
             <div class="row justify-content-between">
                 <div class="col-lg-3 col-sm-6  ftr-brand-pp">
                     <a class="navbar-brand mt30 mb25" href="#"> <img src="{{ asset('images/t_and_a.png') }}" alt="Logo" width="100" /></a>
-                    <p>News letter dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt. Enter your email</p>
+                    <p>Stay ahead with weekly expert technology insights delivered straight to your inbox—enter your email to subscribe</p>
                     <a href="#" class="btn-main bg-btn3 lnk mt20">Company Brochure <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>
                 <div class="col-lg-3 col-sm-6">
@@ -80,7 +80,8 @@
             <div class="row">
                 <div class="col-lg-4 v-center">
                     <h5 class="mb10">Top App Development Companies</h5>
-                    <p>News letter dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt. Enter your email</p>
+                    <p>T&A IT Solutions stands among top development companies by consistently delivering reliable, scalable, and high-performance digital solutions. Our expert team combines technical excellence with a deep understanding of business needs to build products that drive real results.
+                         With a strong focus on quality, transparency, and client satisfaction, we help businesses grow with confidence.</p>
                 </div>
                 <div class="col-lg-8 v-center">
                     <ul class="footer-badges-">

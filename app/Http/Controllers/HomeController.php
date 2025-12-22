@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Team;
 
 class HomeController extends Controller
 {
@@ -27,8 +28,11 @@ class HomeController extends Controller
     }
 
     public function team()
-    {
-        return view('newTemp.pages.team');
+    { 
+         $teams = Team::with('members')->get();
+
+        // return view('newTemp.pages.team');
+         return view('newTemp.pages.team', compact('teams'));
     }
 
     public function contact()

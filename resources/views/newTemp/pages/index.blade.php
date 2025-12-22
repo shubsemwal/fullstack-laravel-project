@@ -10,12 +10,12 @@
         <div class="row">
             <div class="col-lg-6 v-center">
                 <div class="hero-heading-sec2 niwax" data-rellax-speed="3">
-                    <h1 class="wow fadeIn" data-wow-delay="0.2s">Top Rated Mobile App Development Company</h1>
-                    <p class="wow fadeIn" data-wow-delay="0.4s">T&A IT SOLUTIONS is one of the most creative and experienced mobile app development companies in India.</p>
+                    <h1 class="wow fadeIn" data-wow-delay="0.2s">Engineering Digital Excellence. Accelerating Business Intelligence.</h1>
+                    <p class="wow fadeIn" data-wow-delay="0.4s"> T&A IT Solutions delivers next-generation IT solutions that empower organizations to innovate, scale, and lead in a digital-first economy.</p>
                     <div class="content-sec  d-flex mt30 v-center text-w wow fadeIn" data-wow-delay="0.6s">
-                        <div class="mr25"><a href="#" class="btn-main bg-btn4 lnk">GET STARTED<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a></div>
+                        <div class="mr25"><a href="#" class="btn-main bg-btn4 lnk">Start a Project <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a></div>
                         <div class="video-intro-pp v-center"><a class="video-link play-video" href="https://www.youtube.com/watch?v=SZEflIVnhH8?autoplay=1&amp;rel=0"><span class="triangle-play"></span></a></div>
-                        <div class="title-hero-oth v-center"><p>See live demo</p></div>
+                        <div class="title-hero-oth v-center"><p> Schedule a Strategy Call</p></div>
                     </div>
                     <div class="awrd-sec text-w mt40 wow fadeIn" data-wow-delay="0.8s">
                         <h5>Our Achievements</h5>
@@ -55,11 +55,8 @@
         <div class="row">
             <div class="col-lg-6">
                 <div class="common-heading text-l">
-                    <h2 class="mb30"><span class="text-second text-bold">T&A IT SOLUTIONS</span> Mobile App Development Company</h2>
-                    <p>Lorem Ipsum is text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
-
-                    <p class="mt10">Lorem Ipsum is text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
-                    <p class="mt10"> <span class="text-bold">Lorem Ipsumis simply dummy text of the printing and typesetting industry. Simply dummy text of the printing and typesetting industry. </span></p>
+                    <h2 class="mb30"><span class="text-second text-bold">Brand Statement</h2>
+                    <p class="mt10">T&A IT Solutions is a technology-driven IT services firm specializing in building intelligent, secure, and scalable digital ecosystems. We partner with ambitious businesses to architect software, platforms, and systems that enhance performance, drive automation, and unlock long-term value.</p>
                 </div>
                 <div class="cta-card mt40">							
                     <a href="#" class="btn-outline lnk">Request A Quote<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
@@ -124,8 +121,7 @@
         <div class="row justify-content-center">
             <div class="col-lg-6">
                 <div class="common-heading ptag">
-                    <span>Service</span>
-                    <h2>Our Services</h2>
+                    <h2>What We Deliver</h2>
                     <p class="mb30">We think big and have hands in all leading technology platforms to provide you wide array of services.</p>
                 </div>
             </div>
@@ -146,7 +142,8 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/tablet.svg') }}" alt="img"></div> </a></li>
                         </ul>
                     </div>
-                    <p class="mt20">Design and develop a creative website with our microscopic detailing and scrupulous strategies.</p>
+                    <p class="mt20">We build high-performance mobile applications tailored to your business goals. Our apps are secure, scalable
+                         and designed to deliver seamless user experiences across platforms.</p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>
                 </div>
             </div>
@@ -167,7 +164,7 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/wordpress.svg') }}" alt="img"></div></a></li>
                         </ul>
                     </div>
-                    <p class="mt20">Design and develop a creative website with our microscopic detailing and scrupulous strategies.</p>
+                    <p class="mt20">We create fast, responsive, and visually engaging websites that strengthen your online presence. Our solutions focus on performance, security, and long-term scalability.</p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>
                 </div>
             </div>
@@ -186,7 +183,9 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/woocommerce.svg') }}" alt="img"></div></a></li>
                         </ul>
                     </div>
-                    <p class="mt20">Design and develop a creative website with our microscopic detailing and scrupulous strategies.</p>
+                    <p class="mt20">We develop powerful ecommerce platforms that drive sales and improve customer journeys. Our solutions ensure secure payments, smooth navigation, and easy business management.
+                        
+                    </p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>
                 </div>
             </div>
@@ -200,29 +199,28 @@
         <div class="row">
             <div class="col-lg-6">
                 <div class="common-heading text-l">
-                    <span>Why Choose Us</span>
-                    <h2 class="mb20">Why The T&A IT SOLUTIONS <span class="text-second text-bold">Ranked Top</span> Among The Leading Web & App Development Companies</h2>
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+                    <h2 class="mb20 text-second text-bold">Why The T&A IT SOLUTIONS </h2>
+
                     <div class="itm-media-object mt40 tilt-3d">
                         <div class="media">
                             <div class="img-ab- base" data-tilt data-tilt-max="20" data-tilt-speed="1000"><img src="{{ asset('newTemp/images/icons/computers.svg') }}" alt="icon" class="layer"></div>
                             <div class="media-body">
-                                <h4>Streamlined Project Management</h4>
-                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc aliquet ligula nec leo elementum semper. Mauris aliquet egestas metus.</p>
+                                <h4>Architecture-first development approach</h4>
+                                <p>We design system architecture upfront using modular, microservices-based and API-driven patterns, ensuring high availability, scalability, maintainability, and seamless integration across distributed systems.</p>
                             </div>
                         </div>
                         <div class="media mt40">
                             <div class="img-ab- base" data-tilt data-tilt-max="20" data-tilt-speed="1000"><img src="{{ asset('newTemp/images/icons/worker.svg') }}" alt="icon" class="layer"></div>
                             <div class="media-body">
-                                <h4>A Dedicated Team of Experts</h4>
-                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc aliquet ligula nec leo elementum semper. Mauris aliquet egestas metus.</p>
+                                <h4>Agile, scalable, and future-proof solution</h4>
+                                <p> Our agile delivery model enables iterative development, continuous integration, and scalable deployments, allowing solutions to evolve with changing business requirements and technology advancements.</p>
                             </div>
                         </div>
                         <div class="media mt40">
                             <div class="img-ab- base" data-tilt data-tilt-max="20" data-tilt-speed="1000"> <img src="{{ asset('newTemp/images/icons/deal.svg') }}" alt="icon" class="layer"></div>
                             <div class="media-body">
-                                <h4>Completion of Project in Given Time</h4>
-                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc aliquet ligula nec leo elementum semper. Mauris aliquet egestas metus.</p>
+                                <h4>Industry-standard security & compliance</h4>
+                                <p>We implement secure coding practices, role-based access control, data encryption, vulnerability testing, and compliance-aligned frameworks to ensure data protection, system resilience, and regulatory adherence.</p>
                             </div>
                         </div>
                     </div>
@@ -230,10 +228,10 @@
             </div>
             <div class="col-lg-6">
                 <div  data-tilt data-tilt-max="5" data-tilt-speed="1000" class="single-image bg-shape-dez wow fadeIn" data-wow-duration="2s"><img src="{{ asset('newTemp/images/about/about-company.jpg') }}" alt="image" class="img-fluid"></div>
-                <p class="text-center mt30">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+                <p class="text-center mt30">We are innovating technology to drive business growth, streamline operations, and transform ideas into real, impactful digital solutions.</p>
                 <div class="cta-card mt60 text-center">
                     <h3 class="mb20">Let's Start a  <span class="text-second text-bold">New Project</span> Together</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc aliquet ligula nec leo elementum semper.</p>
+                    <p>Turn your ideas into robust, future-ready software with advanced technology and agile development.</p>
                     <a href="#" class="btn-outline lnk mt30">Request A Quote    <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>
             </div>
@@ -561,7 +559,8 @@
                     <div class="testimonial-card-a tcd owl-carousel">
                         <div class="testimonial-card">
                             <div class="tt-text">
-                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+                                <p>
+“Working with T&A IT Solutions was a great experience for us. From the initial discussion to final delivery, their team was responsive, transparent, and easy to work with. They took the time to understand our business needs and delivered exactly what we were looking for. The quality of work and ongoing support have been excellent, and we truly value them as a long-term technology partner.”</p>
                             </div>
                             <div class="client-thumbs mt30">
                                 <div class="media v-center upset">
@@ -576,7 +575,9 @@
                         </div>
                         <div class="testimonial-card">
                             <div class="tt-text">
-                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+                                <p>
+“Working with T&A IT Solutions was a great experience for us. From the initial discussion to final delivery, their team was responsive, transparent, and easy to work with. They took the time to understand our business needs and delivered exactly what we were looking for. The quality of work and ongoing support have been excellent, and we truly value them as a long-term technology partner.”
+</p>
                             </div>
                             <div class="client-thumbs mt30">
                                 <div class="media v-center upset">

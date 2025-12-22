@@ -5,18 +5,23 @@
 @section('content')
 
     <!--Breadcrumb Area-->
-    <section class="breadcrumb-area text-l banner-1">
+    <section class="breadcrumb-area banner-4 text-l banner-1">
         <div class="text-block">
             <div class="container">
-             <div class="row justify-content-center">
-            <div class="col-lg-7">
-                <div class="bread-titlev2">
-                    <h1 class="wow fadeInUp text-light" data-wow-delay=".2s">Build your future with a growing team</h1>
-                    <p class="mt20 wow fadeInUp text-light" data-wow-delay=".4s">From startup to enterprise, seamless design guaranteed</p>
-                    <a href="{{ route('contact') }}" class="btn-main bg-btn2 lnk mt20 wow zoomInDown" data-wow-delay=".6s">Get Quote <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
+                <div class="row justify-content-center">
+                    <div class="col-lg-7">
+                        <div class="bread-titlev2">
+                            <h1 class="wow fadeInUp text-light" data-wow-delay=".2s">Who We Are</h1>
+                            <p class="mt20 wow fadeInUp text-light" data-wow-delay=".4s">T&A IT Solutions was founded to help
+                                organizations navigate digital complexity with clarity and confidence. Our team brings
+                                together strategists, engineers, and designers who share a passion for building robust
+                                technology solutions that solve real business challenges.</p>
+                            <a href="{{ route('contact') }}" class="btn-main bg-btn2 lnk mt20 wow zoomInDown"
+                                data-wow-delay=".6s">Get Quote <i class="fas fa-chevron-right fa-icon"></i><span
+                                    class="circle"></span></a>
+                        </div>
+                    </div>
                 </div>
-            </div>
-        </div>
             </div>
         </div>
     </section>
@@ -34,14 +39,11 @@
                 <div class="col-lg-7">
                     <div class="common-heading text-l">
                         <span>Chairman's message</span>
-                        <h2 class="mb0">Tom Smile</h2>
-                        <p class="niwax21">Founder, Chairman & CFO</p>
-                        <p class="pt20"><i class="fas fa-quote-left"></i> Lorem Ipsum is simply dummy text of the printing
-                            and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the
-                            1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen
-                            book. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is
-                            simply dummy text of the printing and typesetting industry. is simply dummy text of the printing
-                            and typesetting industry. <i class="fas fa-quote-right"></i> </p>
+                        <h2 class="mb0">Who We Are</h2>
+                        <p class="pt20"><i class="fas fa-quote-left"></i> T&A IT Solutions was founded to help
+                            organizations navigate digital complexity with clarity and confidence. Our team brings together
+                            strategists, engineers, and designers who share a passion for building robust technology
+                            solutions that solve real business challenges. <i class="fas fa-quote-right"></i> </p>
                         <a href="#" class="btn-main bg-btn3 lnk mt30">Meet Our Team <i
                                 class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                     </div>
@@ -56,14 +58,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-6 col-sm-12">
-                    <h2>A group of creative minds dedicated to creating the best apps and websites in the world.</h2>
-                </div>
-                <div class="col-lg-6 col-sm-12">
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
-                        industry's standard dummy text ever since the 1500s.</p>
-                    <p class="mt15">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
-                        has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a
-                        galley of type and scrambled it to make a type specimen book.</p>
+                    <h2>We are driven by purpose, innovation and commitment to deliver meaningful technology solutions for businesses worldwide.</h2>
                 </div>
             </div>
             <div class="row mt30">
@@ -72,10 +67,7 @@
                         <div class="card-icon"><img src="{{ asset('newTemp/images/icons/vision.png') }}" alt="icon"
                                 class="w80 mb20"></div>
                         <h3>Our Vision</h3>
-                        <p class="mt15">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
-                            Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer
-                            took a galley of type and scrambled it to make a type specimen book. Lorem Ipsum is simply dummy
-                            text of the printing and typesetting industry.</p>
+                        <p class="mt15">To be a trusted global technology partner delivering innovative, scalable solutions that help businesses grow, adapt, and succeed in the digital era.</p>
                     </div>
                 </div>
                 <div class="col-lg-6 col-sm-12 mt30">
@@ -83,10 +75,7 @@
                         <div class="card-icon"><img src="{{ asset('newTemp/images/icons/mountain.png') }}" alt="icon"
                                 class="w80 mb20"></div>
                         <h3>Our Mission</h3>
-                        <p class="mt15">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
-                            Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer
-                            took a galley of type and scrambled it to make a type specimen book. Lorem Ipsum is simply dummy
-                            text of the printing and typesetting industry.</p>
+                        <p class="mt15">To transform business ideas into powerful digital products by using modern technology, ensuring quality, transparency, and long-term client success.</p>
                     </div>
                 </div>
             </div>
@@ -100,8 +89,8 @@
             <div class="row justify-content-center">
                 <div class="col-lg-8">
                     <div class="common-heading">
-                        <span>Our Philosophy</span>
-                        <h2>Our Business Philosophy</h2>
+                        <span>Our Principles</span>
+                        <h2>Our Principles</h2>
                     </div>
                 </div>
             </div>
@@ -116,12 +105,13 @@
 
                 <div class="col-lg-5 v-center order2">
                     <div class="common-heading text-l">
-                        <span>Supervision</span>
-                        <h2 class="mb20">Leadership</h2>
-                        <p> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
-                            the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
-                            of type and scrambled it to make a type specimen book. Lorem Ipsum is simply dummy text of the
-                            printing and typesetting industry.</p>
+                        <ul>
+                            <li><strong>Engineering excellence</strong></li>
+                            <li><strong>Strategic innovation</strong></li>
+                            <li><strong>Transparency and accountability</strong></li>
+                            <li><strong>Client-centric execution</strong></li>
+                            <li><strong>Continuous evolution</strong></li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -131,10 +121,7 @@
                     <div class="common-heading text-l">
                         <span>Strength</span>
                         <h2 class="mb20">Team Collaboration</h2>
-                        <p> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
-                            the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
-                            of type and scrambled it to make a type specimen book. Lorem Ipsum is simply dummy text of the
-                            printing and typesetting industry.</p>
+                        <p> Our strength lies in teamwork and shared responsibility. Our designers, developers, and strategists work closely together to exchange ideas, solve challenges efficiently, and deliver high-quality solutions that meet business objectives.</p>
                     </div>
                 </div>
 
@@ -159,10 +146,7 @@
                     <div class="common-heading text-l">
                         <span>Quality</span>
                         <h2 class="mb20">Transparency & Integrity</h2>
-                        <p> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
-                            the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
-                            of type and scrambled it to make a type specimen book. Lorem Ipsum is simply dummy text of the
-                            printing and typesetting industry.</p>
+                        <p> We believe trust is built through honesty and clarity. We maintain open communication, provide regular updates, and follow ethical practices to ensure reliability and confidence throughout every stage of the project.</p>
                     </div>
                 </div>
 
@@ -184,10 +168,10 @@
             <div class="row upset">
                 <div class="col-lg-3 col-sm-6 mt30">
                     <div class="s-block up-hor">
-                        <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/research.svg') }}"
-                                alt="service" class="img-fluid" /></div>
+                        <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/research.svg') }}" alt="service"
+                                class="img-fluid" /></div>
                         <h4>Reasearch and Analysis</h4>
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        <p> We start every project with thorough research and analysis to understand business goals, user needs, and market trends, ensuring the right technical direction from the beginning.</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6 mt30">
@@ -195,7 +179,8 @@
                         <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/chat.svg') }}" alt="service"
                                 class="img-fluid" /></div>
                         <h4>Negotiation and power</h4>
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        <p> We provide flexible engagement models and cost-effective solutions, giving clients control over scope, transparent pricing, and informed decision-making throughout the project.
+</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6 mt30">
@@ -203,7 +188,7 @@
                         <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/monitor.svg') }}"
                                 alt="service" class="img-fluid" /></div>
                         <h4>Creative and innovative solutions</h4>
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        <p> Our team uses creativity and modern technologies to deliver practical, scalable, and innovative solutions that meet current requirements and adapt to future business growth.</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6 mt30">
@@ -211,7 +196,7 @@
                         <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/trasparency.svg') }}"
                                 alt="service" class="img-fluid" /></div>
                         <h4>Trasparency and ease of work</h4>
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        <p> We follow open communication, clear documentation, and simple processes to make collaboration smooth, efficient, and stress-free while maintaining full project visibility.</p>
                     </div>
                 </div>
             </div>
@@ -342,7 +327,7 @@
         </div>
     </section>
     <!--End timeline-->
-   
+
     <!--Start Location-->
     <section class="our-office pad-tb">
         <div class="container">

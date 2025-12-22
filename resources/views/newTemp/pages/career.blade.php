@@ -11,8 +11,8 @@
          <div class="row justify-content-center">
             <div class="col-lg-7">
                 <div class="bread-titlev2">
-                    <h1 class="wow fadeInUp text-light" data-wow-delay=".2s">Build your future with a growing team</h1>
-                    <p class="mt20 wow fadeInUp text-light" data-wow-delay=".4s">From startup to enterprise, seamless design guaranteed</p>
+                    <h1 class="wow fadeInUp text-light" data-wow-delay=".2s">Build Your Career with a Thriving Team</h1>
+                    <p class="mt20 wow fadeInUp text-light" data-wow-delay=".4s">Learn, grow, and make an impact every day.</p>
                     <a href="{{ route('contact') }}" class="btn-main bg-btn2 lnk mt20 wow zoomInDown" data-wow-delay=".6s">Get Quote <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>
             </div>
@@ -27,9 +27,9 @@
     <div class="row justify-content-between">
         <div class="col-lg-6">
             <div class="common-heading text-l">
-                <h2 class="mb20">Career and Culture at T&A IT SOLUTIONS</h2>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.  Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                <h2 class="mb20">Careers at T&A IT Solutions</h2>
+                <h3>Where Innovation Meets Opportunity</h3>
+                <p>We foster a culture of excellence, collaboration, and continuous learning. At T&A IT Solutions, you’ll work on challenging projects that push boundaries and create real impact</p>
                 <a href="#jobs" class="btn-main bg-btn2 lnk mt30"> View Opening <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
             </div>
         </div>
@@ -49,8 +49,10 @@
         <div class="col-lg-8">
             <div class="common-heading ptag">
                 <span>Welcome to T&A IT SOLUTIONS</span>
-                <h2>Perks To Work With T&A IT SOLUTIONS</h2>
-                <p class="mb30">Donec metus lorem, vulputate at sapien sit amet, auctor iaculis lorem. In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                <h2>Life at T&A IT Solutions</h2>
+                <p class="mb30">Life at T&A IT Solutions is driven by teamwork, learning, and respect. We foster a positive environment where people grow, innovate, and feel valued every day. 
+<br>
+Our Managing Directors provide strong leadership and clear direction to drive innovation and growth at T&A IT Solutions. With a focus on quality, strategy, and client success, they guide teams to deliver reliable solutions and long-term business value.</p>
             </div>
         </div>
     </div>
@@ -59,8 +61,7 @@
             <div class="s-block wide-sblock">
                 <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/teama.svg') }}" alt="service" class="img-fluid"></div>
                 <div class="s-block-content">
-                <h4>Reliable Service. In House Team</h4>
-                <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                <h4>Innovation-driven work environment</h4>
                 </div>
             </div>
         </div>
@@ -68,8 +69,7 @@
             <div class="s-block wide-sblock">
                 <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/link.svg') }}" alt="service" class="img-fluid"></div>
                 <div class="s-block-content">
-                <h4>Trusted by People Like You</h4>
-                <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                <h4>Exposure to global projects</h4>
                 </div>
             </div>
         </div>
@@ -77,8 +77,7 @@
             <div class="s-block wide-sblock">
                 <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/tech.svg') }}" alt="service" class="img-fluid"></div>
                 <div class="s-block-content">
-                <h4>Complete Technical Competency</h4>
-                <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                <h4>Career growth & upskilling</h4>
                 </div>
             </div>
         </div>
@@ -86,8 +85,7 @@
             <div class="s-block wide-sblock">
                 <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/hi.svg') }}" alt="service" class="img-fluid"></div>
                 <div class="s-block-content">
-                <h4>Friendly & Cordial in Nature</h4>
-                <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                <h4>Collaborative culture</h4>
                 </div>
             </div>
         </div>
@@ -95,17 +93,7 @@
             <div class="s-block wide-sblock">
                 <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/badge.svg') }}" alt="service" class="img-fluid"></div>
                 <div class="s-block-content">
-                <h4>Excellent Quality Delivered on Time</h4>
-                <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
-                </div>
-            </div>
-        </div>
-        <div class="col-lg-4 col-sm-6 mt30 wow fadeIn" data-wow-delay="1.7s">
-            <div class="s-block wide-sblock">
-                <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/tin.svg') }}" alt="service" class="img-fluid"></div>
-                <div class="s-block-content">
-                <h4>Effective & Continuous Communication</h4>
-                <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                <h4>Work-life balance</h4>
                 </div>
             </div>
         </div>
@@ -120,8 +108,8 @@
         <div class="col-lg-8">
             <div class="common-heading ptag">
                 <span>Jobs</span>
-                <h2>Current Openings</h2>
-                <p class="mb60">08 Sep 2020 Latest Jobs</p>
+                <h2>Open Roles</h2>
+                <p class="mb60">19 Dec 2025 Latest Jobs</p>
             </div>
         </div>
     </div>

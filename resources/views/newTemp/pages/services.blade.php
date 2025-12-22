@@ -10,8 +10,8 @@
         <div class="row justify-content-center">
             <div class="col-lg-7">
                 <div class="bread-titlev2">
-                    <h1 class="wow fadeInUp text-light" data-wow-delay=".2s">Need A Premium & Creative Website Designing?</h1>
-                    <p class="mt20 wow fadeInUp text-light" data-wow-delay=".4s">From Startup to Enterprise be ready and don't worry about design and user experience.</p>
+                    <h1 class="wow fadeInUp text-light" data-wow-delay=".2s"> Looking for a Premium and Creative Website Design?</h1>
+                    <p class="mt20 wow fadeInUp text-light" data-wow-delay=".4s"> We craft visually stunning and highly functional websites that capture attention and deliver an exceptional user experience.</p>
                     <a href="{{ route('contact') }}" class="btn-main bg-btn2 lnk mt20 wow zoomInDown" data-wow-delay=".6s">Get Quote <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>
             </div>
@@ -81,9 +81,11 @@
             <div class="col-lg-8 block-1">
                 <div class="common-heading text-l pl25">
                     <span>Overview</span>
-                    <h2>Creative Web Design Service</h2>
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. Lorem Ipsum is simply dummy text of the printing and typesetting industry.  Lorem Ipsum is simply dummy text of the printing and typesetting industry. is simply dummy text of the printing and typesetting industry. </p>
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.  Lorem Ipsum is simply dummy text of the printing and typesetting industry. is simply dummy text of the printing and typesetting industry.</p>
+                    <h2>Custom Software Engineering</h2>
+                    <p>We develop tailored software solutions that perfectly fit your business needs. Our team focuses on creating secure, scalable, and high-performance applications that streamline operations and drive growth.</p>
+                    <br>
+                    <h2>Capabilities include:</h2>
+                    <p>Web & Mobile Application Development,Enterprise Software Solutions,Cloud & SaaS Applications, System Integration & Migration, Maintenance & Technical Support</p>
                 </div>
             </div>
         </div>
@@ -113,51 +115,51 @@
                 <div class="common-heading ptag">
                     <span>Service</span>
                     <h2>Our Services</h2>
-                    <p class="mb30">We think big and have hands in all leading technology platforms to provide you wide array of services.</p>
+                    <p class="mb30">Delivering innovative and reliable IT solutions to help your business grow and succeed.</p>
                 </div>
             </div>
         </div>
         <div class="row upset link-hover">
-            <div class="col-lg-4 col-sm-6 mt30 wow fadeInUp" data-wow-delay=".2s">
+            <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".2s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/logo-and-branding.svg') }}" alt="service" class="img-fluid"/></div>
-                    <h4>Graphic Designing Services</h4>
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <h4>Web & Platform Development</h4>
+                    <p>Our team creates responsive, user-friendly websites and platforms that enhance engagement and streamline digital operations.</p>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-6 mt30 wow fadeInUp" data-wow-delay=".4s">
+            <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".4s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service2.svg') }}" alt="service" class="img-fluid"/></div>
-                    <h4>Responsive Web Designing</h4>
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <h4>Custom Software Engineering</h4>
+                    <p>We build tailored software solutions designed to meet your unique business needs, ensuring scalability, security, and high performance.</p>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-6 mt30 wow fadeInUp" data-wow-delay=".6s">
+            <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".6s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service3.svg') }}" alt="service" class="img-fluid"/></div>
-                    <h4>Static Website Designing</h4>
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <h4>Mobile Application Engineering</h4>
+                    <p> We develop intuitive mobile apps across iOS and Android that provide seamless experiences and drive user satisfaction.</p>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-6 mt30 wow fadeInUp" data-wow-delay=".8s">
+            <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".8s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service4.svg') }}" alt="service" class="img-fluid"/></div>
-                    <h4>Dynamic Website Designing</h4>
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <h4>Cloud Solutions & Integration</h4>
+                    <p>Cloud migration, cloud-native development, system integration, and infrastructure optimization to improve agility and scalability.</p>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-6 mt30 wow fadeInUp" data-wow-delay="1s">
+            <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay="1s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service5.svg') }}" alt="service" class="img-fluid"/></div>
-                    <h4>Psd to HTML Service</h4>
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <h4>Managed Services & Support</h4>
+                    <p>Proactive monitoring, maintenance, security updates, and continuous optimization to ensure long-term stability and performance.</p>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-6 mt30 wow fadeInUp" data-wow-delay="1.2s">
+            <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay="1.2s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service6.svg') }}" alt="service" class="img-fluid"/></div>
                     <h4>Website Redesign Service</h4>
-                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <p>Website redesign services that enhance UI/UX, responsiveness, performance, and SEO to deliver measurable business growth results.</p>
                 </div>
             </div>
         </div>
@@ -192,7 +194,7 @@
                 <div class="ps-block">
                     <span>1</span>
                     <h3>Requirement Gathering</h3>
-                    <p>Donec metus lorem, vulputate at sapien sit amet, auctor iaculis lorem. In vel hendrerit nisi. Vestibulum eget risus velit. Aliquam tristique libero at dui sodales, et placerat orci lobortis. Maecenas ipsum neque, elementum id dignissim et, imperdiet vitae mauris.</p>
+                    <p>Website redesign services that enhance UI/UX, responsiveness, performance, and SEO to deliver measurable business growth results.</p>
                 </div>
             </div>
         </div>
@@ -201,7 +203,7 @@
                 <div class="ps-block">
                     <span>2</span>
                     <h3>Prototype</h3>
-                    <p>Donec metus lorem, vulputate at sapien sit amet, auctor iaculis lorem. In vel hendrerit nisi. Vestibulum eget risus velit. Aliquam tristique libero at dui sodales, et placerat orci lobortis. Maecenas ipsum neque, elementum id dignissim et, imperdiet vitae mauris.</p>
+                    <p>During deployment, we launch the application to the intended platforms, ensuring proper configuration, smooth installation, and full functionality. This phase guarantees that the app is ready for users and performs reliably in a real-world environment.</p>
                 </div>
             </div>
             <div class="col-lg-4 v-center order1">
@@ -220,7 +222,7 @@
                 <div class="ps-block">
                     <span>3</span>
                     <h3>Deployment</h3>
-                    <p>Donec metus lorem, vulputate at sapien sit amet, auctor iaculis lorem. In vel hendrerit nisi. Vestibulum eget risus velit. Aliquam tristique libero at dui sodales, et placerat orci lobortis. Maecenas ipsum neque, elementum id dignissim et, imperdiet vitae mauris.</p>
+                    <p>After launch, we provide ongoing support and maintenance to ensure your app remains secure, up-to-date, and performs optimally. Regular updates, bug fixes, and performance monitoring help keep the application reliable and aligned with evolving business needs.</p>
                 </div>
             </div>
         </div>
@@ -249,7 +251,7 @@
                 <div class="common-heading ptag">
                     <span>We Deliver Our Best</span>
                     <h2>Why Choose T&A IT SOLUTIONS</h2>
-                    <p class="mb30">Donec metus lorem, vulputate at sapien sit amet, auctor iaculis lorem. In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                    <p class="mb30">We focus on understanding your needs and delivering practical, reliable solutions that drive real results.</p>
                 </div>
             </div>
         </div>
@@ -430,12 +432,12 @@
                         <div class="col"> <span class="revbx-rl"><img src="{{ asset('newTemp/images/client/envato.png') }}" alt="review service logo"></span> </div>
                     </div>
                     <div class="review-text">
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+                        <p>T&A IT Solutions really understood our requirements. Their team was professional and delivered a solution that has truly improved our daily operations</p>
                     </div>
                     <div class="-client-details-">
                         <div class="reviewer-text">
                             <h4>Sue Vaneer</h4>
-                            <p>Business Owner, <small>Jaipur</small></p>
+                            <p>CEO <small>BrightTech Solutions</small></p>
                             <div class="star-rate">
                                 <ul>
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
@@ -456,12 +458,12 @@
                         <div class="col"> <span class="revbx-rl"><img src="{{ asset('newTemp/images/client/envato.png') }}" alt="review service logo"></span> </div>
                     </div>
                     <div class="review-text">
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+                        <p>From start to finish, the process was smooth and transparent. Their expertise helped us enhance efficiency and customer experience.</p>
                     </div>
                     <div class="-client-details-">
                         <div class="reviewer-text">
                             <h4>Don Stairs</h4>
-                            <p>Business Owner, <small>Jaipur</small></p>
+                            <p>Founder, <small>EcomMar</small></p>
                             <div class="star-rate">
                                 <ul>
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
@@ -482,12 +484,12 @@
                         <div class="col"> <span class="revbx-rl"><img src="{{ asset('newTemp/images/client/envato.png') }}" alt="review service logo"></span> </div>
                     </div>
                     <div class="review-text">
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+                        <p>The team at T&A IT Solutions was attentive and approachable. They transformed our ideas into a reliable and user-friendly platform.</p>
                     </div>
                     <div class="-client-details-">
                         <div class="reviewer-text">
                             <h4>Russ L. Rogers</h4>
-                            <p>Business Owner, <small>Jaipur</small></p>
+                            <p>Business Owner, <small>HealthPlus</small></p>
                             <div class="star-rate">
                                 <ul>
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>

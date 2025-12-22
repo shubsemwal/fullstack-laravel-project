@@ -30,9 +30,9 @@ class AdminPanelProvider extends PanelProvider
             ->default()
             ->id('admin')
             ->path('admin')
-            ->brandName('Cofe Solutions')
+            ->brandName('T&A IT SOLUTIONS')
             ->brandLogo(asset('images/t_and_a.png'))
-            ->favicon(asset('images/favicon.ico'))
+            ->favicon(asset('/images/t_and_a.png'))
             ->login()
             ->colors([
                 'primary' => Color::Amber,
