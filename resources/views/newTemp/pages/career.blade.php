@@ -117,7 +117,7 @@ Our Managing Directors provide strong leadership and clear direction to drive in
         <div class="col-lg-10">
             <div class="career-card-div">
 
-
+         {{--------------------------------- dynamic open roles ---------------------------------------------}}
 
             <div class="accordion" id="accordionExample">
 
