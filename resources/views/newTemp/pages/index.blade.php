@@ -183,7 +183,7 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/woocommerce.svg') }}" alt="img"></div></a></li>
                         </ul>
                     </div>
-                    <p class="mt20">We develop powerful ecommerce platforms that drive sales and improve customer journeys. Our solutions ensure secure payments, smooth navigation, and easy business management.
+                    <p class="mt20">We create modern, high-performance eCommerce platforms that increase sales, deliver seamless user experiences, enable secure payments, and streamline business operations.
                         
                     </p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>

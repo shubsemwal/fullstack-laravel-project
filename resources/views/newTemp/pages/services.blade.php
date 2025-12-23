@@ -261,7 +261,7 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/teama.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Reliable Service. In House Team</h4>
-                        <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                        <p>We provide reliable IT services delivered by a dedicated in-house team, ensuring quality, consistency, and seamless project execution from start to finish.</p>
                     </div>
                 </div>
             </div>
@@ -270,7 +270,7 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/link.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Trusted by People Like You</h4>
-                        <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                        <p>We are trusted by people like you for reliable services, transparent communication, and a strong commitment to delivering real business value consistently worldwide.</p>
                     </div>
                 </div>
             </div>
@@ -279,7 +279,7 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/tech.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Complete Technical Competency</h4>
-                        <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                        <p>We deliver end-to-end technical expertise across modern technologies, enabling efficient development, seamless integration, and dependable performance.</p>
                     </div>
                 </div>
             </div>
@@ -288,7 +288,8 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/hi.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Friendly & Cordial in Nature</h4>
-                        <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                        <p>We believe in building strong relationships through a friendly and approachable work culture,
+                             making collaboration smooth, open and effective for our clients and teams.</p>
                     </div>
                 </div>
             </div>
@@ -297,7 +298,8 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/badge.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Excellent Quality Delivered on Time</h4>
-                        <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                        <p>We are committed to delivering high-quality solutions within agreed timelines,
+                             ensuring reliability, performance and complete client satisfaction on every project.</p>
                     </div>
                 </div>
             </div>
@@ -306,7 +308,8 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/tin.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Effective & Continuous Communication</h4>
-                        <p>In vel hendrerit nisi. Vestibulum eget risus velit.</p>
+                        <p>We ensure effective and continuous communication throughout the project,
+                             keeping clients informed, aligned and confident at every stage of development.</p>
                     </div>
                 </div>
             </div>
@@ -432,7 +435,7 @@
                         <div class="col"> <span class="revbx-rl"><img src="{{ asset('newTemp/images/client/envato.png') }}" alt="review service logo"></span> </div>
                     </div>
                     <div class="review-text">
-                        <p>T&A IT Solutions really understood our requirements. Their team was professional and delivered a solution that has truly improved our daily operations</p>
+                        <p>The T&A IT Solutions team understood our requirements well and provided a professional solution that made our daily work easier and better.</p>
                     </div>
                     <div class="-client-details-">
                         <div class="reviewer-text">
