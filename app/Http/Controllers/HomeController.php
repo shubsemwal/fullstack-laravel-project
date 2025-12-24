@@ -1,7 +1,7 @@
 <?php
 
 namespace App\Http\Controllers;
-
+use App\Models\CareerJob;
 use Illuminate\Http\Request;
 use App\Models\Team;
 
@@ -24,7 +24,10 @@ class HomeController extends Controller
 
     public function career()
     {
-        return view('newTemp.pages.career');
+        // select * from career_jobs where is_active = true;
+        $jobs = CareerJob::all();
+
+        return view('newTemp.pages.career', compact('jobs'));
     }
 
     public function team()

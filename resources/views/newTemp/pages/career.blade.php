@@ -119,76 +119,47 @@ Our Managing Directors provide strong leadership and clear direction to drive in
 
          {{--------------------------------- dynamic open roles ---------------------------------------------}}
 
-            <div class="accordion" id="accordionExample">
+            <div class="container">
+    <div class="row g-4">
 
-                <div class="accordion-item">
-                    <h2 class="accordion-header" id="headingOne">
-                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-1" aria-expanded="true" aria-controls="collapseOne">
-                        Web & Visual Designer - 2 Post
-                        </button>
-                    </h2>
-                    <div id="collapse-1" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-                        <div class="accordion-body">
-                        <div class="data-reqs">
-                            <h5 class="pt20 pb20">Overview</h5>
-                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's specimen book. Lorem Ipsum is simply dummy text of the printing and typesetting industry. </p>
-                            <h5 class="pt20 pb20">Required experience</h5>
-                            <p>5 Years Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's specimen book. Lorem Ipsum is simply dummy text of the printing and typesetting industry. </p>
-                            <h4 class="pb20 pt20">Skills Required:</h4>
-                            <ul class="list-ul ul-check">
-                                <li>Deep familiarity with Core PHP and Laravel</li>
-                                <li>Experience of Ajax &amp; Jquery</li>
-                                <li>Good understanding of JSON &amp; third-party libraries and APIs</li>
-                                <li>Should be able to understand entire development life cycle concept. (Design, build, deploy, test, deploy online &amp; support)</li>
-                                <li>Strong knowledge in Web Services &amp; API's, LBS, Social Network Integration etc.</li>
-                                <li>Strong knowledge in database (Mysql)</li>
-                                <li>Good Knowledge in Google APIs</li>
-                                <li>Good understanding of MVC concepts and design patterns</li>
-                                <li>Strong object oriented programming and design skills</li>
-                                <li>Knowledge in versioning Tools that includes like trunk, branch, export, import and copy will be an added advantage</li>
-                            </ul>
-                            <a href="#" class="btn-main bg-btn3 lnk mt20" data-bs-toggle="modal" data-bs-target="#modalform">Apply Now<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
-                            </div>
-                        </div>
-                    </div>
-                    </div>
+        @foreach($jobs as $job)
+        <div class="col-lg-4 col-md-6">
+            <div class="card job-card h-100 shadow-sm">
 
-                    <div class="accordion-item">
-                    <h2 class="accordion-header" id="headingOne">
-                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-2" aria-expanded="true" aria-controls="collapseOne">
-                        Head of UX and Design - 3 Post
-                        </button>
-                    </h2>
-                    <div id="collapse-2" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-                        <div class="accordion-body">
-                        <div class="data-reqs">
-                            <h5 class="pt20 pb20">Overview</h5>
-                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's specimen book. Lorem Ipsum is simply dummy text of the printing and typesetting industry. </p>
-                            <h5 class="pt20 pb20">Required experience</h5>
-                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's specimen book. Lorem Ipsum is simply dummy text of the printing and typesetting industry. </p>
-                            <h4 class="pb20 pt20">Skills Required:</h4>
-                            <ul class="list-ul ul-check">
-                                <li>Deep familiarity with Core PHP and Laravel</li>
-                                <li>Experience of Ajax &amp; Jquery</li>
-                                <li>Good understanding of JSON &amp; third-party libraries and APIs</li>
-                                <li>Should be able to understand entire development life cycle concept. (Design, build, deploy, test, deploy online &amp; support)</li>
-                                <li>Strong knowledge in Web Services &amp; API's, LBS, Social Network Integration etc.</li>
-                                <li>Strong knowledge in database (Mysql)</li>
-                                <li>Good Knowledge in Google APIs</li>
-                                <li>Good understanding of MVC concepts and design patterns</li>
-                                <li>Strong object oriented programming and design skills</li>
-                                <li>Knowledge in versioning Tools that includes like trunk, branch, export, import and copy will be an added advantage</li>
-                            </ul>
-                            <a href="#" class="btn-main bg-btn3 lnk mt20" data-bs-toggle="modal" data-bs-target="#modalform">Apply Now<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
-                            </div>
-                        </div>
-                    </div>
-                    </div>
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title fw-bold">
+                        {{ $job->title }}
+                    </h5>
 
-                
+                    <p class="mb-2 text-muted">
+                        <i class="fas fa-briefcase"></i>
+                        {{ $job->experience }}
+                    </p>
+
+                    <p class="mb-2 text-muted">
+                        <i class="fas fa-map-marker-alt"></i>
+                        {{ $job->location }}
+                    </p>
+
+                    <span class="badge bg-primary mb-3 align-self-start">
+                        {{ $job->job_type }}
+                    </span>
+
+                    <div class="mt-auto">
+                        <a href="{{ route('jobs.show', $job->id) }}"
+                           class="btn btn-outline-primary w-100">
+                            View Details
+                        </a>
+                    </div>
                 </div>
 
             </div>
+        </div>
+        @endforeach
+
+    </div>
+</div>
+
         </div>
     </div>
     </div>
