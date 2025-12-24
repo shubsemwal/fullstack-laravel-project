@@ -25,6 +25,7 @@ return new class extends Migration
             $table->text('technologies')->nullable();
             $table->text('responsibilities')->nullable();
             $table->text('requirements')->nullable();
+            $table->boolean('is_active')->default(true);
             $table->timestamps();
         });
     }

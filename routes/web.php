@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Route;
 use Illuminate\Http\Request;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\CareerJobController;
 
 
 use App\Http\Controllers\BlogController;
@@ -16,7 +17,11 @@ Route::get('/services', [HomeController::class, 'services'])->name('services');
 Route::get('/career', [HomeController::class, 'career'])->name('career');
 Route::get('/team', [HomeController::class, 'team'])->name('team');
 Route::get('/contact', [HomeController::class, 'contact'])->name('contact');
-
+Route::get('/jobs', [CareerJobController::class, 'index'])
+    ->name('jobs.index');
+Route::get('/jobs', [CareerJobController::class, 'all'])->name('jobs.all');
+Route::get('/jobs/{job}', [CareerJobController::class, 'show'])
+    ->name('jobs.show');
 
 // Route::get('/contact', function () { return view('contact'); })->name('contact');
 // Route::get('/gallery',  [BlogController::class, 'gallery'])->name('gallery');

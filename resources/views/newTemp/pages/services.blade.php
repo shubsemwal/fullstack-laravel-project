@@ -82,10 +82,10 @@
                 <div class="common-heading text-l pl25">
                     <span>Overview</span>
                     <h2>Custom Software Engineering</h2>
-                    <p>We develop tailored software solutions that perfectly fit your business needs. Our team focuses on creating secure, scalable, and high-performance applications that streamline operations and drive growth.</p>
+                    <p>We provide custom software engineering services designed to match specific business requirements. Our team builds secure, scalable, and high-performance software that improves operations and supports long-term growth.</p>
                     <br>
                     <h2>Capabilities include:</h2>
-                    <p>Web & Mobile Application Development,Enterprise Software Solutions,Cloud & SaaS Applications, System Integration & Migration, Maintenance & Technical Support</p>
+                    <p>Web and mobile application development, enterprise software solutions, cloud and SaaS applications, system integration and migration, and ongoing maintenance and technical support delivered through a structured development approach.</p>
                 </div>
             </div>
         </div>
@@ -115,7 +115,7 @@
                 <div class="common-heading ptag">
                     <span>Service</span>
                     <h2>Our Services</h2>
-                    <p class="mb30">Delivering innovative and reliable IT solutions to help your business grow and succeed.</p>
+                    <p class="mb30">Delivering reliable and scalable software solutions that support business growth and long-term success.</p>
                 </div>
             </div>
         </div>
@@ -124,42 +124,42 @@
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/logo-and-branding.svg') }}" alt="service" class="img-fluid"/></div>
                     <h4>Web & Platform Development</h4>
-                    <p>Our team creates responsive, user-friendly websites and platforms that enhance engagement and streamline digital operations.</p>
+                    <p>We design and develop responsive, user-friendly web platforms that support business operations, improve performance, and deliver consistent digital experiences.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".4s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service2.svg') }}" alt="service" class="img-fluid"/></div>
                     <h4>Custom Software Engineering</h4>
-                    <p>We build tailored software solutions designed to meet your unique business needs, ensuring scalability, security, and high performance.</p>
+                    <p>We develop tailored software solutions that address unique business requirements, ensuring security, scalability, and high performance throughout the development process.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".6s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service3.svg') }}" alt="service" class="img-fluid"/></div>
                     <h4>Mobile Application Engineering</h4>
-                    <p> We develop intuitive mobile apps across iOS and Android that provide seamless experiences and drive user satisfaction.</p>
+                    <p> We create intuitive mobile applications for iOS and Android, delivering seamless experiences that enhance engagement and meet business goals.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".8s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service4.svg') }}" alt="service" class="img-fluid"/></div>
                     <h4>Cloud Solutions & Integration</h4>
-                    <p>Cloud migration, cloud-native development, system integration, and infrastructure optimization to improve agility and scalability.</p>
+                    <p>We provide cloud migration, cloud-native development, system integration, and infrastructure optimization to deliver scalable, efficient, and agile software solutions.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay="1s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service5.svg') }}" alt="service" class="img-fluid"/></div>
                     <h4>Managed Services & Support</h4>
-                    <p>Proactive monitoring, maintenance, security updates, and continuous optimization to ensure long-term stability and performance.</p>
+                    <p>We offer proactive monitoring, maintenance, security updates, and continuous optimization to ensure long-term stability and high performance of your software solutions.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay="1.2s">
                 <div class="s-block">
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service6.svg') }}" alt="service" class="img-fluid"/></div>
                     <h4>Website Redesign Service</h4>
-                    <p>Website redesign services that enhance UI/UX, responsiveness, performance, and SEO to deliver measurable business growth results.</p>
+                    <p>We provide website redesign services that improve UI/UX, responsiveness, performance, and functionality to deliver effective and measurable software solutions for business growth.</p>
                 </div>
             </div>
         </div>
@@ -179,8 +179,8 @@
             <div class="col-lg-8">
                 <div class="common-heading ptag">
                     <span>Process</span>
-                    <h2>Our App Development Process</h2>
-                    <p>Our design process follows a proven approach. We begin with a deep understanding of your needs and create a planning template.</p>
+                    <h2>Our Software Development Process</h2>
+                    <p>Our development process follows a proven approach. We start by understanding your business needs and create a detailed project plan for successful execution.</p>
                 </div>
             </div>
         </div>
@@ -194,7 +194,7 @@
                 <div class="ps-block">
                     <span>1</span>
                     <h3>Requirement Gathering</h3>
-                    <p>Website redesign services that enhance UI/UX, responsiveness, performance, and SEO to deliver measurable business growth results.</p>
+                    <p> We gather detailed business and technical requirements to ensure software solutions are aligned with your goals, scalable, and designed for optimal performance.</p>
                 </div>
             </div>
         </div>
@@ -203,7 +203,7 @@
                 <div class="ps-block">
                     <span>2</span>
                     <h3>Prototype</h3>
-                    <p>During deployment, we launch the application to the intended platforms, ensuring proper configuration, smooth installation, and full functionality. This phase guarantees that the app is ready for users and performs reliably in a real-world environment.</p>
+                    <p>In this phase, we create a working model of the software to validate functionality, design, and workflow. It ensures the solution meets requirements and performs reliably before full-scale development.</p>
                 </div>
             </div>
             <div class="col-lg-4 v-center order1">
@@ -222,7 +222,7 @@
                 <div class="ps-block">
                     <span>3</span>
                     <h3>Deployment</h3>
-                    <p>After launch, we provide ongoing support and maintenance to ensure your app remains secure, up-to-date, and performs optimally. Regular updates, bug fixes, and performance monitoring help keep the application reliable and aligned with evolving business needs.</p>
+                    <p>After launch, we ensure continuous support and maintenance to keep the software secure, updated, and performing optimally. Regular updates, bug fixes, and performance monitoring maintain reliability and adapt to changing business requirements</p>
                 </div>
             </div>
         </div>
@@ -231,7 +231,7 @@
                 <div class="ps-block">
                     <span>4</span>
                     <h3>Support & Maintenance</h3>
-                    <p>Donec metus lorem, vulputate at sapien sit amet, auctor iaculis lorem. In vel hendrerit nisi. Vestibulum eget risus velit. Aliquam tristique libero at dui sodales, et placerat orci lobortis. Maecenas ipsum neque, elementum id dignissim et, imperdiet vitae mauris.</p>
+                    <p>We provide comprehensive support and maintenance services to ensure your software remains secure, efficient, and up-to-date. Our team monitors performance, resolves issues promptly, implements updates, and optimizes systems to keep your software running smoothly. This ongoing care ensures reliability, extends the software’s lifespan, and allows your business to adapt to evolving needs without disruptions.</p>
                 </div>
             </div>
             <div class="col-lg-4 v-center order1">
@@ -251,7 +251,7 @@
                 <div class="common-heading ptag">
                     <span>We Deliver Our Best</span>
                     <h2>Why Choose T&A IT SOLUTIONS</h2>
-                    <p class="mb30">We focus on understanding your needs and delivering practical, reliable solutions that drive real results.</p>
+                    <p class="mb30">We focus on understanding your business requirements and delivering practical, reliable software solutions that drive real results.</p>
                 </div>
             </div>
         </div>
@@ -261,7 +261,7 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/teama.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Reliable Service. In House Team</h4>
-                        <p>We provide reliable IT services delivered by a dedicated in-house team, ensuring quality, consistency, and seamless project execution from start to finish.</p>
+                        <p>T&A IT Solutions delivers dependable software development with a skilled in-house team. Keeping all work in-house ensures quality, consistency, and smooth communication throughout every project.</p>
                     </div>
                 </div>
             </div>
@@ -270,7 +270,7 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/link.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Trusted by People Like You</h4>
-                        <p>We are trusted by people like you for reliable services, transparent communication, and a strong commitment to delivering real business value consistently worldwide.</p>
+                        <p>T&A IT Solutions is trusted by businesses for delivering reliable, scalable software solutions that meet real needs, enhance performance, improve efficiency, ensure quality, support innovation, and drive long-term growth.</p>
                     </div>
                 </div>
             </div>
@@ -279,7 +279,7 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/tech.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Complete Technical Competency</h4>
-                        <p>We deliver end-to-end technical expertise across modern technologies, enabling efficient development, seamless integration, and dependable performance.</p>
+                        <p>T&A IT Solutions provides full technical expertise across all stages of software development, delivering secure, robust, and high-performing solutions tailored to your business needs.</p>
                     </div>
                 </div>
             </div>
@@ -288,8 +288,7 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/hi.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Friendly & Cordial in Nature</h4>
-                        <p>We believe in building strong relationships through a friendly and approachable work culture,
-                             making collaboration smooth, open and effective for our clients and teams.</p>
+                        <p>T&A IT Solutions builds strong client relationships with an approachable, communicative, and collaborative team for a smooth software development experience.</p>
                     </div>
                 </div>
             </div>
@@ -298,8 +297,7 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/badge.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Excellent Quality Delivered on Time</h4>
-                        <p>We are committed to delivering high-quality solutions within agreed timelines,
-                             ensuring reliability, performance and complete client satisfaction on every project.</p>
+                        <p>T&A IT Solutions ensures high-quality software solutions are delivered on schedule, combining skilled teams and a structured process for reliable performance</p>
                     </div>
                 </div>
             </div>
@@ -308,8 +306,7 @@
                     <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/tin.svg') }}" alt="service" class="img-fluid"></div>
                     <div class="s-block-content">
                         <h4>Effective & Continuous Communication</h4>
-                        <p>We ensure effective and continuous communication throughout the project,
-                             keeping clients informed, aligned and confident at every stage of development.</p>
+                        <p>T&A IT Solutions keeps clients informed and aligned through clear, ongoing communication and regular updates throughout the development process.</p>
                     </div>
                 </div>
             </div>
@@ -335,7 +332,7 @@
                 <div class="common-heading ptag">
                     <span>Our Projects</span>
                     <h2>Some of Our Works</h2>
-                    <p class="mb0">We think big and have hands in all leading technology platforms to provide you wide array of services.</p>
+                    <p class="mb0">We leverage leading software technologies to deliver a wide range of development services, creating solutions that meet diverse business needs.</p>
                 </div>
             </div>
         </div>
@@ -435,7 +432,7 @@
                         <div class="col"> <span class="revbx-rl"><img src="{{ asset('newTemp/images/client/envato.png') }}" alt="review service logo"></span> </div>
                     </div>
                     <div class="review-text">
-                        <p>The T&A IT Solutions team understood our requirements well and provided a professional solution that made our daily work easier and better.</p>
+                        <p>“T&A IT Solutions delivered our software project on time with excellent quality. Their team understood our needs and provided practical, scalable solutions.”</p>
                     </div>
                     <div class="-client-details-">
                         <div class="reviewer-text">
@@ -461,7 +458,7 @@
                         <div class="col"> <span class="revbx-rl"><img src="{{ asset('newTemp/images/client/envato.png') }}" alt="review service logo"></span> </div>
                     </div>
                     <div class="review-text">
-                        <p>From start to finish, the process was smooth and transparent. Their expertise helped us enhance efficiency and customer experience.</p>
+                        <p>“Working with T&A IT Solutions was seamless. Their professionalism, clear communication, and technical expertise made them a reliable partner for our development needs.”</p>
                     </div>
                     <div class="-client-details-">
                         <div class="reviewer-text">
@@ -487,7 +484,7 @@
                         <div class="col"> <span class="revbx-rl"><img src="{{ asset('newTemp/images/client/envato.png') }}" alt="review service logo"></span> </div>
                     </div>
                     <div class="review-text">
-                        <p>The team at T&A IT Solutions was attentive and approachable. They transformed our ideas into a reliable and user-friendly platform.</p>
+                        <p>“We are impressed with T&A IT Solutions’ ability to turn our ideas into functional software. Their team is skilled, responsive, and committed to delivering results that matter.”</p>
                     </div>
                     <div class="-client-details-">
                         <div class="reviewer-text">

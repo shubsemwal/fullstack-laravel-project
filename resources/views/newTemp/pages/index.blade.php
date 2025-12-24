@@ -10,8 +10,8 @@
         <div class="row">
             <div class="col-lg-6 v-center">
                 <div class="hero-heading-sec2 niwax" data-rellax-speed="3">
-                    <h1 class="wow fadeIn" data-wow-delay="0.2s">Engineering Digital Excellence. Accelerating Business Intelligence.</h1>
-                    <p class="wow fadeIn" data-wow-delay="0.4s"> T&A IT Solutions delivers next-generation IT solutions that empower organizations to innovate, scale, and lead in a digital-first economy.</p>
+                    <h1 class="wow fadeIn" data-wow-delay="0.2s">T&A IT Solutions – Your Software Development Partner</h1>
+                    <p class="wow fadeIn" data-wow-delay="0.4s"> We are a software development company, and we work accordingly to deliver advanced technology and future-ready solutions for business growth.</p>
                     <div class="content-sec  d-flex mt30 v-center text-w wow fadeIn" data-wow-delay="0.6s">
                         <div class="mr25"><a href="#" class="btn-main bg-btn4 lnk">Start a Project <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a></div>
                         <div class="video-intro-pp v-center"><a class="video-link play-video" href="https://www.youtube.com/watch?v=SZEflIVnhH8?autoplay=1&amp;rel=0"><span class="triangle-play"></span></a></div>
@@ -56,7 +56,8 @@
             <div class="col-lg-6">
                 <div class="common-heading text-l">
                     <h2 class="mb30"><span class="text-second text-bold">Brand Statement</h2>
-                    <p class="mt10">T&A IT Solutions is a technology-driven IT services firm specializing in building intelligent, secure, and scalable digital ecosystems. We partner with ambitious businesses to architect software, platforms, and systems that enhance performance, drive automation, and unlock long-term value.</p>
+                    <p class="mt10">T&A IT Solutions is a reliable software development company and a dedicated software development partner for businesses of all sizes. We focus on understanding real business needs and delivering practical solutions using advanced technology. Our goal is to build future-ready solutions that are secure, scalable, and support long-term business growth.
+</p>
                 </div>
                 <div class="cta-card mt40">							
                     <a href="#" class="btn-outline lnk">Request A Quote<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
@@ -122,7 +123,7 @@
             <div class="col-lg-6">
                 <div class="common-heading ptag">
                     <h2>What We Deliver</h2>
-                    <p class="mb30">We think big and have hands in all leading technology platforms to provide you wide array of services.</p>
+                    <p class="mb30">Practical software solutions built with advanced technology for long-term business needs.</p>
                 </div>
             </div>
         </div>
@@ -142,8 +143,8 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/tablet.svg') }}" alt="img"></div> </a></li>
                         </ul>
                     </div>
-                    <p class="mt20">We build high-performance mobile applications tailored to your business goals. Our apps are secure, scalable
-                         and designed to deliver seamless user experiences across platforms.</p>
+                    <p class="mt20">As a reliable software development company, we build secure and user-friendly mobile applications for Android and iOS. Working as your software development partner,
+                                 we develop apps that improve user experience and support business growth.</p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>
                 </div>
             </div>
@@ -164,7 +165,7 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/wordpress.svg') }}" alt="img"></div></a></li>
                         </ul>
                     </div>
-                    <p class="mt20">We create fast, responsive, and visually engaging websites that strengthen your online presence. Our solutions focus on performance, security, and long-term scalability.</p>
+                    <p class="mt20">We provide custom web development services as a trusted software development company. As your software development partner, we create fast, responsive, and scalable websites that help businesses operate smoothly online</p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>
                 </div>
             </div>
@@ -183,9 +184,10 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/woocommerce.svg') }}" alt="img"></div></a></li>
                         </ul>
                     </div>
-                    <p class="mt20">We create modern, high-performance eCommerce platforms that increase sales, deliver seamless user experiences, enable secure payments, and streamline business operations.
-                        
-                    </p>
+                    <p class="mt20">Our software development company develops stable and easy-to-manage eCommerce platforms.
+                         As your long-term software development partner, we build online stores that support secure payments,
+                          smooth operations, and business expansion.
+                        </p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>
                 </div>
             </div>
@@ -231,7 +233,7 @@
                 <p class="text-center mt30">We are innovating technology to drive business growth, streamline operations, and transform ideas into real, impactful digital solutions.</p>
                 <div class="cta-card mt60 text-center">
                     <h3 class="mb20">Let's Start a  <span class="text-second text-bold">New Project</span> Together</h3>
-                    <p>Turn your ideas into robust, future-ready software with advanced technology and agile development.</p>
+                    <p>Turn your ideas into robust, future-ready software with advanced technology and agile development from a trusted software development company.</p>
                     <a href="#" class="btn-outline lnk mt30">Request A Quote    <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>
             </div>
@@ -445,8 +447,7 @@
                 <div class="common-heading ptag">
                     <span>We Have Worked Across Multiple Industries</span>
                     <h2>Industries We Serve</h2>
-                    <p>Successfully delivered digital products Lorem Ipsum is simply dummy text of the printing and
-                        typesetting industry.</p>
+                    <p>Supporting multiple industries with practical software development expertise.</p>
                 </div>
             </div>
         </div>
@@ -559,8 +560,7 @@
                     <div class="testimonial-card-a tcd owl-carousel">
                         <div class="testimonial-card">
                             <div class="tt-text">
-                                <p>
-“Working with T&A IT Solutions was a great experience for us. From the initial discussion to final delivery, their team was responsive, transparent, and easy to work with. They took the time to understand our business needs and delivered exactly what we were looking for. The quality of work and ongoing support have been excellent, and we truly value them as a long-term technology partner.”</p>
+                                <p>“T&A IT Solutions has been an excellent software development company to work with. As our software development partner, they delivered high-quality, reliable, and future-ready solutions. Their team understands business needs, communicates clearly, and ensures projects are completed on time. We highly recommend them for anyone looking for practical and scalable software solutions.”</p>
                             </div>
                             <div class="client-thumbs mt30">
                                 <div class="media v-center upset">

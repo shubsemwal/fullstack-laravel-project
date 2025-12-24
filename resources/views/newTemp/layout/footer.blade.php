@@ -5,7 +5,7 @@
                 <div class="col-lg-6">
                     <div class="email-subs">
                         <h3>Get New Insights Weekly</h3>
-                        <p>News letter dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt. Enter your email</p>
+                        <p>Subscribe to receive the latest updates and insights on software development and technology.</p>
                     </div>
                 </div>
                 <div class="col-lg-6 v-center">
@@ -24,7 +24,7 @@
             <div class="row justify-content-between">
                 <div class="col-lg-3 col-sm-6  ftr-brand-pp">
                     <a class="navbar-brand mt30 mb25" href="#"> <img src="{{ asset('images/t_and_a.png') }}" alt="Logo" width="100" /></a>
-                    <p>Stay ahead with weekly expert technology insights delivered straight to your inbox—enter your email to subscribe</p>
+                    <p>Subscribe to receive the latest updates and insights on software development and technology - Enter your email.</p>
                     <a href="#" class="btn-main bg-btn3 lnk mt20">Company Brochure <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>
                 <div class="col-lg-3 col-sm-6">

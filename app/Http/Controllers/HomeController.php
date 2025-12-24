@@ -25,9 +25,12 @@ class HomeController extends Controller
     public function career()
     {
         // select * from career_jobs where is_active = true;
-        $jobs = CareerJob::all();
-
-        return view('newTemp.pages.career', compact('jobs'));
+         $jobs = CareerJob::where('is_active', true)
+        ->latest()
+        ->take(10)
+        ->get();
+         $totalJobs = CareerJob::where('is_active', true)->count();
+        return view('newTemp.pages.career', compact('jobs','totalJobs'));
     }
 
     public function team()

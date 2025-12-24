@@ -21,5 +21,9 @@ class CareerJob extends Model
         'technologies',
         'job_responsibilities',
         'job_requirements',
+        'is_active',
+    ];
+     protected $casts = [
+        'is_active' => 'boolean',
     ];
 }

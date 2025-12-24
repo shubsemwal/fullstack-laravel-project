@@ -40,10 +40,12 @@
                     <div class="common-heading text-l">
                         <span>Chairman's message</span>
                         <h2 class="mb0">Who We Are</h2>
-                        <p class="pt20"><i class="fas fa-quote-left"></i> T&A IT Solutions was founded to help
-                            organizations navigate digital complexity with clarity and confidence. Our team brings together
-                            strategists, engineers, and designers who share a passion for building robust technology
-                            solutions that solve real business challenges. <i class="fas fa-quote-right"></i> </p>
+                        <p class="pt20"><i class="fas fa-quote-left"></i> T&A IT Solutions was founded to help organizations manage digital challenges with clarity and confidence. Our team brings together
+                         strategists, engineers, and designers who are passionate about creating robust software solutions that address real business needs.
+                         <br>
+                        We are driven by purpose, innovation, and a 
+                        strong commitment to deliver reliable software
+                        solutions that support real business needs worldwide. <i class="fas fa-quote-right"></i> </p>
                         <a href="#" class="btn-main bg-btn3 lnk mt30">Meet Our Team <i
                                 class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                     </div>
@@ -67,7 +69,7 @@
                         <div class="card-icon"><img src="{{ asset('newTemp/images/icons/vision.png') }}" alt="icon"
                                 class="w80 mb20"></div>
                         <h3>Our Vision</h3>
-                        <p class="mt15">To be a trusted global technology partner delivering innovative, scalable solutions that help businesses grow, adapt, and succeed in the digital era.</p>
+                        <p class="mt15">To become a trusted global partner by delivering reliable and scalable software solutions that help businesses grow, adapt, and succeed in a changing digital environment</p>
                     </div>
                 </div>
                 <div class="col-lg-6 col-sm-12 mt30">
@@ -75,7 +77,7 @@
                         <div class="card-icon"><img src="{{ asset('newTemp/images/icons/mountain.png') }}" alt="icon"
                                 class="w80 mb20"></div>
                         <h3>Our Mission</h3>
-                        <p class="mt15">To transform business ideas into powerful digital products by using modern technology, ensuring quality, transparency, and long-term client success.</p>
+                        <p class="mt15">To turn business ideas into reliable software products using modern technology, while ensuring quality, clear communication, and long-term client success.</p>
                     </div>
                 </div>
             </div>
@@ -106,11 +108,11 @@
                 <div class="col-lg-5 v-center order2">
                     <div class="common-heading text-l">
                         <ul>
-                            <li><strong>Engineering excellence</strong></li>
-                            <li><strong>Strategic innovation</strong></li>
-                            <li><strong>Transparency and accountability</strong></li>
-                            <li><strong>Client-centric execution</strong></li>
-                            <li><strong>Continuous evolution</strong></li>
+                            <li><strong>Client-focused delivery</strong></li>
+                            <li><strong>Quality-driven development</strong></li>
+                            <li><strong>Clear and transparent communication</strong></li>
+                            <li><strong>Scalable and practical solutions</strong></li>
+                            <li><strong>Continuous improvement</strong></li>
                         </ul>
                     </div>
                 </div>
@@ -121,7 +123,7 @@
                     <div class="common-heading text-l">
                         <span>Strength</span>
                         <h2 class="mb20">Team Collaboration</h2>
-                        <p> Our strength lies in teamwork and shared responsibility. Our designers, developers, and strategists work closely together to exchange ideas, solve challenges efficiently, and deliver high-quality solutions that meet business objectives.</p>
+                        <p>Our strength is strong teamwork and shared responsibility. Developers, designers, and planners work closely together to build reliable software, solve problems efficiently, and deliver solutions that meet real business goals.</p>
                     </div>
                 </div>
 
@@ -146,7 +148,7 @@
                     <div class="common-heading text-l">
                         <span>Quality</span>
                         <h2 class="mb20">Transparency & Integrity</h2>
-                        <p> We believe trust is built through honesty and clarity. We maintain open communication, provide regular updates, and follow ethical practices to ensure reliability and confidence throughout every stage of the project.</p>
+                        <p> We believe trust is built through honesty and clear communication. We provide regular updates, follow ethical practices, and ensure reliability at every stage of software delivery.</p>
                     </div>
                 </div>
 
@@ -171,7 +173,7 @@
                         <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/research.svg') }}" alt="service"
                                 class="img-fluid" /></div>
                         <h4>Reasearch and Analysis</h4>
-                        <p> We start every project with thorough research and analysis to understand business goals, user needs, and market trends, ensuring the right technical direction from the beginning.</p>
+                        <p> We begin every project with detailed research and analysis to understand business goals, user requirements, and technical needs, ensuring the right development approach from the start.</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6 mt30">
@@ -179,8 +181,7 @@
                         <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/chat.svg') }}" alt="service"
                                 class="img-fluid" /></div>
                         <h4>Negotiation and power</h4>
-                        <p> We provide flexible engagement models and cost-effective solutions, giving clients control over scope, transparent pricing, and informed decision-making throughout the project.
-</p>
+                        <p> We offer flexible engagement models and cost-effective solutions, giving clients clear control over scope, transparent pricing, and informed decisions throughout the development process.</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6 mt30">
@@ -188,7 +189,7 @@
                         <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/monitor.svg') }}"
                                 alt="service" class="img-fluid" /></div>
                         <h4>Creative and innovative solutions</h4>
-                        <p> Our team uses creativity and modern technologies to deliver practical, scalable, and innovative solutions that meet current requirements and adapt to future business growth.</p>
+                        <p>Our team applies creative thinking and modern technologies to build practical and scalable software solutions that meet current needs and support future business growth.</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6 mt30">
@@ -196,7 +197,7 @@
                         <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/trasparency.svg') }}"
                                 alt="service" class="img-fluid" /></div>
                         <h4>Trasparency and ease of work</h4>
-                        <p> We follow open communication, clear documentation, and simple processes to make collaboration smooth, efficient, and stress-free while maintaining full project visibility.</p>
+                        <p>We follow clear communication, proper documentation, and simple processes to ensure smooth collaboration, efficient development, and full visibility throughout the project.</p>
                     </div>
                 </div>
             </div>
