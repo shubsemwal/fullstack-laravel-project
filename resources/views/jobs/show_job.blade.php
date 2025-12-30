@@ -27,33 +27,33 @@
 
     {{-- Technologies --}}
     @if($job->technologies)
-    <div class="mb-3">
+    <div class="mb-3 fs-6 lh-lg ">
         <h5 class="fw-bold">Technologies:</h5>
-        <p>{{ e($job->technologies) }}</p>
+        {!! $job->technologies !!}
     </div>
     @endif
 
     {{-- Role --}}
     @if($job->about_role)
-    <div class="mb-3">
+    <div class="mb-3 fs-6 lh-lg ">
         <h5 class="fw-bold">Role:</h5>
-        <p>{{ e($job->about_role) }}</p>
+        {!! $job->about_role !!}
     </div>
     @endif
 
     {{-- Responsibilities --}}
     @if($job->responsibilities)
-    <div class="mb-3">
+    <div class="mb-3 fs-6 lh-lg" >
         <h5 class="fw-bold">Responsibilities:</h5>
-        <p>{{ e($job->responsibilities) }}</p>
+        {!! $job->responsibilities !!}
     </div>
     @endif
 
     {{-- Requirements --}}
     @if($job->requirements)
-    <div class="mb-3">
+    <div class="mb-3 fs-6 lh-lg">
         <h5 class="fw-bold">Requirements:</h5>
-        <p>{{ e($job->requirements) }}</p>
+        {!! $job->requirements !!}
     </div>
     @endif
 
