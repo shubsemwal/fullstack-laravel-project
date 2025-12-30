@@ -19,6 +19,26 @@
             </div>
         </div>
     </div>
+     <div class="footer-brands">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 v-center">
+                    <h5 class="mb10">Recognized by Top Industry Leaders</h5>
+                    <p>T&A IT Solutions is proudly recognized among the top app development companies by leading industry platforms and technology reviewers. Our consistent delivery of scalable, secure, and high-performance digital solutions has earned us multiple awards and trust from global clients.
+                        Our expert team blends technical excellence, innovative thinking, and deep business understanding to build mobile and web applications that create real impact. These recognitions reflect our commitment to quality, transparency, and client success, helping businesses grow with confidence in a competitive digital landscape.
+                    </p>
+                </div>
+                <div class="col-lg-8 v-center">
+                    <ul class="footer-badges-">
+                        <li><a href="#"><img src="{{ asset('newTemp/images/about/badges-a.png') }}" alt="badges"></a></li>
+                        <li><a href="#"><img src="{{ asset('newTemp/images/about/badges-b.png') }}" alt="badges"></a></li>
+                        <li><a href="#"><img src="{{ asset('newTemp/images/about/badges-c.png') }}" alt="badges"></a></li>
+                        <li><a href="#"><img src="{{ asset('newTemp/images/about/badges-d.png') }}" alt="badges"></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
     <div class="footer-row2">
         <div class="container">
             <div class="row justify-content-between">
@@ -58,41 +78,23 @@
                 {{-- <div class="col-lg-4 col-sm-6 footer-blog-">
                     <h5>Latest Blogs</h5>
                     <div class="single-blog-">
-                        <div class="post-thumb"><a href="#"><img src="{{ asset('newTemp/img/blog-small.jpg') }}" alt="blog"></a></div>
-                        <div class="content">
-                            <p class="post-meta"><span class="post-date"><i class="far fa-clock"></i>April 15, 2020</span></p>
-                            <h4 class="title"><a href="https://separateweb.com/">We Provide you Best &amp; Creative Consulting Service</a></h4>
-                        </div>
-                    </div>
-                    <div class="single-blog-">
-                        <div class="post-thumb"><a href="#"><img src="{{ asset('newTemp/img/blog-small.jpg') }}" alt="blog"></a></div>
-                        <div class="content">
-                            <p class="post-meta"><span class="post-date"><i class="far fa-clock"></i>April 15, 2020</span></p>
-                            <h4 class="title"><a href="https://separateweb.com/">We Provide you Best &amp; Creative Consulting Service</a></h4>
-                        </div>
-                    </div>
-                </div> --}}
+                        <div class="post-thumb"><a href="#"><img src="{{ asset('newTemp/img/blog-small.jpg') }}" alt="blog"></a>
+            </div>
+            <div class="content">
+                <p class="post-meta"><span class="post-date"><i class="far fa-clock"></i>April 15, 2020</span></p>
+                <h4 class="title"><a href="https://separateweb.com/">We Provide you Best &amp; Creative Consulting Service</a></h4>
             </div>
         </div>
+        <div class="single-blog-">
+            <div class="post-thumb"><a href="#"><img src="{{ asset('newTemp/img/blog-small.jpg') }}" alt="blog"></a></div>
+            <div class="content">
+                <p class="post-meta"><span class="post-date"><i class="far fa-clock"></i>April 15, 2020</span></p>
+                <h4 class="title"><a href="https://separateweb.com/">We Provide you Best &amp; Creative Consulting Service</a></h4>
+            </div>
+        </div>
+    </div> --}}
     </div>
-    <div class="footer-brands">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4 v-center">
-                    <h5 class="mb10">Top App Development Companies</h5>
-                    <p>T&A IT Solutions stands among top development companies by consistently delivering reliable, scalable, and high-performance digital solutions. Our expert team combines technical excellence with a deep understanding of business needs to build products that drive real results.
-                         With a strong focus on quality, transparency, and client satisfaction, we help businesses grow with confidence.</p>
-                </div>
-                <div class="col-lg-8 v-center">
-                    <ul class="footer-badges-">
-                        <li><a href="#"><img src="{{ asset('newTemp/images/about/badges-a.png') }}" alt="badges"></a></li>
-                        <li><a href="#"><img src="{{ asset('newTemp/images/about/badges-b.png') }}" alt="badges"></a></li>
-                        <li><a href="#"><img src="{{ asset('newTemp/images/about/badges-c.png') }}" alt="badges"></a></li>
-                        <li><a href="#"><img src="{{ asset('newTemp/images/about/badges-d.png') }}" alt="badges"></a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+    </div>
     </div>
     <div class="footer-row3">
         <div class="copyright">

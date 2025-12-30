@@ -332,7 +332,7 @@
                 <div class="common-heading ptag">
                     <span>Our Projects</span>
                     <h2>Some of Our Works</h2>
-                    <p class="mb0">We leverage leading software technologies to deliver a wide range of development services, creating solutions that meet diverse business needs.</p>
+                    <p class="mb0">We use modern software technologies to build reliable development solutions that support different business needs and help companies grow efficiently.</p>
                 </div>
             </div>
         </div>

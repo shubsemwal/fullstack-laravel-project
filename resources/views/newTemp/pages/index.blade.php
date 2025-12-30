@@ -55,7 +55,7 @@
         <div class="row">
             <div class="col-lg-6">
                 <div class="common-heading text-l">
-                    <h2 class="mb30"><span class="text-second text-bold">Brand Statement</h2>
+                    <h2 class="mb30"><span class="text-second text-bold">T&A IT Solutions Your Software development Partner in Growth</h2>
                     <p class="mt10">T&A IT Solutions is a reliable software development company and a dedicated software development partner for businesses of all sizes. We focus on understanding real business needs and delivering practical solutions using advanced technology. Our goal is to build future-ready solutions that are secure, scalable, and support long-term business growth.
 </p>
                 </div>
@@ -117,20 +117,20 @@
 <!--End About-->
 <!--Start Service-->
 <section class="service-section-app pad-tb dark-bg2" id="services">
-    <div class="sctxt">App Development</div>
+    <div class="sctxt">Our Sevicess</div>
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-6">
                 <div class="common-heading ptag">
-                    <h2>What We Deliver</h2>
-                    <p class="mb30">Practical software solutions built with advanced technology for long-term business needs.</p>
+                    <h2>We Offer as Software Development Company</h2>
+                    <p class="mb30">We provide a wide range of software development services, including mobile app development, web development, and eCommerce development, delivering scalable and reliable solutions for your business.</p>
                 </div>
             </div>
         </div>
         <div class="row upset">
             <div class="col-lg-4 col-md-6 mt30 wow fadeIn" data-wow-delay="0.2s">
                 <div class="service-card-app hoshd">
-                    <h4>App Development</h4>
+                    <h4>Mobile App Development Services</h4>
                     <ul class="-service-list mt10">
                         <li> <a href="#">iPhone</a> </li>
                         <li> <a href="#">Android</a> </li>
@@ -143,8 +143,9 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/tablet.svg') }}" alt="img"></div> </a></li>
                         </ul>
                     </div>
-                    <p class="mt20">As a reliable software development company, we build secure and user-friendly mobile applications for Android and iOS. Working as your software development partner,
-                                 we develop apps that improve user experience and support business growth.</p>
+                    <p class="mt20">We offer end-to-end mobile app development services for iOS, Android, and cross-platform solutions.
+                         As a trusted software development company, we build high-performance, secure, and scalable mobile applications tailored to your business goals.
+                         Our apps deliver seamless user experiences, modern UI/UX design, and long-term reliability across all devices.</p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>
                 </div>
             </div>
@@ -165,7 +166,9 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/wordpress.svg') }}" alt="img"></div></a></li>
                         </ul>
                     </div>
-                    <p class="mt20">We provide custom web development services as a trusted software development company. As your software development partner, we create fast, responsive, and scalable websites that help businesses operate smoothly online</p>
+                    <p class="mt20">Our web development services focus on creating fast, responsive and visually engaging websites that strengthen your online presence.
+                         We specialize in custom website development using modern technologies, ensuring high performance, strong security, and scalable architecture.
+                         From business websites to complex web applications, we deliver solutions that drive results.</p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>
                 </div>
             </div>
@@ -184,9 +187,9 @@
                             <li><a href="#"><div class="img-iconbb"><img src="{{ asset('newTemp/images/icons/woocommerce.svg') }}" alt="img"></div></a></li>
                         </ul>
                     </div>
-                    <p class="mt20">Our software development company develops stable and easy-to-manage eCommerce platforms.
-                         As your long-term software development partner, we build online stores that support secure payments,
-                          smooth operations, and business expansion.
+                    <p class="mt20">We provide powerful eCommerce development solutions that help businesses sell online effectively.
+                         Our team builds secure, user-friendly, and conversion-focused eCommerce websites with smooth navigation, secure payment integration, and easy product management.
+                         Whether you need a Shopify store or a custom WooCommerce solution, we help you grow your online business.
                         </p>
                     <a href="javascript:void(0)" class="mt20 link-prbs">Read More <i class="fas fa fa-arrow-circle-right"></i></a>
                 </div>
@@ -208,21 +211,22 @@
                             <div class="img-ab- base" data-tilt data-tilt-max="20" data-tilt-speed="1000"><img src="{{ asset('newTemp/images/icons/computers.svg') }}" alt="icon" class="layer"></div>
                             <div class="media-body">
                                 <h4>Architecture-first development approach</h4>
-                                <p>We design system architecture upfront using modular, microservices-based and API-driven patterns, ensuring high availability, scalability, maintainability, and seamless integration across distributed systems.</p>
+                                <p>We design system architecture upfront using modular, microservices-based, and API-driven frameworks.
+                             This ensures high availability, scalability, maintainability, and seamless integration across distributed and cloud-based systems.</p>
                             </div>
                         </div>
                         <div class="media mt40">
                             <div class="img-ab- base" data-tilt data-tilt-max="20" data-tilt-speed="1000"><img src="{{ asset('newTemp/images/icons/worker.svg') }}" alt="icon" class="layer"></div>
                             <div class="media-body">
                                 <h4>Agile, scalable, and future-proof solution</h4>
-                                <p> Our agile delivery model enables iterative development, continuous integration, and scalable deployments, allowing solutions to evolve with changing business requirements and technology advancements.</p>
+                                <p> Our agile software development process enables iterative delivery, continuous integration, and scalable deployments—allowing your solutions to evolve with changing business needs and emerging technologies.</p>
                             </div>
                         </div>
                         <div class="media mt40">
                             <div class="img-ab- base" data-tilt data-tilt-max="20" data-tilt-speed="1000"> <img src="{{ asset('newTemp/images/icons/deal.svg') }}" alt="icon" class="layer"></div>
                             <div class="media-body">
                                 <h4>Industry-standard security & compliance</h4>
-                                <p>We implement secure coding practices, role-based access control, data encryption, vulnerability testing, and compliance-aligned frameworks to ensure data protection, system resilience, and regulatory adherence.</p>
+                                <p>We follow secure coding practices, role-based access control, data encryption, vulnerability testing, and compliance-aligned frameworks to ensure data protection, system resilience and regulatory compliance.</p>
                             </div>
                         </div>
                     </div>
@@ -230,11 +234,11 @@
             </div>
             <div class="col-lg-6">
                 <div  data-tilt data-tilt-max="5" data-tilt-speed="1000" class="single-image bg-shape-dez wow fadeIn" data-wow-duration="2s"><img src="{{ asset('newTemp/images/about/about-company.jpg') }}" alt="image" class="img-fluid"></div>
-                <p class="text-center mt30">We are innovating technology to drive business growth, streamline operations, and transform ideas into real, impactful digital solutions.</p>
+                <p class="text-center mt30">We innovate technology to drive business growth, streamline operations, and transform ideas into real, impactful digital solutions.</p>
                 <div class="cta-card mt60 text-center">
                     <h3 class="mb20">Let's Start a  <span class="text-second text-bold">New Project</span> Together</h3>
-                    <p>Turn your ideas into robust, future-ready software with advanced technology and agile development from a trusted software development company.</p>
-                    <a href="#" class="btn-outline lnk mt30">Request A Quote    <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
+                    <p>Turn your ideas into <strong>robust, future-ready software solutions</strong> with advanced technology, strategic architecture, and agile development.</p>
+                    <a href="#" class="btn-outline lnk mt30"> <strong>Request A Quote </strong>   <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
                 </div>
             </div>
         </div>
@@ -433,7 +437,8 @@
         <div class="-cta-btn mt70">
             <div class="free-cta-title v-center wow fadeInUp" data-wow-delay="1s">
                 <p>We <span>Promise.</span> We <span>Deliver.</span></p>
-                <a href="#" class="btn-main bg-btn2 lnk">Let's Work Together<i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
+                <a href="#" class="btn-main bg-btn2 lnk">Let's Work Together
+                    <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a>
             </div>
         </div>
     </div>
@@ -447,7 +452,8 @@
                 <div class="common-heading ptag">
                     <span>We Have Worked Across Multiple Industries</span>
                     <h2>Industries We Serve</h2>
-                    <p>Supporting multiple industries with practical software development expertise.</p>
+                    <p>As a trusted software development company,
+                     we provide custom web and mobile solutions across diverse industries, ensuring performance, security and scalability</p>
                 </div>
             </div>
         </div>
@@ -522,9 +528,9 @@
         <div class="row justify-content-center">
             <div class="col-lg-8">
                 <div class="common-heading">
-                    <span>Let's work together</span>
-                    <h2>We Love to Listen to Your Requirements</h2>
-                    <a href="javascript:void(0)" class="btn-outline">Estimate Project <i class="fas fa-chevron-right fa-icon"></i></a>
+                    <span>Your Trusted Partner for Custom Software & Digital Solutions</span>
+                    <h2>From web development and mobile apps to UI/UX design and enterprise software, we deliver secure, scalable solutions that drive real business growth.</h2>
+                    <a href="javascript:void(0)" class="btn-outline">Schedule a Free Consultation <i class="fas fa-chevron-right fa-icon"></i></a>
                     <p class="cta-call">Or call us now <a href="tel:+1234567890"><i class="fas fa-phone-alt"></i> (123) 456 7890</a></p>
                 </div>
             </div>
