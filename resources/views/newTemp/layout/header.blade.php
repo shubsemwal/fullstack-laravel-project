@@ -10,7 +10,7 @@
                     <li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
                     <li><a href="{{ route('about') }}" class="menu-links">About</a></li>
                     <li><a href="{{ route('services') }}" class="menu-links">Services</a></li>
-                    <li><a href="{{ route('career') }}" class="menu-links">Career</a></li>
+                    <li><a href="{{ route('getJobs') }}" class="menu-links">Career</a></li>
                     <li><a href="{{ route('team') }}" class="menu-links">Team</a></li>
                     <li><a href="{{ route('contact') }}" class="menu-links">Contact</a></li>
                 </ul>
@@ -35,7 +35,7 @@
 				<li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
 				<li><a href="{{ route('about') }}" class="menu-links">About</a></li>
 				<li><a href="{{ route('services') }}" class="menu-links">Services</a></li>
-				<li><a href="{{ route('career') }}" class="menu-links">Career</a></li>
+				<li><a href="{{ route('getJobs') }}" class="menu-links">Career</a></li>
 				<li><a href="{{ route('team') }}" class="menu-links">Team</a></li>
 				<li><a href="{{ route('contact') }}" class="menu-links">Contact</a></li>
 			</ul>

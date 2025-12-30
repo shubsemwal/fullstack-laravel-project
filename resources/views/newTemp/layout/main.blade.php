@@ -57,9 +57,6 @@
     <script src="{{ asset('newTemp/js/dark-mode.js') }}"></script>
     <!--common script file-->
     <script src="{{ asset('newTemp/js/main.js') }}"></script>
-    
-
-
 </body>
 
 <!-- Mirrored from separateweb.com/niwax--template/app-development.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 05 Dec 2025 08:25:21 GMT -->

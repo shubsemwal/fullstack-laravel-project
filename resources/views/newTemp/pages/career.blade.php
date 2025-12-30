@@ -51,9 +51,9 @@
                     <span>Welcome to T&A IT SOLUTIONS</span>
                     <h2>Careers at T&A IT Solutions</h2>
                     <p class="mb30">Life at T&A IT Solutions is built on teamwork, learning, and respect. We create a positive environment where our team members grow, innovate, and contribute to meaningful software development projects.
-                    <br>
-                    Our Managing Directors provide strong leadership and clear direction, guiding teams to deliver high-quality, reliable software solutions. With a focus on strategy, client success, and technical excellence, they ensure projects drive long-term business value.
-                </p>
+                        <br>
+                        Our Managing Directors provide strong leadership and clear direction, guiding teams to deliver high-quality, reliable software solutions. With a focus on strategy, client success, and technical excellence, they ensure projects drive long-term business value.
+                    </p>
                 </div>
             </div>
         </div>
@@ -115,18 +115,20 @@
                 <div class="common-heading ptag">
                     <span>Jobs</span>
                     <h2>Open Roles</h2>
-                    <p class="mb60">19 Dec 2025 Latest Jobs</p>
+                    <!-- <p class="mb60">19 Dec 2025 Latest Jobs</p> -->
                 </div>
             </div>
         </div>
-        <div class="row justify-content-center">
-            <div class="col-lg-10">
+        <div class
+        
+        ="row justify-content-center">
+            <div class="col-lg-12">
                 <div class="career-card-div">
 
                     <!-- {{--------------------------------- dynamic open roles ---------------------------------------------}} -->
 
-                    <div class="container">
-                        <div class="row g-4">
+                    <div class="container jobs-container">
+                        <div class="row g-5">
                             @foreach($jobs as $job)
                             <div class="col-lg-4 col-md-6">
                                 <div class="card job-card h-100 shadow-sm">
@@ -136,23 +138,22 @@
                                             {{ $job->title }}
                                         </h5>
 
-                                        <p class="mb-2 text-muted">
+                                        <div class="job-info-item">
                                             <i class="fas fa-briefcase"></i>
-                                            {{ $job->experience }}
-                                        </p>
+                                            <span>{{ $job->experience }}</span>
+                                        </div>
 
-                                        <p class="mb-2 text-muted">
+                                        <div class="job-info-item">
                                             <i class="fas fa-map-marker-alt"></i>
-                                            {{ $job->location }}
-                                        </p>
+                                            <span>{{ $job->location }}</span>
+                                        </div>
 
-                                        <span class="badge bg-primary mb-3 align-self-start">
+                                        <span class="job-type-badge">
                                             {{ ucfirst(str_replace('_', ' ', $job->type)) }}
                                         </span>
 
                                         <div class="mt-auto">
-                                            <a href="{{ route('jobs.show', $job) }}"
-                                                class="btn btn-outline-primary w-100">
+                                            <a href="{{ route('showJobDetails', $job->slug) }}" class="view-details-btn">
                                                 View Details
                                             </a>
                                         </div>
@@ -162,9 +163,9 @@
                             </div>
                             @endforeach
 
-                            @if($totalJobs > 10)
-                            <div class="col-12 text-center mt-4">
-                                <a href="{{ route('jobs.all') }}" class="btn btn-primary px-4">
+                            @if($totalJobs > 9)
+                            <div class="col-12 text-center mt-5">
+                                <a href="{{ route('getAllJobs') }}" class="btn view-all-btn">
                                     View All Jobs
                                 </a>
                             </div>
