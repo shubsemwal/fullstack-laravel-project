@@ -14,14 +14,11 @@ use Illuminate\Support\Facades\Cookie;
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/about', [HomeController::class, 'about'])->name('about');
 Route::get('/services', [HomeController::class, 'services'])->name('services');
-Route::get('/career', [HomeController::class, 'career'])->name('career');
 Route::get('/team', [HomeController::class, 'team'])->name('team');
 Route::get('/contact', [HomeController::class, 'contact'])->name('contact');
-Route::get('/jobs', [CareerJobController::class, 'index'])
-    ->name('jobs.index');
-Route::get('/jobs', [CareerJobController::class, 'all'])->name('jobs.all');
-Route::get('/jobs/{job}', [CareerJobController::class, 'show'])
-    ->name('jobs.show');
+Route::get('/career', [HomeController::class, 'getJobs'])->name('getJobs');
+Route::get('/jobs', [HomeController::class, 'getAllJobs'])->name('getAllJobs');
+Route::get('/jobs/{slug}', [HomeController::class, 'showJobDetails'])->name('showJobDetails');
 
 // Route::get('/contact', function () { return view('contact'); })->name('contact');
 // Route::get('/gallery',  [BlogController::class, 'gallery'])->name('gallery');

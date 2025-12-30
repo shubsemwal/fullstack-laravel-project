@@ -3,13 +3,14 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Str;
 
 class CareerJob extends Model
 {
-     protected $table = 'career_jobs';
-     
+    protected $table = 'career_jobs';
     protected $fillable = [
         'title',
+        'slug',
         'description',
         'type',
         'category',
@@ -19,11 +20,29 @@ class CareerJob extends Model
         'experience',
         'about_role',
         'technologies',
-        'job_responsibilities',
-        'job_requirements',
+        'responsibilities',
+        'requirements',
         'is_active',
     ];
-     protected $casts = [
+    protected $casts = [
         'is_active' => 'boolean',
     ];
+
+    protected static function boot()
+    {
+        parent::boot();
+
+        static::creating(function ($job) {
+            if (empty($job->slug)) {
+                $slug = Str::slug($job->title);
+
+                $exists = static::where('slug', $slug)->exists();
+                if ($exists) {
+                    $job->slug = $slug . '-' . now()->timestamp;
+                } else {
+                    $job->slug = $slug;
+                }
+            }
+        });
+    }
 }

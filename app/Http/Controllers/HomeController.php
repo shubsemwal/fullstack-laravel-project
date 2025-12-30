@@ -1,6 +1,7 @@
 <?php
 
 namespace App\Http\Controllers;
+
 use App\Models\CareerJob;
 use Illuminate\Http\Request;
 use App\Models\Team;
@@ -22,23 +23,11 @@ class HomeController extends Controller
         return view('newTemp.pages.services');
     }
 
-    public function career()
-    {
-        // select * from career_jobs where is_active = true;
-         $jobs = CareerJob::where('is_active', true)
-        ->latest()
-        ->take(10)
-        ->get();
-         $totalJobs = CareerJob::where('is_active', true)->count();
-        return view('newTemp.pages.career', compact('jobs','totalJobs'));
-    }
-
     public function team()
-    { 
-         $teams = Team::with('members')->get();
+    {
+        $teams = Team::with('members')->get();
 
-        // return view('newTemp.pages.team');
-         return view('newTemp.pages.team', compact('teams'));
+        return view('newTemp.pages.team', compact('teams'));
     }
 
     public function contact()
@@ -46,5 +35,25 @@ class HomeController extends Controller
         return view('newTemp.pages.get-quote');
     }
 
+    public function getJobs()
+    {
+        $jobsQuery = CareerJob::where('is_active', true);
+        $totalJobs = $jobsQuery->count();
+        $jobs = $jobsQuery->latest()->take(9)->get();
 
+        return view('newTemp.pages.career', compact('jobs', 'totalJobs'));
+    }
+
+    public function getAllJobs()
+    {
+        $jobs = CareerJob::where('is_active', true)->latest()->paginate(10);
+
+        return view('jobs.all_job', compact('jobs'));
+    }
+
+    public function showJobDetails($slug)
+    {
+        $job = CareerJob::where('slug', $slug)->firstOrFail();
+        return view('jobs.show_job', compact('job'));
+    }
 }
