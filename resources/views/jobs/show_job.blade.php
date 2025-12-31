@@ -19,12 +19,33 @@
 
     {{-- Bordered Box for Title, Experience, Location --}}
     <div class="border p-4 rounded mb-4 shadow-sm">
-        <h2 class="fw-bold">{{ $job->title }}</h2>
+    <h2 class="fw-bold">{{ $job->title }}</h2>
 
-        <p><strong>Location:</strong> {{ $job->location ?? 'N/A' }}</p>
-        <p><strong>Experience:</strong> {{ $job->experience ?? 'N/A' }}</p>
+    <div class="d-flex flex-column flex-md-row gap-5 mt-3">
+        <div class="d-flex align-items-start gap-3">
+            <i class="fa fa-briefcase mt-1" aria-hidden="true" style="font-size: 1.5rem;"></i>
+            <div>
+                <strong>Experience</strong>
+                <p class="mt-2">{{ $job->experience ?? 'N/A' }}</p>
+            </div>
+        </div>
+
+        <div class="d-flex align-items-start gap-3">
+            <i class="fa fa-map-marker mt-1" aria-hidden="true" style="font-size: 1.5rem;"></i>
+            <div>
+                <strong>Location</strong>
+                <p class="mt-2">{{ $job->location ?? 'N/A' }}</p>
+            </div>
+        </div>
     </div>
-
+</div>
+    {{-- Description --}}
+        @if($job->description)
+        <div class="mb-3 fs-6 lh-lg">
+            <h5 class="fw-bold">Description:</h5>
+            {!! $job->description !!}
+        </div>
+        @endif
     {{-- Technologies --}}
     @if($job->technologies)
     <div class="mb-3 fs-6 lh-lg ">
@@ -58,8 +79,8 @@
     @endif
 
     {{-- Back Button --}}
-    <a href="{{ route('getAllJobs') }}" class="btn btn-secondary mt-3">
-        Back to Jobs
+    <a href="{{ url()->previous() }}" class="btn btn-secondary mt-3">
+        Jobs
     </a>
 </div>
 @endsection
