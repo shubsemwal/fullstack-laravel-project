@@ -20,9 +20,9 @@
     var e = f.hcOffcanvasNav(b);
     function h() {
         if (g(window).scrollTop() >= 80) {
-            g(".navfix").addClass("sticky");
+            g(".main-header").addClass("sticky");
         } else {
-            g(".navfix").removeClass("sticky");
+            g(".main-header").removeClass("sticky");
         }
     }
     g(function () {

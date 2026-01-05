@@ -1,9 +1,6 @@
 @extends('newTemp.layout.main')
-
 @section('title', 'Services - T&A IT SOLUTIONS')
- 
 @section('content')
-
 <!--Breadcrumb Area-->
 <section class="breadcrumb-areav2" data-background="{{ asset('newTemp/images/banner/6.jpg') }}">
     <div class="container">
@@ -75,7 +72,7 @@
         <div class="row">
             <div class="col-lg-4">
                 <div class="image-block upset bg-shape wow fadeIn">
-                    <img src="{{ asset('newTemp/images/about/square-image-1.jpg') }}" alt="image" class="img-fluid"/>
+                    <img src="{{ asset('newTemp/images/about/square-image-1.jpg') }}" alt="image" class="img-fluid" />
                 </div>
             </div>
             <div class="col-lg-8 block-1">
@@ -122,42 +119,42 @@
         <div class="row upset link-hover">
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".2s">
                 <div class="s-block">
-                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/logo-and-branding.svg') }}" alt="service" class="img-fluid"/></div>
+                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/logo-and-branding.svg') }}" alt="service" class="img-fluid" /></div>
                     <h4>Web & Platform Development</h4>
                     <p>We design and develop responsive, user-friendly web platforms that support business operations, improve performance, and deliver consistent digital experiences.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".4s">
                 <div class="s-block">
-                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service2.svg') }}" alt="service" class="img-fluid"/></div>
+                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service2.svg') }}" alt="service" class="img-fluid" /></div>
                     <h4>Custom Software Engineering</h4>
                     <p>We develop tailored software solutions that address unique business requirements, ensuring security, scalability, and high performance throughout the development process.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".6s">
                 <div class="s-block">
-                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service3.svg') }}" alt="service" class="img-fluid"/></div>
+                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service3.svg') }}" alt="service" class="img-fluid" /></div>
                     <h4>Mobile Application Engineering</h4>
                     <p> We create intuitive mobile applications for iOS and Android, delivering seamless experiences that enhance engagement and meet business goals.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay=".8s">
                 <div class="s-block">
-                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service4.svg') }}" alt="service" class="img-fluid"/></div>
+                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service4.svg') }}" alt="service" class="img-fluid" /></div>
                     <h4>Cloud Solutions & Integration</h4>
                     <p>We provide cloud migration, cloud-native development, system integration, and infrastructure optimization to deliver scalable, efficient, and agile software solutions.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay="1s">
                 <div class="s-block">
-                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service5.svg') }}" alt="service" class="img-fluid"/></div>
+                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service5.svg') }}" alt="service" class="img-fluid" /></div>
                     <h4>Managed Services & Support</h4>
                     <p>We offer proactive monitoring, maintenance, security updates, and continuous optimization to ensure long-term stability and high performance of your software solutions.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-sm-6 mt10 wow fadeInUp" data-wow-delay="1.2s">
                 <div class="s-block">
-                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service6.svg') }}" alt="service" class="img-fluid"/></div>
+                    <div class="s-card-icon"><img src="{{ asset('newTemp/images/icons/service6.svg') }}" alt="service" class="img-fluid" /></div>
                     <h4>Website Redesign Service</h4>
                     <p>We provide website redesign services that improve UI/UX, responsiveness, performance, and functionality to deliver effective and measurable software solutions for business growth.</p>
                 </div>
@@ -187,7 +184,7 @@
         <div class="row upset justify-content-center mt60">
             <div class="col-lg-4 v-center order1">
                 <div class="image-block1">
-                    <img src="{{ asset('newTemp/images/process/process-1.jpg') }}" alt="Process" class="img-fluid"/>
+                    <img src="{{ asset('newTemp/images/process/process-1.jpg') }}" alt="Process" class="img-fluid" />
                 </div>
             </div>
             <div class="col-lg-7 v-center order2">
@@ -208,14 +205,14 @@
             </div>
             <div class="col-lg-4 v-center order1">
                 <div class="image-block1">
-                    <img src="{{ asset('newTemp/images/process/process-2.jpg') }}" alt="Process" class="img-fluid"/>
+                    <img src="{{ asset('newTemp/images/process/process-2.jpg') }}" alt="Process" class="img-fluid" />
                 </div>
             </div>
         </div>
         <div class="row upset justify-content-center mt60">
             <div class="col-lg-4 v-center order1">
                 <div class="image-block1">
-                    <img src="{{ asset('newTemp/images/process/process-3.jpg') }}" alt="Process" class="img-fluid"/>
+                    <img src="{{ asset('newTemp/images/process/process-3.jpg') }}" alt="Process" class="img-fluid" />
                 </div>
             </div>
             <div class="col-lg-7 v-center order2">
@@ -236,7 +233,7 @@
             </div>
             <div class="col-lg-4 v-center order1">
                 <div class="image-block1">
-                    <img src="{{ asset('newTemp/images/process/process-4.jpg') }}" alt="Process" class="img-fluid"/>
+                    <img src="{{ asset('newTemp/images/process/process-4.jpg') }}" alt="Process" class="img-fluid" />
                 </div>
             </div>
         </div>
@@ -320,10 +317,143 @@
     </div>
 </section>
 <!--End Why Choose-->
-<!--Start Pricing-->
-<section class="block-a1 pad-tb">
+<!-- languagesSection-->
+<section class="hero-section">
+    <h1>Your Technology Partner with Diverse Expertise</h1>
+    <p class="subtitle">Top 1% experts well-versed in varied modern-day, software development technologies.</p>
+
+    <div class="tech-grid">
+        <div class="tech-item">
+            <div class="tech-icon ai-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10" fill="currentColor" opacity="0.2" />
+                    <text x="12" y="16" text-anchor="middle" fill="currentColor" font-size="10" font-weight="bold">AI</text>
+                </svg>
+            </div>
+            <span class="tech-name">AI</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon python-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <path fill="#3776AB" d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z" />
+                </svg>
+            </div>
+            <span class="tech-name">Python</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon java-icon">
+                <svg width="70" height="70" viewBox="0 0 50 50">
+                    <path fill="#007396" d="M28.5 37c-1.2 0.5-2.6 0.9-4.2 0.9 -3.6 0-5.6-1.5-5.6-4.4 0-2.9 2.1-5 5.8-6.3l4 9.8zM27.5 23c-1 0-1.8-0.8-1.8-1.9 0-1 0.8-1.8 1.8-1.8s1.8 0.8 1.8 1.8C29.3 22.2 28.5 23 27.5 23z" />
+                    <path fill="#EA2D2E" d="M38.5 27.5c-0.7-1.3-1.8-2.4-3-3.2 -1.2-0.8-2.5-1.4-3.9-1.7 -0.4-0.1-0.8-0.1-1.1-0.1 0.3-0.5 0.4-1.1 0.4-1.7 0-1.9-1.5-3.4-3.4-3.4s-3.4 1.5-3.4 3.4c0 0.6 0.2 1.2 0.4 1.7 -0.4 0-0.7 0.1-1.1 0.1 -1.4 0.3-2.7 0.9-3.9 1.7 -1.2 0.8-2.3 1.9-3 3.2C15.8 29 15.5 30.7 15.5 32.5c0 3.9 2.9 6.9 8.1 6.9 2.1 0 4-0.5 5.4-1.2l-4.8-11.8c-2.4 0.9-3.7 2.3-3.7 4.1 0 1.7 1.2 2.6 3.3 2.6 1.1 0 2.1-0.3 2.9-0.6l1.8 4.4c1.5-0.7 2.8-1.7 3.8-2.9 1-1.2 1.8-2.6 2.2-4.2C34.9 28.5 35.2 27 38.5 27.5z" />
+                </svg>
+            </div>
+            <span class="tech-name">JAVA</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon powerbi-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <rect x="2" y="10" width="4" height="12" fill="#F2C811" />
+                    <rect x="8" y="6" width="4" height="16" fill="#F2C811" />
+                    <rect x="14" y="2" width="4" height="20" fill="#F2C811" />
+                </svg>
+            </div>
+            <span class="tech-name">Power BI</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon azure-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <path fill="#0089D6" d="M5.5 21L12 18l6.5 3v-3.5L12 14l-6.5 3.5V21zM12 2L5.5 5.5v7L12 16l6.5-3.5v-7L12 2z" />
+                </svg>
+            </div>
+            <span class="tech-name">Microsoft Azure</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <path fill="url(#grad1)" d="M12 2L2 7v10c0 5.5 4.5 10 10 10s10-4.5 10-10V7L12 2z" />
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#4A9FD8;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#F7931E;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <span class="tech-name">DevOps</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon ios-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <path fill="currentColor" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                </svg>
+            </div>
+            <span class="tech-name">IOS</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon flutter-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <path fill="#02569B" d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z" />
+                </svg>
+            </div>
+            <span class="tech-name">Flutter</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon dotnet-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10" fill="#512BD4" />
+                    <text x="12" y="16" text-anchor="middle" fill="white" font-size="8" font-weight="bold">.NET</text>
+                </svg>
+            </div>
+            <span class="tech-name">.Net Core</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <rect width="24" height="24" fill="#F7DF1E" />
+                    <text x="12" y="17" text-anchor="middle" fill="#000000" font-size="14" font-weight="bold">JS</text>
+                </svg>
+            </div>
+            <span class="tech-name">Java Script</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon react-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="2" fill="#61DAFB" />
+                    <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#61DAFB" stroke-width="1" fill="none" />
+                    <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#61DAFB" stroke-width="1" fill="none" transform="rotate(60 12 12)" />
+                    <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#61DAFB" stroke-width="1" fill="none" transform="rotate(120 12 12)" />
+                </svg>
+            </div>
+            <span class="tech-name">React</span>
+        </div>
+
+        <div class="tech-item">
+            <div class="tech-icon php-icon">
+                <svg width="70" height="70" viewBox="0 0 24 24">
+                    <ellipse cx="12" cy="12" rx="11" ry="6" fill="#777BB4" />
+                    <text x="12" y="15" text-anchor="middle" fill="white" font-size="7" font-weight="bold">PHP</text>
+                </svg>
+            </div>
+            <span class="tech-name">PHP</span>
+        </div>
+    </div>
 </section>
-<!--End Pricing-->
+
+<section class="cta-section">
+    <button class="cta-btn">Create Technology Breakthroughs</button>
+</section>
+<!-- end of languages section -->
 <!--Stat Projects-->
 <section class="featured-project pad-tb">
     <div class="container">
@@ -340,7 +470,7 @@
             <div class="col-lg-4 wow fadeInUp" data-wow-delay=".2s">
                 <div class="isotope_item hover-scale">
                     <div class="item-image">
-                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-1.jpg') }}" alt="portfolio" class="img-fluid"/> </a>
+                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-1.jpg') }}" alt="portfolio" class="img-fluid" /> </a>
                     </div>
                     <div class="item-info">
                         <h4><a href="#">Creative </a></h4>
@@ -351,7 +481,7 @@
             <div class="col-lg-4 wow fadeInUp" data-wow-delay=".4s">
                 <div class="isotope_item hover-scale">
                     <div class="item-image">
-                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-2.jpg') }}" alt="portfolio" class="img-fluid"/> </a>
+                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-2.jpg') }}" alt="portfolio" class="img-fluid" /> </a>
                     </div>
                     <div class="item-info">
                         <h4><a href="#">Brochure Design</a></h4>
@@ -362,7 +492,7 @@
             <div class="col-lg-4 wow fadeInUp" data-wow-delay=".6s">
                 <div class="isotope_item hover-scale">
                     <div class="item-image">
-                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-3.jpg') }}" alt="portfolio" class="img-fluid"/> </a>
+                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-3.jpg') }}" alt="portfolio" class="img-fluid" /> </a>
                     </div>
                     <div class="item-info">
                         <h4><a href="#">Ecommerce Development</a></h4>
@@ -373,7 +503,7 @@
             <div class="col-lg-4 wow fadeInUp" data-wow-delay=".8s">
                 <div class="isotope_item hover-scale">
                     <div class="item-image">
-                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-4.jpg') }}" alt="portfolio" class="img-fluid"/> </a>
+                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-4.jpg') }}" alt="portfolio" class="img-fluid" /> </a>
                     </div>
                     <div class="item-info">
                         <h4><a href="#">Icon Pack</a></h4>
@@ -384,7 +514,7 @@
             <div class="col-lg-4 wow fadeInUp" data-wow-delay="1s">
                 <div class="isotope_item hover-scale">
                     <div class="item-image">
-                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-5.jpg') }}" alt="portfolio" class="img-fluid"/> </a>
+                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-5.jpg') }}" alt="portfolio" class="img-fluid" /> </a>
                     </div>
                     <div class="item-info">
                         <h4><a href="#">Smart Watch</a></h4>
@@ -395,7 +525,7 @@
             <div class="col-lg-4 wow fadeInUp" data-wow-delay="1.2s">
                 <div class="isotope_item hover-scale">
                     <div class="item-image">
-                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-6.jpg') }}" alt="portfolio" class="img-fluid"/> </a>
+                        <a href="#"><img src="{{ asset('newTemp/images/portfolio/image-6.jpg') }}" alt="portfolio" class="img-fluid" /> </a>
                     </div>
                     <div class="item-info">
                         <h4><a href="#">Brochure Design</a></h4>
@@ -444,7 +574,7 @@
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
-                                    <li> <a href="javascript:void(0)" ><i class="fas fa-star" aria-hidden="true"></i></a> </li>
+                                    <li> <a href="javascript:void(0)"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
                                 </ul>
                             </div>
                         </div>
@@ -470,7 +600,7 @@
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
-                                    <li> <a href="javascript:void(0)" ><i class="fas fa-star" aria-hidden="true"></i></a> </li>
+                                    <li> <a href="javascript:void(0)"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
                                 </ul>
                             </div>
                         </div>
@@ -496,7 +626,7 @@
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
                                     <li> <a href="javascript:void(0)" class="chked"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
-                                    <li> <a href="javascript:void(0)" ><i class="fas fa-star" aria-hidden="true"></i></a> </li>
+                                    <li> <a href="javascript:void(0)"><i class="fas fa-star" aria-hidden="true"></i></a> </li>
                                 </ul>
                             </div>
                         </div>
@@ -521,10 +651,10 @@
             </div>
         </div>
     </div>
-    <div class="shape shape-a1"><img src="{{ asset('newTemp/images/shape/shape-3.svg') }}" alt="shape"/></div>
-    <div class="shape shape-a2"><img src="{{ asset('newTemp/images/shape/shape-4.svg') }}" alt="shape"/></div>
-    <div class="shape shape-a3"><img src="{{ asset('newTemp/images/shape/shape-13.svg') }}" alt="shape"/></div>
-    <div class="shape shape-a4"><img src="{{ asset('newTemp/images/shape/shape-11.svg') }}" alt="shape"/></div>
+    <div class="shape shape-a1"><img src="{{ asset('newTemp/images/shape/shape-3.svg') }}" alt="shape" /></div>
+    <div class="shape shape-a2"><img src="{{ asset('newTemp/images/shape/shape-4.svg') }}" alt="shape" /></div>
+    <div class="shape shape-a3"><img src="{{ asset('newTemp/images/shape/shape-13.svg') }}" alt="shape" /></div>
+    <div class="shape shape-a4"><img src="{{ asset('newTemp/images/shape/shape-11.svg') }}" alt="shape" /></div>
 </section>
 <!--End CTA-->
 

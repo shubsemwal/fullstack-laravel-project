@@ -39,13 +39,40 @@
     <!--End Preloader -->
 
     <!--Start header -->
-    @extends('newTemp.layout.header')
-    <!--End header -->
+    @include('newTemp.layout.header')
     
+    <!--End header -->
+     <!-- Animated Text Strip (AFTER navbar) -->
+   <div class="text-ticker">
+    <div class="ticker-track">
+        <span>• Hire Pre-Vetted Engineers with 2-weeks, Risk-Free Trial</span>
+        <span>• Get Started</span>
+        <span>• Build your own Agentic AI</span>
+        <span>• Book a Slot</span>
+        <span>• Choose Value with Competitive Costs</span>
+        <span>• IT Outsourcing ROI Calculator</span>
+        <span>• Get Your Report</span>
+        <span>• DevOps</span>
+        <span>• Data</span>
+        <span>• Security</span>
+
+        <!-- duplicate once for smooth infinite loop -->
+        <span>• Hire Pre-Vetted Engineers with 2-weeks, Risk-Free Trial</span>
+        <span>• Get Started</span>
+        <span>• Build your own Agentic AI</span>
+        <span>• Book a Slot</span>
+        <span>• Choose Value with Competitive Costs</span>
+        <span>• IT Outsourcing ROI Calculator</span>
+        <span>• Get Your Report</span>
+        <span>• DevOps</span>
+        <span>Data</span>
+        <span>Security</span>
+    </div>
+</div>
     @yield('content')
 
     <!--Start Footer-->
-    @extends('newTemp.layout.footer')
+    @include('newTemp.layout.footer')
     <!--End Footer-->
 
     <!-- js placed at the end of the document so the pages load faster -->
