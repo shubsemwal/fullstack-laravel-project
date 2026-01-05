@@ -6,6 +6,21 @@
 
 <!--Start Hero-->
 <section class="hero-card-web mobile-app-" id="home">
+    <!-- Animated text strip (TOP of hero) -->
+    <div class="text-ticker">
+        <div class="ticker-track">
+            <span> Hire Pre-Vetted Engineers (2-week Risk-Free Trial)</span>
+            <span> Build Your Agentic AI</span>
+            <span> Competitive Pricing</span>
+            <span> Book a Strategy Call</span>
+
+            <!-- duplicate for infinite loop -->
+            <span> Hire Pre-Vetted Engineers (2-week Risk-Free Trial)</span>
+            <span> Build Your Agentic AI</span>
+            <span> Competitive Pricing</span>
+            <span> Book a Strategy Call</span>
+        </div>
+    </div>
     <div class="hero-main-rp container-fluid">
         <div class="row">
             <div class="col-lg-6 v-center">
@@ -198,6 +213,140 @@
     </div>
 </section>
 <!--End Service-->
+ <!-- Explore software developement solution image+content section -->
+<section class="ta-sw-hero-section">
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <div class="col-12">
+                <div class="ta-sw-hero-wrapper">
+
+                    {{-- Background Image --}}
+                    <div class="ta-sw-hero-image-container">
+                        <img 
+                            src="{{ asset('images/hero-custom-image.png') }}" 
+                            alt="T&A Software Solutions"
+                            class="ta-sw-hero-bg-image"
+                        >
+                    </div>
+
+                    {{-- Overlay Content --}}
+                    <div class="ta-sw-hero-overlay">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-6 offset-lg-6">
+                                    <div class="ta-sw-hero-content-box">
+
+                                        <h1 class="ta-sw-hero-title">
+                                            Custom Software Development Company for Global Businesses
+                                        </h1>
+
+                                        <h2 class="ta-sw-hero-subtitle">
+                                            End-to-End Web & Mobile App and Testing Solutions Built for Top-Notch Performance
+                                        </h2>
+
+                                        <p class="ta-sw-hero-description">
+                                            Designing and developing software is not just about writing code. Instead, it's about rolling out business-centric solutions that maximize success.
+                                        </p>
+
+                                        <div class="ta-sw-hero-features">
+                                            <div class="ta-sw-hero-feature-item">
+                                                <strong>Web Development:</strong> Utilize modern frameworks.
+                                            </div>
+
+                                            <div class="ta-sw-hero-feature-item">
+                                                <strong>Mobile App Development:</strong> Android, iOS & cross-platform.
+                                            </div>
+
+                                            <div class="ta-sw-hero-feature-item">
+                                                <strong>Software Testing & QA:</strong> Secure & scalable solutions.
+                                            </div>
+                                        </div>
+
+                                        <div class="ta-sw-hero-cta">
+                                            <a href="{{ route('contact') }}" class="ta-sw-hero-btn">
+                                                Explore Our Software Development Services
+                                            </a>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ <!--End Explore software developement solution image+content section -->
+ <!-- Data and Analytics content+image section  -->
+<section class="ta-sw-ai-section">
+    <div class="ta-sw-ai-wrapper">
+
+        {{-- Background Image --}}
+        <div class="ta-sw-ai-image-wrap">
+            <img
+                src="{{ asset('images/Cloud-ai-image.png') }}"
+                alt="AI Cloud Data Analytics"
+                class="ta-sw-ai-bg-img"
+            >
+        </div>
+
+        {{-- Content Overlay --}}
+        <div class="ta-sw-ai-overlay">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-12">
+                        <div class="ta-sw-ai-content-box">
+
+                            <h2 class="ta-sw-ai-title">
+                                Harness the Power of AI, Cloud & Data Analytics
+                            </h2>
+
+                            <h3 class="ta-sw-ai-subtitle">
+                                Faster & Secure Digital Transformation at Scale
+                            </h3>
+
+                            <p class="ta-sw-ai-description">
+                                Modern organizations can’t rely on obsolete software. They need AI-powered automation,
+                                cloud-native solutions, and data-backed insights for business growth. We enable leading
+                                companies to innovate, modernize, and integrate with advanced cloud architecture,
+                                open/private AI models, and instant analytics.
+                            </p>
+
+                            <div class="ta-sw-ai-features">
+                                <div class="ta-sw-ai-feature-item">
+                                    <strong>Cloud Services:</strong> Multi/hybrid cloud strategy, DevSecOps/DevOps
+                                    automation, and cloud migration.
+                                </div>
+
+                                <div class="ta-sw-ai-feature-item">
+                                    <strong>AI Solutions:</strong> Intelligent automation, GenAI / Agentic AI models,
+                                    and AI-based product development.
+                                </div>
+
+                                <div class="ta-sw-ai-feature-item">
+                                    <strong>Data & Analytics:</strong> Actionable real-time insights, custom BI
+                                    dashboards, and predictive analytics.
+                                </div>
+                            </div>
+
+                            <div class="ta-sw-ai-cta">
+                                <a href="{{ route('contact') }}" class="ta-sw-ai-btn">
+                                    Transform Cloud & AI Journey
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- Data and Analytics content+image section end -->
 <!--why choose-->
 <section class="why-choos-lg pad-tb deep-dark">
     <div class="container">

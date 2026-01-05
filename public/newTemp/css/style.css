@@ -61,7 +61,6 @@ a.disabled {
 }
 
 body {
-    padding-top: 90px;
     font-family: 'Open Sans', sans-serif;
     color: #6a6a8e;
     font-weight: 400;
@@ -508,11 +507,6 @@ header .dropdown-menu {
     -webkit-box-shadow: 0 4px 6px 0 rgba(12, 0, 46, .08);
     box-shadow: 0 4px 6px 0 rgba(12, 0, 46, .08);
 }
-
-.main-header:not(.sticky) .custom-nav .nav-list li a.menu-links {
-    color: #050748;
-}
-
 .main-header {
     padding: 0 20px;
     height: 85px;
@@ -914,11 +908,13 @@ a.play-video::after {
 
 .hero-card-web {
     position: relative;
-    padding-top: 150px;
+    padding-top: 85px;
     padding-bottom: 100px;
     height: 100vh;
     align-items: center;
-    display: flex
+    display: flex;
+    flex-direction: column; 
+    align-items: stretch;
 }
 
 .hero-main-rp {
@@ -10172,29 +10168,306 @@ h1 {
     overflow: hidden;
     display: flex;
     align-items: center;
+    margin-bottom: 30px; /* space before hero content */
 }
 
 .ticker-track {
-    white-space: nowrap;
-    animation: scroll-left 25s linear infinite;
+    display: flex;
+    width: max-content;
+    animation: ticker-scroll 28s linear infinite;
 }
 
 .ticker-track span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
     white-space: nowrap;
-    font-size: 18px;
-    color: #fff;
-    font-weight: 700;
     padding-right: 60px;
-    margin-right: 80px;
 }
 
+/* pause on hover */
 .text-ticker:hover .ticker-track {
     animation-play-state: paused;
 }
 
+@keyframes ticker-scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+/* new section software development */
 
-@keyframes scroll-left {
-    from { transform: translateX(0%); }
-    to { transform: translateX(-50%); }
+.ta-sw-hero-section {
+    position: relative;
 }
 
+.ta-sw-hero-wrapper {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.ta-sw-hero-image-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.ta-sw-hero-bg-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center left;
+}
+
+.ta-sw-hero-overlay {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 80px 0;
+}
+
+.ta-sw-hero-content-box {
+    background-color: rgba(245, 246, 248, 0.97);
+    padding: 60px 50px;
+    
+}
+
+.ta-sw-hero-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+}
+
+.ta-sw-hero-subtitle {
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+.ta-sw-hero-description {
+    font-size: 1rem;
+    color: #4a4a4a;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.ta-sw-hero-features {
+    margin-bottom: 35px;
+}
+
+.ta-sw-hero-feature-item {
+    font-size: 1rem;
+    color: #4a4a4a;
+    margin-bottom: 18px;
+}
+
+.ta-sw-hero-feature-item strong {
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.ta-sw-hero-cta {
+    margin-top: 35px;
+}
+
+.ta-sw-hero-btn {
+    background-color: #0d6efd;
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 600;
+    padding: 16px 40px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+}
+.ta-sw-hero-btn:hover {
+    background-color: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+}
+/* =====     AI / CLOUD SECTION      ===== */
+
+.ta-sw-ai-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.ta-sw-ai-wrapper {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+
+.ta-sw-ai-image-wrap {
+    position: absolute;
+    
+}
+
+.ta-sw-ai-image-wrap::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: transparent;
+    z-index: 2;
+     border-radius: 1px;
+}
+
+.ta-sw-ai-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center right;
+}
+
+.ta-sw-ai-overlay {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    padding: 80px 0;
+}
+
+.ta-sw-ai-content-box {
+    background: rgba(245, 246, 248, 0.97);
+    padding: 60px 50px;
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.08);
+}
+
+.ta-sw-ai-title {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.ta-sw-ai-subtitle {
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: #333333;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+.ta-sw-ai-description {
+    font-size: 1rem;
+    color: #4a4a4a;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+.ta-sw-ai-features {
+    margin-bottom: 30px;
+}
+
+.ta-sw-ai-feature-item {
+    font-size: 1rem;
+    color: #4a4a4a;
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+
+.ta-sw-ai-feature-item strong {
+    color: #1a1a1a;
+    font-weight: 700;
+}
+.ta-sw-ai-cta {
+    margin-top: 30px;
+}
+.ta-sw-ai-btn {
+    display: inline-block;
+    background: #0d6efd;
+    color: #ffffff;
+    padding: 16px 40px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+    border-radius: 4px;
+}
+
+.ta-sw-ai-btn:hover {
+    background: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+}
+
+/* ===============================
+   RESPONSIVE
+   =============================== */
+
+@media (max-width: 991px) {
+    .ta-sw-ai-wrapper {
+        min-height: auto;
+    }
+
+    .ta-sw-ai-overlay {
+        padding: 60px 0;
+    }
+
+    .ta-sw-ai-content-box {
+        margin-top: 300px;
+        padding: 45px 35px;
+    }
+
+    .ta-sw-ai-bg-img {
+        height: 400px;
+    }
+
+    .ta-sw-ai-title {
+        font-size: 2.1rem;
+    }
+
+    .ta-sw-ai-subtitle {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .ta-sw-ai-content-box {
+        margin-top: 250px;
+        padding: 35px 25px;
+    }
+
+    .ta-sw-ai-title {
+        font-size: 1.7rem;
+    }
+
+    .ta-sw-ai-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .ta-sw-ai-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .ta-sw-ai-content-box {
+        margin-top: 220px;
+        padding: 30px 20px;
+    }
+
+    .ta-sw-ai-title {
+        font-size: 1.5rem;
+    }
+
+    .ta-sw-ai-subtitle {
+        font-size: 1rem;
+    }
+
+    .ta-sw-ai-feature-item {
+        font-size: 0.95rem;
+    }
+}

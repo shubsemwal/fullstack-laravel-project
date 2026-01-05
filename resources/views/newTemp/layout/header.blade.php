@@ -1,4 +1,4 @@
-<header class="header-pr nav-bg-b main-header fixed-top menu-dark dark-color-nav">
+<header class="header-pr nav-bg-b main-header navfix fixed-top menu-dark dark-color-nav">
     <div class="container-fluid m-pad">
         <div class="menu-header">
             <div class="dsk-logo"><a class="nav-brand" href="{{ route('home') }}">
@@ -8,15 +8,7 @@
             <div class="custom-nav" role="navigation">
                 <ul class="nav-list onepge">
                     <li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
-                    <li class="dropdown position-relative"><a href="{{ route('about') }}" class="menu-links">About</a>
-                        <ul class="dropdown-menu shadow">
-                            <li><a class="dropdown-item" href="#">Why T&amp;A</a></li>
-                            <li><a class="dropdown-item" href="#">Our Development Solutions</a></li>
-                            <li><a class="dropdown-item" href="#">Partnership</a></li>
-                            <li><a class="dropdown-item" href="#">AI First Approach</a></li>
-                            <li><a class="dropdown-item" href="#">Leadership Team</a></li>
-                        </ul>
-                    </li>
+                    <li class="position-relative"><a href="{{ route('about') }}" class="menu-links">About</a></li>
                     <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">Services</a>
                         <div class="dropdown-menu mega-menu shadow ">
                             <div class="row">
@@ -106,22 +98,7 @@
         {{-- <nav id="main-nav">
 			<ul class="first-nav">
 				<li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
-            <li class="dropdown position-relative">
-            <a href="{{ route('about') }}" class="menu-links dropdown-toggle ">About</a>
-             <div class="dropdown-menu mega-menu shadow">
-            <div class="row">
-                 <div class="col-md-3">
-                <ul class="mega-list list-unstyled">
-                    <li><a class="dropdown-item" href="#">Why T&amp;A</a></li>
-                    <li><a class="dropdown-item" href="#">Our Development Solutions</a></li>
-                    <li><a class="dropdown-item" href="#">Partnership</a></li>
-                    <li><a class="dropdown-item" href="#">AI First Approach</a></li>
-                    <li><a class="dropdown-item" href="#">Leadership Team</a></li>
-                </ul>
-            </div>
-            </div>
-            </div>
-            </li>
+            <li class="position-relative"><a href="{{ route('about') }}" class="menu-links dropdown-toggle ">About</a></li>
         <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">Services</a>
             <div class="dropdown-menu mega-menu shadow ">
                 <div class="row">
@@ -227,22 +204,7 @@
         {{-- <nav id="main-nav">
 			<ul class="first-nav">
 				<li><a href="#home" class="menu-links">Home</a></li>
-				<li class="dropdown position-relative">
-            <a href="{{ route('about') }}" class="menu-links dropdown-toggle ">About</a>
-             <div class="dropdown-menu mega-menu shadow">
-            <div class="row">
-                 <div class="col-md-3">
-                <ul class="mega-list list-unstyled">
-                    <li><a class="dropdown-item" href="#">Why T&amp;A</a></li>
-                    <li><a class="dropdown-item" href="#">Our Development Solutions</a></li>
-                    <li><a class="dropdown-item" href="#">Partnership</a></li>
-                    <li><a class="dropdown-item" href="#">AI First Approach</a></li>
-                    <li><a class="dropdown-item" href="#">Leadership Team</a></li>
-                </ul>
-            </div>
-            </div>
-            </div>
-            </li>
+				<li class="position-relative"><a href="{{ route('about') }}" class="menu-links dropdown-toggle ">About</a></li>
 				<li class="dropdown position-relative"><a href="#services" class="menu-links">Services</a>
                                     <div class="dropdown-menu mega-menu shadow ">
                             <div class="row">
