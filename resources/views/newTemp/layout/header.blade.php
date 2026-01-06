@@ -1,10 +1,28 @@
 <header class="header-pr nav-bg-b main-header navfix fixed-top menu-dark dark-color-nav">
     <div class="container-fluid m-pad">
         <div class="menu-header">
-            <div class="dsk-logo"><a class="nav-brand" href="{{ route('home') }}">
-                    <img src="{{ asset('images/t_and_a_dark.png') }}" alt="Logo" class="mega-white-logo" />
-                    <img src="{{ asset('images/t_and_a.png') }}" alt="Logo" class="mega-darks-logo" />
-                </a></div>
+            <div class="dsk-logo d-flex align-items-center w-100 justify-content-between">
+                <div>
+                    <a class="nav-brand" href="{{ route('home') }}">
+                        <img src="{{ asset('images/t_and_a_dark.png') }}" alt="Logo" class="mega-white-logo" />
+                        <img src="{{ asset('images/t_and_a.png') }}" alt="Logo" class="mega-darks-logo" />
+                    </a>
+
+                </div>
+                <div>
+                    <a class="toggle d-md-none me-2 d-flex align-items-center justify-content-center" href="#" id="menuToggle">
+                        <i class="fa fa-bars fs-4"></i>
+                    </a>
+                </div>
+
+                <!-- <div class="mobile-menu2"> -->
+                    <!-- <ul class="mob-nav2"> -->
+                        <!-- <li class="navm-"> -->
+                           
+                        <!-- </li> -->
+                    <!-- </ul> -->
+                <!-- </div> -->
+            </div>
             <div class="custom-nav" role="navigation">
                 <ul class="nav-list onepge">
                     <li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
@@ -80,26 +98,18 @@
                     <li><a href="{{ route('contact') }}" class="menu-links">Contact</a></li>
                 </ul>
             </div>
-            {{-- <div class="mobile-menu2">
-				<ul class="mob-nav2">
-					<li class="navm-">
-						<a class="toggle" href="#" id="menuToggle">
-							<span></span>
-						</a>
-					</li>
-				</ul>
-			</div> --}}
+           
         </div>
         <!--Mobile Menu-->
         <!-- Navigation Overlay -->
-        {{-- <div class="nav-overlay" id="navOverlay"></div> --}}
+         <div class="nav-overlay" id="navOverlay"></div>
 
         <!-- Main Navigation -->
-        {{-- <nav id="main-nav">
+        <nav id="main-nav">
 			<ul class="first-nav">
 				<li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
             <li class="position-relative"><a href="{{ route('about') }}" class="menu-links dropdown-toggle ">About</a></li>
-        <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">Services</a>
+            <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">Services</a>
             <div class="dropdown-menu mega-menu shadow ">
                 <div class="row">
                     <!-- Heading 1 -->
@@ -199,16 +209,15 @@
                 </a>
             </li>
         </ul>
-        </nav> --}}
+        </nav>
 
-        {{-- <nav id="main-nav">
+        <!-- <nav id="main-nav">
 			<ul class="first-nav">
 				<li><a href="#home" class="menu-links">Home</a></li>
 				<li class="position-relative"><a href="{{ route('about') }}" class="menu-links dropdown-toggle ">About</a></li>
 				<li class="dropdown position-relative"><a href="#services" class="menu-links">Services</a>
                                     <div class="dropdown-menu mega-menu shadow ">
                             <div class="row">
-                                <!-- Heading 1 -->
                                 <div class="col-md-3">
                                     <h6 class="mega-title mb-1">Web Development</h6>
                                     <ul class="mega-list list-unstyled">
@@ -224,7 +233,6 @@
                                         <li><a class="dropdown-item" href="#">JavaScript Development Outsourcing</a></li>
                                     </ul>
                                 </div>
-                                <!-- Heading 2 -->
                                 <div class="col-md-3">
                                     <h6 class="mega-title mb-1">Cloud</h6>
                                     <ul class="mega-list list-unstyled">
@@ -236,7 +244,6 @@
                                         <li><a class="dropdown-item" href="#">Site Reliability Engineering</a></li>
                                     </ul>
                                 </div>
-                                <!-- Heading 3 -->
                                 <div class="col-md-3">
                                     <h6 class="mega-title mb-1">Data & Analytics</h6>
                                     <ul class="mega-list list-unstyled">
@@ -254,7 +261,6 @@
                                         <li><a class="dropdown-item" href="#">SharePoint Development</a></li>
                                     </ul>
                                 </div>
-                                <!-- Heading 4 -->
                                 <div class="col-md-3">
                                     <h6 class="mega-title mb-1">Industries</h6>
                                     <ul class="mega-list list-unstyled">
@@ -306,7 +312,7 @@
 					</a>
 				</li>
 			</ul>
-		</nav> --}}
+		</nav> -->
     </div>
 </header>
 

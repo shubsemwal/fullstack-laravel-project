@@ -53,7 +53,7 @@
     <script src="{{ asset('newTemp/js/jquery.min.js') }}"></script>
     <script src="{{ asset('newTemp/js/bootstrap.bundle.min.js') }}"></script>
     <script src="{{ asset('newTemp/js/plugin.min.js') }}"></script>
-    <script src="{{ asset('newTemp/js/preloader.js') }}"></script>
+    <!-- <script src="{{ asset('newTemp/js/preloader.js') }}"></script> -->
     <script src="{{ asset('newTemp/js/dark-mode.js') }}"></script>
     <!--common script file-->
     <script src="{{ asset('newTemp/js/main.js') }}"></script>
