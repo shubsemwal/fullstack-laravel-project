@@ -10167,6 +10167,7 @@ h1 {
     background-color: #4F46E5;
     overflow: hidden;
     display: flex;
+    margin-top: -35px;
     align-items: center;
     margin-bottom: 30px; /* space before hero content */
 }
@@ -10196,10 +10197,14 @@ h1 {
     }
     to {
         transform: translateX(-50%);
+    }   
+}
+@media (max-width: 767px) {
+    .text-ticker {
+        margin-top: -66px;
     }
 }
 /* new section software development */
-
 .ta-sw-hero-section {
     position: relative;
 }
@@ -10294,6 +10299,34 @@ h1 {
     background-color: #f8f9fa;
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+}
+@media (max-width: 991px) {
+
+    .ta-sw-hero-wrapper {
+        display: block;
+        min-height: auto;
+    }
+
+    .ta-sw-hero-image-container {
+        position: relative;
+        height: 260px;
+    }
+
+    .ta-sw-hero-bg-image {
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .ta-sw-hero-overlay {
+        position: relative;
+        padding: 30px 0;
+    }
+
+    .ta-sw-hero-content-box {
+        padding: 30px 24px;
+    }
+
 }
 /* =====     AI / CLOUD SECTION      ===== */
 
@@ -10405,69 +10438,34 @@ h1 {
 /* ===============================
    RESPONSIVE
    =============================== */
-
 @media (max-width: 991px) {
+
     .ta-sw-ai-wrapper {
+        display: block;
         min-height: auto;
+        position: relative;
     }
 
-    .ta-sw-ai-overlay {
-        padding: 60px 0;
-    }
-
-    .ta-sw-ai-content-box {
-        margin-top: 300px;
-        padding: 45px 35px;
+    .ta-sw-ai-image-wrap {
+        position: relative;
+        width: 100%;
+        height: 260px;
     }
 
     .ta-sw-ai-bg-img {
-        height: 400px;
-    }
-
-    .ta-sw-ai-title {
-        font-size: 2.1rem;
-    }
-
-    .ta-sw-ai-subtitle {
-        font-size: 1.2rem;
-    }
-}
-
-@media (max-width: 767px) {
-    .ta-sw-ai-content-box {
-        margin-top: 250px;
-        padding: 35px 25px;
-    }
-
-    .ta-sw-ai-title {
-        font-size: 1.7rem;
-    }
-
-    .ta-sw-ai-subtitle {
-        font-size: 1.1rem;
-    }
-
-    .ta-sw-ai-btn {
         width: 100%;
-        text-align: center;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
     }
-}
 
-@media (max-width: 576px) {
+    .ta-sw-ai-overlay {
+        position: relative;
+        padding: 30px 0;
+    }
+
     .ta-sw-ai-content-box {
-        margin-top: 220px;
-        padding: 30px 20px;
+        padding: 30px 24px;
     }
 
-    .ta-sw-ai-title {
-        font-size: 1.5rem;
-    }
-
-    .ta-sw-ai-subtitle {
-        font-size: 1rem;
-    }
-
-    .ta-sw-ai-feature-item {
-        font-size: 0.95rem;
-    }
 }
