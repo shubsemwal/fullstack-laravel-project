@@ -11,7 +11,7 @@
                 </div>
                 <div>
                     <a class="toggle d-md-none me-2 d-flex align-items-center justify-content-center" href="#" id="menuToggle">
-                        <i class="fa fa-bars fs-4"></i>
+                 <i class="fa fa-bars fs-4 text-white"></i>
                     </a>
                 </div>
 
@@ -102,8 +102,7 @@
         </div>
         <!--Mobile Menu-->
         <!-- Navigation Overlay -->
-         <div class="nav-overlay" id="navOverlay"></div>
-
+        <!-- <div class="nav-overlay" id="navOverlay"></div> -->
         <!-- Main Navigation -->
         <nav id="main-nav">
 			<ul class="first-nav">

@@ -18,6 +18,9 @@
         insertBack: true,
     };
     var e = f.hcOffcanvasNav(b);
+    setTimeout(function () {
+        g('.nav-wrapper-0 .nav-title').html('<img src="/images/t_and_a.png" class="menu-logo" alt="T&A IT Solutions"> T&A IT Solutions');
+    }, 100);
     function h() {
         if (g(window).scrollTop() >= 80) {
             g(".navfix").addClass("sticky");

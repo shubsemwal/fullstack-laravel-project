@@ -7,6 +7,7 @@
 <!--Start Hero-->
 <section class="hero-card-web mobile-app-" id="home">
     <!-- Animated text strip (TOP of hero) -->
+    <div class="container-fluid p-0">
     <div class="text-ticker">
         <div class="ticker-track">
             <span> Hire Pre-Vetted Engineers (2-week Risk-Free Trial)</span>
@@ -21,9 +22,10 @@
             <span> Book a Strategy Call</span>
         </div>
     </div>
+    </div>
     <div class="hero-main-rp container-fluid">
-        <div class="row">
-            <div class="col-lg-6 v-center">
+        <div class="row align-items-center">
+            <div class="col-lg-6 v-center pl-0 pr-0">
                 <div class="hero-heading-sec2 niwax" data-rellax-speed="3">
                     <h1 class="wow fadeIn" data-wow-delay="0.2s">T&A IT Solutions – Your Software Development Partner</h1>
                     <p class="wow fadeIn" data-wow-delay="0.4s"> We are a software development company, and we work accordingly to deliver advanced technology and future-ready solutions for business growth.</p>
@@ -478,7 +480,7 @@
 <!--End Portfolio-->
 
 <!-- languagesSection-->
-<section class="hero-section">
+<section class=".languages-section-container">
     <h1>Your Technology Partner with Diverse Expertise</h1>
     <p class="subtitle">Top 1% experts well-versed in varied modern-day, software development technologies.</p>
 
