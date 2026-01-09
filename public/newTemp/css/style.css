@@ -6811,7 +6811,7 @@ body.nav-open {
 }
 
 .hc-offcanvas-nav:not(.touch-device) li:not(.custom-content) a:hover {
-    background: #101010
+    background: #f7e9e93d;
 }
 
 .hc-offcanvas-nav ul:first-of-type:not(:first-child)>li:first-child:not(.nav-back):not(.nav-close)>a {
@@ -6825,8 +6825,8 @@ body.nav-open {
 
 .hc-offcanvas-nav li.nav-back a,
 .hc-offcanvas-nav li.nav-close a {
-    background: #fff;
-    color: #101010
+    /* background: #fff;
+    color: #101010 */
 }
 
 .hc-offcanvas-nav li.nav-back a:hover,
@@ -9720,7 +9720,7 @@ a.smllbtnn {
 /* Navigation List Styles */
 .first-nav {
     list-style: none;
-    padding: 80px 0 20px 0;
+    padding: px 0 20px 0;
 }
 
 .first-nav li {

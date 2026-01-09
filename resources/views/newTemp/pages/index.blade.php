@@ -27,7 +27,7 @@
         <div class="row align-items-center">
             <div class="col-lg-6 v-center pl-0 pr-0">
                 <div class="hero-heading-sec2 niwax" data-rellax-speed="3">
-                    <h1 class="wow fadeIn" data-wow-delay="0.2s">T&A IT Solutions – Your Software Development Partner</h1>
+                    <h1 class="wow fadeIn text-start" data-wow-delay="0.2s">T&A IT Solutions – Your Software Development Partner</h1>
                     <p class="wow fadeIn" data-wow-delay="0.4s"> We are a software development company, and we work accordingly to deliver advanced technology and future-ready solutions for business growth.</p>
                     <div class="content-sec  d-flex mt30 v-center text-w wow fadeIn" data-wow-delay="0.6s">
                         <div class="mr25"><a href="#" class="btn-main bg-btn4 lnk">Start a Project <i class="fas fa-chevron-right fa-icon"></i><span class="circle"></span></a></div>
