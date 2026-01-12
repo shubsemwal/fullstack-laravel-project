@@ -1093,11 +1093,11 @@ a.play-video::after {
 }
 
 .btn-main {
-    font-size: 16px;
+    font-size: 23px;
     font-weight: 400;
     font-family: Poppins, sans-serif;
     padding: 0 32px;
-    line-height: 56px;
+    line-height: 28px;
     text-align: center;
     outline: 0;
     background-color: #ff1f8e;
@@ -4732,8 +4732,8 @@ h3 a {
 }
 
 .hero-heading-sec2 h1 {
-    font-size: 55px;
-    line-height: 67px;
+    font-size: 46px;
+    line-height: 62px;
     font-weight: 900;
     display: inline-block;
     background: linear-gradient(90deg, #af6dff 0, #ff448e 25%, #ff9d57 50%, #ff38d3 75%, #00ffdc 100%);
@@ -4748,7 +4748,8 @@ h3 a {
 .hero-heading-sec2>p {
     color: #fff000;
     font-size: 18px;
-    margin: 40px 0
+    margin: 40px 0;
+    text-align: left;
 }
 
 .wide-sblock {
@@ -10262,7 +10263,6 @@ h1 {
     position: relative;
     z-index: 2;
     width: 100%;
-    padding: 80px 0;
     overflow-x: hidden;
 }
 
@@ -10351,17 +10351,20 @@ h1 {
 
     .ta-sw-hero-overlay {
         position: relative;
-        padding: 30px 0;
     }
 
     .ta-sw-hero-content-box {
-        padding: 30px 24px;
+        padding: 0px 24px;
     }
 
 }
 .ta-sw-hero-title {
-        font-size: 1.8rem;
-        line-height: 1.3;
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    text-align: left;
+    margin-bottom: 20px;
+    line-height: 1.2;
     }
 
     .ta-sw-hero-subtitle {
@@ -10382,7 +10385,6 @@ h1 {
 .ta-sw-ai-section {
     position: relative;
     overflow: hidden;
-    margin-top: 25px;
 }
 
 .ta-sw-ai-wrapper {
@@ -10514,11 +10516,11 @@ h1 {
 
     .ta-sw-ai-overlay {
         position: relative;
-        padding: 30px 0;
+        padding: 0px 0;
     }
 
     .ta-sw-ai-content-box {
-        padding: 30px 24px;
+        padding: 0px 24px;
     }
 
 }

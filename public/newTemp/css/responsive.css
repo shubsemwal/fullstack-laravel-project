@@ -82,7 +82,8 @@
     }
 
     .mobile-app- .hero-heading-sec2>p {
-        margin: 30px 0 0 0
+        margin: 30px 0 0 0;
+        text-align: left;
     }
 
     .mobile-app- .app-hero-bnr img {
@@ -122,7 +123,8 @@
         display: inline-flex;
         justify-content: center;
         white-space: nowrap;
-        align-items: center
+        align-items: center;
+        height: 55px;
     }
 
     .hero-card-web {
@@ -613,8 +615,16 @@
 
     .hero-heading-sec2 h1 {
         font-size: 40px;
-        line-height: 50px
+        line-height: 50px;
+        text-align: center;
     }
+    @media (max-width: 768px) {
+  .hero-heading-sec2 > p {
+    font-size: 14px;         
+    margin: 20px 10px;        
+    text-align: left;         
+  }
+}
 
     .sctxt {
         font-size: 40px
@@ -745,7 +755,8 @@
 
     .title-hero-oth p {
         font-size: 20px;
-        margin: 20px 0 0 0
+        margin: 20px 0 0 0;
+        text-align: center;
     }
 
     .hero-heading-sec>p {
@@ -847,7 +858,8 @@
     .btn-main {
         width: max-content;
         margin: 0 auto;
-        display: block
+        display: block;
+        line-height: 2.5;
     }
 
     .hero-section {
@@ -1120,7 +1132,8 @@
 
     p {
         font-size: 17px;
-        line-height: 28px
+        line-height: 28px;
+        text-align: left;
     }
 
     .row-forfullcard {
