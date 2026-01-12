@@ -1,4 +1,4 @@
-<header class="header-pr nav-bg-b main-header navfix fixed-top menu-dark dark-color-nav">
+<header class="header-pr nav-bg-b main-header navfix fixed-top menu-dark dark-color-nav sticky">
     <div class="container-fluid m-pad">
         <div class="menu-header">
             <div class="dsk-logo d-flex align-items-center w-100 justify-content-between">
@@ -11,7 +11,7 @@
                 </div>
                 <div>
                     <a class="toggle d-md-none me-2 d-flex align-items-center justify-content-center" href="#" id="menuToggle">
-                 <i class="fa fa-bars fs-4 text-white"></i>
+                 <i class="fa fa-bars fs-4 text-white nav-toggle"></i>
                     </a>
                 </div>
 
@@ -35,7 +35,7 @@
                                     <h6 class="mega-title mb-1">Web Development</h6>
                                     <ul class="mega-list list-unstyled">
                                         <li><a class="dropdown-item" href="#">Custom Software Developement</a></li>
-                                        <li><a class="dropdown-item" href="#">React Development</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('react.development') }}">React Development</a></li>
                                         <li><a class="dropdown-item" href="#">Mobile App Services</a></li>
                                         <li><a class="dropdown-item" href="#">.Net Development Services</a></li>
                                         <li><a class="dropdown-item" href="#">PHP Development Services</a></li>
@@ -107,7 +107,7 @@
         <nav id="main-nav">
 			<ul class="first-nav">
 				<li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
-            <li class="position-relative"><a href="{{ route('about') }}" class="menu-links dropdown-toggle ">About</a></li>
+            <li class="position-relative"><a href="{{ route('about') }}" class="menu-links ">About</a></li>
             <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">Services</a>
             <div class="dropdown-menu mega-menu shadow ">
                 <div class="row">

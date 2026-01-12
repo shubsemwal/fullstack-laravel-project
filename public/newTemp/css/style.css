@@ -559,6 +559,15 @@ div.custom-nav>ul>li.sbmenu>a:after {
     color: #050748
 }
 
+.header-pr .nav-toggle {
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+/* When sticky class is active → icon BLACK */
+.header-pr.sticky .nav-toggle {
+    color: #000 !important;
+}
 .main-header .mega-white-logo,
 .main-header.sticky .mega-white-logo,
 .nav-bg-b.main-header.sticky .mega-white-logo {
@@ -1097,15 +1106,21 @@ a.play-video::after {
     font-weight: 400;
     font-family: Poppins, sans-serif;
     padding: 0 32px;
-    line-height: 28px;
+    height: 55px;
     text-align: center;
     outline: 0;
     background-color: #ff1f8e;
     border: none;
     -webkit-border-radius: 100px;
     border-radius: 100px;
-    display: inline-block;
-    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    white-space: nowrap;
+    flex-wrap: nowrap;
+    width: max-content;
+    outline: 0;
+    line-height: normal;
+    align-items: center;
     -webkit-box-shadow: 0 10px 15px 0 rgba(233, 30, 99, .15);
     box-shadow: 0 10px 15px 0 rgba(233, 30, 99, .15)
 }
@@ -10319,6 +10334,7 @@ h1 {
     font-weight: 600;
     padding: 16px 40px;
     border-radius: 4px;
+    line-height: 1.3;
     text-decoration: none;
     display: inline-block;
 }
@@ -10545,4 +10561,85 @@ h1 {
     pointer-events: auto;
     z-index: 9999;
 }
-
+/* Breadcrumb Styling */
+    .breadcrumb-section {
+        font-size: 0.9rem;
+    }
+    
+    .breadcrumb-item + .breadcrumb-item::before {
+        content: "/";
+        color: #6c757d;
+    }
+    
+    .breadcrumb-item a {
+        color: #6c757d;
+        transition: color 0.3s ease;
+    }
+    
+    .breadcrumb-item a:hover {
+        color: #ff6633;
+    }
+    
+    .breadcrumb-item.active {
+        color: #1a2332;
+    }
+    
+    /* Expertise Card Styling */
+    .expertise-card {
+        transition: all 0.4s ease;
+        background-color: #ffffff;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+    
+    .expertise-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    }
+    
+    .expertise-card:hover .icon-box {
+        background-color: #ff6633;
+        border-color: #ff6633;
+        transform: scale(1.1) rotate(5deg);
+    }
+    
+    .expertise-card:hover .icon-box svg {
+        fill: #ffffff;
+    }
+    
+    .icon-box {
+        transition: all 0.4s ease;
+    }
+    
+    .icon-box svg {
+        transition: fill 0.4s ease;
+    }
+    
+    .expertise-card .card-title {
+        transition: color 0.3s ease;
+    }
+    
+    .expertise-card:hover .card-title {
+        color: #ff6633;
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+        .expertise-section h2 {
+            font-size: 2rem;
+        }
+        
+        .expertise-section p {
+            font-size: 1rem;
+        }
+        
+        .icon-box {
+            width: 60px;
+            height: 60px;
+        }
+        
+        .icon-box svg {
+            width: 30px;
+            height: 30px;
+        }
+    }
