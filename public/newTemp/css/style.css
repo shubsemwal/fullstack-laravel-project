@@ -3250,7 +3250,6 @@ footer.ftshap:before {
     color: inherit;
     margin: 0 4px 8px 0;
     display: inline-block;
-    background: #F6F5FA
 }
 
 .blog-categories ul li:first-child a {
@@ -10561,85 +10560,853 @@ h1 {
     pointer-events: auto;
     z-index: 9999;
 }
-/* Breadcrumb Styling */
-    .breadcrumb-section {
-        font-size: 0.9rem;
+/* ================================
+   REACT DEVELOPMENT PAGE STYLES
+================================ */
+
+/* Section */
+.react-dev-hero {
+    background-color: #1a2332;
+    color: #ffffff;
+    padding: 80px 0;
+}
+
+/* Container */
+.react-dev-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Row */
+.react-dev-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Left Content */
+.react-dev-left {
+    flex: 0 0 58%;
+}
+
+.react-dev-title {
+    font-size: 44px;
+    font-weight: 700;
+    color: #ff6633;
+    margin-bottom: 20px;
+}
+
+.react-dev-description {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #e5e7eb;
+}
+
+/* List */
+.react-dev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.react-dev-list li {
+    font-size: 16px;
+    margin-bottom: 14px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.react-dev-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #ff6633;
+    font-size: 22px;
+    line-height: 1;
+}
+
+/* Right Form */
+.react-dev-right {
+    flex: 0 0 42%;
+}
+
+.react-dev-form-card {
+    background: #ffffff;
+    color: #1a2332;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.react-dev-form-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+/* Form inputs */
+.react-dev-form-card input,
+.react-dev-form-card textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    outline: none;
+}
+
+.react-dev-form-card textarea {
+    resize: none;
+}
+
+/* Button */
+.react-dev-submit-btn {
+    width: 100%;
+    background-color: #ff6633;
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 14px 0;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.react-dev-submit-btn:hover {
+    background-color: #e6552d;
+    transform: translateY(-1px);
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 991px) {
+    .react-dev-row {
+        flex-direction: column;
     }
-    
-    .breadcrumb-item + .breadcrumb-item::before {
-        content: "/";
-        color: #6c757d;
+
+    .react-dev-left,
+    .react-dev-right {
+        flex: 0 0 100%;
     }
-    
-    .breadcrumb-item a {
-        color: #6c757d;
-        transition: color 0.3s ease;
+
+    .react-dev-title {
+        font-size: 32px;
     }
-    
-    .breadcrumb-item a:hover {
-        color: #ff6633;
+}
+.react-dev-card-section {
+    background-color: #f3f7ff;
+}
+
+.react-dev-card-heading h2{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #000;
+}
+.react-dev-card-heading p {
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-bottom: 60px;
+    color: #000;
+}
+/* Trusted company section */
+/* MAIN SECTION */
+.fs-trusted-strip {
+    border-top: 1px solid #f0f0f0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* FORCE ONE LINE */
+.fs-trusted-row {
+    display: flex;
+    align-items: center;
+}
+
+/* LEFT SIDE TEXT */
+.fs-trusted-left {
+    display: flex;
+    align-items: center;
+}
+
+.fs-trusted-title {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #111;
+}
+
+.fs-trusted-title em {
+    font-style: normal;
+    color: #0d6efd; /* blue highlight */
+}
+
+/* RIGHT SIDE LOGOS */
+.fs-trusted-right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.fs-trusted-logos {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* SAME HEIGHT & WIDTH FOR ALL LOGOS */
+.fs-trusted-logos img {
+    width: 120px;
+    height: 48px;
+    object-fit: contain;
+    filter: grayscale(100%);
+    opacity: 0.85;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.fs-trusted-logos img:hover {
+    filter: grayscale(0);
+    opacity: 1;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE (STACK ON MOBILE) */
+@media (max-width: 992px) {
+    .fs-trusted-row {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
     }
-    
-    .breadcrumb-item.active {
-        color: #1a2332;
+
+    .fs-trusted-right {
+        justify-content: center;
     }
-    
-    /* Expertise Card Styling */
-    .expertise-card {
-        transition: all 0.4s ease;
-        background-color: #ffffff;
-        cursor: pointer;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+    .fs-trusted-logos {
+        flex-wrap: wrap;
+        justify-content: center;
     }
-    
-    .expertise-card:hover {
-        transform: translateY(-10px);
-        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+/* end of trusted card section */
+
+/* ======================================
+   REACT DEV CARDS
+/* GRID → 3 cards per row */
+.react-dev-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+/* CARD */
+.react-dev-card {
+    background: #ffffff;
+    border-radius: 28px;
+    padding: 40px 32px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+    transition: all 0.35s ease;
+}
+
+.react-dev-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 60px rgba(255, 102, 51, 0.25);
+}
+
+/* ICON */
+.react-dev-card-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    border: 2px solid #ff6633;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.react-dev-card-icon i {
+    font-size: 26px;
+    color: #ff6633;
+}
+
+/* TEXT */
+.react-dev-card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+    color: #000;
+}
+
+.react-dev-card-text {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #333;
+}
+/* ======================================
+   FSX PROCESS – PARENT WRAPPER
+   (inherits container behavior)
+====================================== */
+.fsx-process-wrapper {
+    margin: 0 auto;
+    padding-left: 40px;
+    padding-right: 40px;
+    max-width: 1250px;
+    position: relative;
+}
+
+/* ======================================
+   FSX GRID (same as inner-progress-step)
+====================================== */
+.fsx-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+/* ======================================
+   FSX CARD (same as inner-progress-step-item)
+====================================== */
+.fsx-process-card {
+    position: relative;
+    text-align: center;
+}
+
+/* ======================================
+   ICON BLOCK (child component)
+====================================== */
+.fsx-process-icon {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fsx-process-icon i {
+    font-size: 36px;
+    color: #6c63ff;
+}
+
+/* ======================================
+   STEP TAG
+====================================== */
+.fsx-step-tag {
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #6c63ff;
+    text-align: start;
+}
+
+/* ======================================
+   CONTENT BLOCK
+   (same as .progress-step-content)
+====================================== */
+/* ======================================
+   FSX PROCESS WRAPPER
+====================================== */
+.fsx-process-wrapper {
+    margin: 0 auto;
+    max-width: 1250px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+/* ======================================
+   PROCESS GRID
+====================================== */
+.fsx-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 100px;
+}
+
+/* ======================================
+   PROCESS CARD (STEP 1–4)
+====================================== */
+.fsx-process-card {
+    position: relative;
+    border: 1.5px solid #e5e5e5;
+    border-radius: 15px;
+    padding: 35px 30px;
+    background: #f3f7ff;
+    height: 100%;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+    /* keeps content aligned consistently */
+    display: flex;
+    flex-direction: column;
+}
+.fsx-process-heading {
+    margin: 60px 0;
+    text-align: center;
+}
+
+/* ======================================
+   HOVER BORDER EFFECT
+====================================== */
+.fsx-process-card:hover {
+    border-color: #0d6efd; /* Bootstrap blue */
+    box-shadow: 0 8px 22px rgba(13, 110, 253, 0.15);
+}
+
+/* ======================================
+   ICON SECTION
+====================================== */
+.fsx-process-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* matches left text */
+}
+
+/* ======================================
+   STEP TAG
+====================================== */
+.fsx-step-tag {
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #6c63ff;
+}
+
+/* ======================================
+   TITLE (YOUR EXISTING RULE – KEPT)
+====================================== */
+.fsx-process-title {
+    margin-top: 40px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    text-align: left;
+}
+
+/* ======================================
+   DESCRIPTION (YOUR EXISTING RULE – KEPT)
+====================================== */
+.fsx-process-desc {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    text-align: left;
+}
+
+/* ======================================
+   CTA SECTION
+====================================== */
+.fsx-process-cta {
+    margin-top: 80px;
+    text-align: center;
+}
+
+/* ======================================
+   BUTTON
+====================================== */
+.fsx-primary-btn {
+    display: inline-block;
+    padding: 14px 36px;
+    border-radius: 30px;
+    background: #6c63ff;
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 10px;    
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.fsx-primary-btn:hover {
+    transform: translateY(-2px);
+    background: #5848e5;
+}
+
+/* ======================================
+   RESPONSIVE BREAKPOINTS
+====================================== */
+@media (max-width: 1200px) {
+    .fsx-process-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 60px;
     }
-    
-    .expertise-card:hover .icon-box {
-        background-color: #ff6633;
-        border-color: #ff6633;
-        transform: scale(1.1) rotate(5deg);
+}
+
+@media (max-width: 768px) {
+    .fsx-process-wrapper {
+        padding-left: 20px;
+        padding-right: 20px;
     }
-    
-    .expertise-card:hover .icon-box svg {
-        fill: #ffffff;
+
+    .fsx-process-grid {
+        grid-template-columns: 1fr;
+        grid-gap: 50px;
     }
-    
-    .icon-box {
-        transition: all 0.4s ease;
+
+    .fsx-process-title {
+        font-size: 18px;
     }
-    
-    .icon-box svg {
-        transition: fill 0.4s ease;
+
+    .fsx-process-desc {
+        font-size: 14px;
     }
-    
-    .expertise-card .card-title {
-        transition: color 0.3s ease;
+}
+/* =========================
+   Fullstack Dev Testimonial
+========================= */
+
+.fs-testimonial-section {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 50px 15px;
+}
+
+.fs-testimonial-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.fs-testimonial-subtitle {
+    font-size: 16px;
+    color: #555;
+    margin-top: 10px; /* new line under heading */
+}
+
+/* Slider Wrapper */
+.fs-testimonial-slider-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Slider cards container */
+.fs-testimonial-slider {
+    display: flex;
+    gap: 24px;
+    transition: transform 0.6s ease;
+}
+
+/* Testimonial card */
+.fs-testimonial-card {
+    flex: 0 0 48%; 
+    max-width: 48%;
+    background: #d4dfee5e;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+/* Style for testimonial "More Testimonials" link */
+.fs-more-testimonials a {
+    text-decoration: auto; 
+    background-color: #3498db; 
+    border-radius: 5px; 
+    height: 30px; 
+    padding: 5px 10px; 
+    display: inline-flex; 
+    align-items: center;
+    color: #ffffff; 
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.fs-more-testimonials a:hover {
+    background-color: #217dbb; 
+    color: #fff; 
+    text-decoration: none;
+}
+
+.fs-testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+.fs-testimonial-top h6 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.fs-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Card text */
+.fs-testimonial-content p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+/* Right Arrow */
+.fs-testimonial-arrow {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fs-testimonial-arrow:hover {
+    background: #111;
+    color: #fff;
+}
+
+/* More Testimonials Button */
+.fs-more-testimonials {
+    text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .fs-testimonial-card {
+        flex: 0 0 80%;
+        max-width: 80%;
     }
-    
-    .expertise-card:hover .card-title {
-        color: #ff6633;
+}
+
+@media (max-width: 576px) {
+    .fs-testimonial-slider {
+        flex-direction: column;
     }
-    
-    /* Responsive adjustments */
-    @media (max-width: 768px) {
-        .expertise-section h2 {
-            font-size: 2rem;
-        }
-        
-        .expertise-section p {
-            font-size: 1rem;
-        }
-        
-        .icon-box {
-            width: 60px;
-            height: 60px;
-        }
-        
-        .icon-box svg {
-            width: 30px;
-            height: 30px;
-        }
+    .fs-testimonial-arrow {
+        position: static !important;
+        margin: 10px 0;
     }
+}
+
+/* ================================
+   FULL STACK TEAM SECTION
+================================ */
+
+.fs-team-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    font-family: Roboto, sans-serif;
+}
+
+/* ---------- Heading ---------- */
+.fs-team-heading {
+    text-align: center;
+    max-width: 950px;
+    margin: 0 auto 50px;
+}
+
+.fs-team-heading h2 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 12px;
+}
+
+.fs-team-heading p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+}
+
+.fs-team-heading a {
+    color: #ff6a00;
+    text-decoration: none;
+}
+
+.fs-team-heading a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Two Column Layout ---------- */
+.fs-team-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* ---------- Accordion Columns ---------- */
+.fs-team-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* ---------- Card ---------- */
+.fs-team-item {
+    background: #f2f6ff;
+    border-radius: 18px;
+    padding: 24px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+.fs-team-item:hover {
+    border-color: #ff6a00;
+}
+
+/* Active (expanded) */
+.fs-team-item.active {
+    background: #ffffff;
+    border-color: #ff6a00;
+}
+
+/* ---------- Icon + Title ---------- */
+.fs-team-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid #ff6a00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+}
+
+.fs-team-icon img {
+    width: 34px;
+    height: auto;
+}
+
+.fs-team-item h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+/* ---------- Content ---------- */
+.fs-team-content {
+    display: none;
+}
+
+.fs-team-item.active .fs-team-content {
+    display: block;
+}
+
+.fs-team-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #444;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+    .fs-team-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .fs-team-heading h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .fs-team-heading h2 {
+        font-size: 26px;
+    }
+
+    .fs-team-item h3 {
+        font-size: 18px;
+    }
+}
+/* COMMON WRAPPER */
+.tech-tabs-table-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  font-family: Roboto, sans-serif;
+}
+
+/* Titles */
+.tt-acc-title h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.tabs-acc-wrapper{
+    margin: 20px 0px 20px 0px;
+}
+
+/* Tabs */
+.tabs ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  border-bottom: 1px solid #dbe7ff;
+}
+
+.tabs ul li a {
+  padding: 10px 0;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+.tabs ul li a.active {
+  color: #0d6efd;
+}
+
+.tabs ul li a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 3px;
+  background: #0d6efd;
+}
+
+/* Tab Content */
+.item {
+  display: none;
+  margin-top: 20px;
+}
+
+.item.active {
+  display: block;
+}
+
+/* Pills */
+.item-content span {
+  display: inline-block;
+  margin: 8px 10px 0 0;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #eaf2ff;
+  border: 1px solid #0d6efd;
+  color: #0d6efd;
+  font-size: 14px;
+}
+
+/* Table */
+.comp-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+}
+
+.comp-table th {
+  background: #0d6efd;
+  color: #fff;
+  padding: 12px;
+}
+
+.comp-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
