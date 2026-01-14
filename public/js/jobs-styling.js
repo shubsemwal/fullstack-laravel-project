@@ -66,4 +66,81 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+// Created by Our Seasoned Full Stack Developers
 
+const sliderWrapper = document.getElementById("fsSliderWrapper");
+const slides = document.querySelectorAll(".fs-slide");
+const dotsContainer = document.getElementById("fsDots");
+
+let currentIndex = 0;
+let autoSlide;
+
+/* Create dots */
+slides.forEach((_, index) => {
+    const dot = document.createElement("div");
+    dot.classList.add("fs-dot");
+    if (index === 0) dot.classList.add("active");
+
+    dot.addEventListener("click", () => {
+        goToSlide(index);
+        resetAutoSlide();
+    });
+
+    dotsContainer.appendChild(dot);
+});
+
+const dots = document.querySelectorAll(".fs-dot");
+
+/* Go to slide */
+function goToSlide(index) {
+    currentIndex = index;
+    sliderWrapper.style.transform = `translateX(-${index * 100}%)`;
+
+    dots.forEach(dot => dot.classList.remove("active"));
+    dots[index].classList.add("active");
+}
+
+/* Next slide */
+function nextSlide() {
+    currentIndex = (currentIndex + 1) % slides.length;
+    goToSlide(currentIndex);
+}
+
+/* Auto slide */
+function startAutoSlide() {
+    autoSlide = setInterval(nextSlide, 3000);
+}
+
+function stopAutoSlide() {
+    clearInterval(autoSlide);
+}
+
+function resetAutoSlide() {
+    stopAutoSlide();
+    startAutoSlide();
+}
+
+/* Pause on hover */
+sliderWrapper.addEventListener("mouseenter", stopAutoSlide);
+sliderWrapper.addEventListener("mouseleave", startAutoSlide);
+
+/* Init */
+startAutoSlide();
+
+// FAQ section js
+
+function toggleFAQ(element) {
+    const item = element.parentElement;
+    const allItems = document.querySelectorAll('.clx-faq-item');
+
+    allItems.forEach(i => {
+        if (i !== item) i.classList.remove('active');
+    });
+
+    item.classList.toggle('active');
+}
+
+function handleSubmit(e) {
+    e.preventDefault();
+    alert("Form submitted successfully!");
+}

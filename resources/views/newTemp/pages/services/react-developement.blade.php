@@ -552,8 +552,443 @@
     </div>
 
   </div>
+<div class="fs-job-cta-wrapper text-center mt-5 mb-5">
+  <a href="#form-section" class="fs-job-cta-btn btn btn-primary">
+    Talk to Our Experts
+  </a>
+</div>
+</div>
+<section class="fs-hire-benefits-section">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="fs-hire-heading text-center">
+      <h2>
+        <span class="text-white">Why</span>
+        Hire a Professional Full Stack Developer
+        <span class="text-white">from Clarion Tech</span>
+      </h2>
+      <p class="fs-hire-subtext">
+        Clarion's Java developers possess a fervent passion for coding, coupled with industry-relevant talent.
+      </p>
+    </div>
+
+    <!-- Benefits Grid -->
+    <div class="fs-hire-benefits-grid">
+
+      <!-- Item 1 -->
+      <div class="fs-hire-benefit-card">
+        <img src="https://www.clariontech.com/hs-fs/hubfs/completed-task.png" alt="Projects Delivered">
+        <p>Delivered 1500+ Successful Full Stack Software Development Projects Worldwide.</p>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="fs-hire-benefit-card">
+        <img src="https://www.clariontech.com/hs-fs/hubfs/review.png" alt="Client Ratings">
+        <p>90% Positive Client Ratings (4/5 or Higher).</p>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="fs-hire-benefit-card">
+        <img src="https://www.clariontech.com/hs-fs/hubfs/experience.png" alt="Experience">
+        <p>Full Stack Developers With More Than 5+ Years Experience.</p>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="fs-hire-benefit-card">
+        <img src="https://www.clariontech.com/hs-fs/hubfs/support%20(1)-1.png" alt="Support">
+        <p>Additional Support: Project Manager, Quality Auditor, Service Delivery Manager.</p>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="fs-hire-benefit-card">
+        <img src="https://www.clariontech.com/hs-fs/hubfs/hour-glass.png" alt="Learning Time">
+        <p>Full Stack Developers Allocated 20 Hours per Quarter for Self-learning.</p>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="fs-hire-benefit-card">
+        <img src="https://www.clariontech.com/hs-fs/hubfs/future.png" alt="Future Ready">
+        <p>We Inspire and Train our Full Stack Developers to Learn New Technologies Every Day.</p>
+      </div>
+
+    </div>
+
+  </div>
+  <!-- Overlay -->
+  <div class="fs-hire-overlay"></div>
+</section>
+{{-- Why Choose Clarion Section --}}
+<section class="fs-choose-clarion-section py-5">
+    <div class="container">
+
+        {{-- Section Header --}}
+        <div class="fs-choose-clarion-header text-center mb-5">
+            <h2 class="fw-bold">
+                Why Choose Clarion Over Freelancers
+            </h2>
+            <p class="text-muted mt-3 mx-auto" style="max-width: 850px;">
+                Clarion has been helping global businesses across various industries
+                exceed their business goals and deliver measurable outcomes.
+                We are a trusted offshore technology outsourcing company backed by
+                top 1% full stack engineers.
+            </p>
+        </div>
+
+        {{-- Cards Row --}}
+        <div class="row g-4">
+
+            {{-- Card 1 --}}
+            <div class="col-lg-3 col-md-6">
+                <div class="fs-clarion-card h-100">
+                    <h4>Top 1% Full Stack Developers</h4>
+                    <p>
+                        Freelancers may lack the needed skills and competencies.
+                        Clarion helps you hire PHP, .NET, and Python full stack
+                        engineers who build KPI-driven solutions.
+                    </p>
+                </div>
+            </div>
+
+            {{-- Card 2 --}}
+            <div class="col-lg-3 col-md-6">
+                <div class="fs-clarion-card h-100">
+                    <h4>On-Demand Scalability & Flexibility</h4>
+                    <p>
+                        Avoid delays and quality issues. Our full stack teams scale
+                        seamlessly with faster ramp-up and smooth transitions.
+                    </p>
+                </div>
+            </div>
+
+            {{-- Card 3 --}}
+            <div class="col-lg-3 col-md-6">
+                <div class="fs-clarion-card h-100">
+                    <h4>Robust Data & PoC Security</h4>
+                    <p>
+                        NDA-backed governance ensures data confidentiality,
+                        secure code, and enterprise-grade PoC protection.
+                    </p>
+                </div>
+            </div>
+
+            {{-- Card 4 --}}
+            <div class="col-lg-3 col-md-6">
+                <div class="fs-clarion-card h-100">
+                    <h4>Error-Free Communication</h4>
+                    <p>
+                        Dedicated project managers eliminate communication gaps
+                        and keep you updated with clear progress reporting.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+        <div class="fs-job-cta-wrapper text-center mt-5 mb-5">
+  <a href="#form-section" class="fs-job-cta-btn btn btn-primary">
+    Talk to Our Experts
+  </a>
+    </div>
+    </div>
+</section>
+<section class="fs-industries-section">
+  <div class="container fs-industries-container">
+
+    <!-- Section Header -->
+    <div class="fs-industries-content text-center">
+      <h2 class="fs-industries-title">
+        Industries We Serve with Our Technology Solutions
+      </h2>
+
+      <p class="fs-industries-desc">
+        Over 1500 clients across 30+ industries, including healthcare, finance,
+        and real estate, have leveraged our technology expertise to maximize
+        business performance by 40% and reduce operational costs by 30%.
+      </p>
+    </div>
+
+    <!-- Industries Grid -->
+    <div class="fs-industries-grid">
+
+      <!-- First Row: 3 images -->
+      <div class="fs-industries-row">
+        <div class="fs-industries-card">
+          <img src="https://www.clariontech.com/hs-fs/hubfs/Insurance.jpg?width=800&height=470" alt="Finance & Insurance">
+          <div class="fs-industries-overlay"><span>Finance & Insurance</span></div>
+        </div>
+        <div class="fs-industries-card">
+          <img src="https://www.clariontech.com/hs-fs/hubfs/Healthcare1-2.jpg?width=800&height=470" alt="Healthcare">
+          <div class="fs-industries-overlay"><span>Healthcare</span></div>
+        </div>
+        <div class="fs-industries-card">
+          <img src="https://www.clariontech.com/hs-fs/hubfs/Manufacturing.jpg?width=800&height=470" alt="Manufacturing">
+          <div class="fs-industries-overlay"><span>Manufacturing</span></div>
+        </div>
+        <div class="fs-industries-card">
+          <img src="https://www.clariontech.com/hs-fs/hubfs/Manufacturing.jpg?width=800&height=470" alt="Manufacturing">
+          <div class="fs-industries-overlay"><span>Manufacturing</span></div>
+        </div>
+      </div>
+
+      <!-- Second Row: 2 images, centered -->
+      <div class="fs-industries-row fs-industries-row-center">
+        <div class="fs-industries-card">
+          <img src="https://www.clariontech.com/hs-fs/hubfs/E-Commerce.jpg?width=800&height=470" alt="Retail">
+          <div class="fs-industries-overlay"><span>Retail</span></div>
+        </div>
+        <div class="fs-industries-card">
+          <img src="https://www.clariontech.com/hs-fs/hubfs/Real-Estate%201.jpg?width=800&height=470" alt="Real Estate">
+          <div class="fs-industries-overlay"><span>Real Estate</span></div>
+        </div>
+        <div class="fs-industries-card">
+          <img src="https://www.clariontech.com/hs-fs/hubfs/Manufacturing.jpg?width=800&height=470" alt="Manufacturing">
+          <div class="fs-industries-overlay"><span>Manufacturing</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Created by Our Seasoned Full Stack Developers -->
+ <div class="fs-success-section">
+
+    <!-- Heading -->
+    <div class="fs-success-heading">
+        <h1>
+            <span class="fs-highlight">Success Stories</span>
+            Created by Our Seasoned Full Stack Developers
+        </h1>
+        <p>
+            Helping you achieve success is in our DNA.
+            Our <span class="fs-vemployees">vEmployees</span> act as an extension
+            of your team, working consistently toward maximizing your business growth.
+        </p>
+    </div>
+
+    <!-- Slider -->
+    <div class="fs-slider-container">
+        <div class="fs-slider-wrapper" id="fsSliderWrapper">
+
+            <!-- Slide 1 -->
+            <div class="fs-slide">
+                <div class="fs-slide-image">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600" alt="">
+                </div>
+                <div class="fs-slide-content">
+                    <h2>Mobile Cloud System using React Native & Dotnet</h2>
+                    <p>
+                        A software company struggled with an unstable system built by freelancers.
+                        Our team migrated it to a scalable offshore solution.
+                    </p>
+                    <a href="#" class="fs-read-more">Read more</a>
+                    <div class="fs-meta">
+                        <p><strong>Industry:</strong> IT Services</p>
+                        <p><strong>Location:</strong> Dublin, Ireland</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="fs-slide">
+                <div class="fs-slide-image">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600" alt="">
+                </div>
+                <div class="fs-slide-content">
+                    <h2>E-Commerce Platform Transformation</h2>
+                    <p>
+                        A retail brand modernized its legacy platform,
+                        improving performance by 300% and conversions significantly.
+                    </p>
+                    <a href="#" class="fs-read-more">Read more</a>
+                    <div class="fs-meta">
+                        <p><strong>Industry:</strong> E-Commerce</p>
+                        <p><strong>Location:</strong> London, UK</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="fs-slide">
+                <div class="fs-slide-image">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600" alt="">
+                </div>
+                <div class="fs-slide-content">
+                    <h2>Healthcare Management System</h2>
+                    <p>
+                        A HIPAA-compliant patient management platform
+                        that reduced administrative overhead by 50%.
+                    </p>
+                    <a href="#" class="fs-read-more">Read more</a>
+                    <div class="fs-meta">
+                        <p><strong>Industry:</strong> Healthcare</p>
+                        <p><strong>Location:</strong> New York, USA</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Dots -->
+        <div class="fs-dots" id="fsDots"></div>
+    </div>
+
+    <!-- CTA -->
+    <div class="fs-cta-button">
+        <button>Get Started</button>
+    </div>
 
 </div>
+<!-- FAQ Section start -->
+ <!-- FAQ SECTION -->
+<section class="clx-faq-section">
+    <div class="clx-faq-container">
+        
+        <div class="clx-faq-left">
+            <h2>Frequently Asked Questions:</h2>
+            <p class="clx-faq-subtext">Do you have more questions?</p>
+            <button class="clx-faq-btn">LET'S ANSWER</button>
+        </div>
+
+        <div class="clx-faq-right">
+
+            <!-- FAQ ITEM -->
+            <div class="clx-faq-item">
+                <div class="clx-faq-question" onclick="toggleFAQ(this)">
+                    <h3>What does a full stack developer do?</h3>
+                    <div class="clx-faq-arrow">&gt;</div>
+                </div>
+                <div class="clx-faq-answer">
+                    <div class="clx-faq-answer-content">
+                        A full stack developer works on both front-end and back-end portions of an application.
+                    </div>
+                </div>
+            </div>
+
+            <div class="clx-faq-item">
+                <div class="clx-faq-question" onclick="toggleFAQ(this)">
+                    <h3>Why hire dedicated full stack developers from Clarion?</h3>
+                    <div class="clx-faq-arrow">&gt;</div>
+                </div>
+                <div class="clx-faq-answer">
+                    <div class="clx-faq-answer-content">
+                        Our dedicated developers bring extensive experience and flexible engagement models.
+                    </div>
+                </div>
+            </div>
+
+            <div class="clx-faq-item">
+                <div class="clx-faq-question" onclick="toggleFAQ(this)">
+                    <h3>What skills are needed to hire full stack developers?</h3>
+                    <div class="clx-faq-arrow">&gt;</div>
+                </div>
+                <div class="clx-faq-answer">
+                    <div class="clx-faq-answer-content">
+                        Frontend, backend, databases, APIs, version control, and deployment skills.
+                    </div>
+                </div>
+            </div>
+
+            <div class="clx-faq-item">
+                <div class="clx-faq-question" onclick="toggleFAQ(this)">
+                    <h3>Can I hire developers of my choice?</h3>
+                    <div class="clx-faq-arrow">&gt;</div>
+                </div>
+                <div class="clx-faq-answer">
+                    <div class="clx-faq-answer-content">
+                        Yes, you can interview and select developers that match your requirements.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- BLOGS SECTION -->
+<section class="clx-blogs-section clx-container">
+    <div class="clx-blogs-header">
+        <h2>Trending <span class="clx-highlight">Blogs</span></h2>
+    </div>
+
+    <div class="clx-blogs-grid">
+        <div class="clx-blog-card">
+            <div class="clx-blog-image">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=250&fit=crop">
+            </div>
+            <div class="clx-blog-content">
+                <h3>Dedicated Full-Stack Developers Vs Freelance</h3>
+                <div class="clx-blog-arrow">→</div>
+            </div>
+        </div>
+
+        <div class="clx-blog-card">
+            <div class="clx-blog-image">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=250&fit=crop">
+            </div>
+            <div class="clx-blog-content">
+                <h3>How Full-Stack Developers Help Startups</h3>
+                <div class="clx-blog-arrow">→</div>
+            </div>
+        </div>
+
+        <div class="clx-blog-card">
+            <div class="clx-blog-image">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&h=250&fit=crop">
+            </div>
+            <div class="clx-blog-content">
+                <h3>Top Full Stack Development Companies</h3>
+                <div class="clx-blog-arrow">→</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="clx-read-more">
+        <button>READ MORE BLOGS</button>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="clx-contact-section clx-container">
+    <div class="clx-contact-header">
+        <h2>Get Started with <span class="clx-highlight">2 Week Risk-Free Trial</span></h2>
+        <p>Our team will contact you within 48 hours.</p>
+    </div>
+
+    <form class="clx-contact-form" onsubmit="handleSubmit(event)">
+        <div class="clx-form-row">
+            <div class="clx-form-group">
+                <input type="text" placeholder="Full Name*" required>
+            </div>
+            <div class="clx-form-group">
+                <input type="email" placeholder="Email Address*" required>
+            </div>
+        </div>
+
+        <div class="clx-form-row">
+            <div class="clx-form-group">
+                <input type="text" placeholder="Company Name">
+            </div>
+            <div class="clx-form-group">
+                <input type="tel" placeholder="Phone Number">
+            </div>
+        </div>
+
+        <div class="clx-form-row">
+            <div class="clx-form-group">
+                <textarea placeholder="Tell us about your requirements"></textarea>
+            </div>
+        </div>
+
+        <div class="clx-form-footer">
+            <button class="clx-submit-btn" type="submit">Get Started</button>
+        </div>
+    </form>
+</section>
+
+
+
+
 
 <!-- js for effect  -->
 <script src="{{ asset('js/jobs-styling.js') }}"></script>
