@@ -1,40 +1,79 @@
 // Crads section slider js testomonial
 
 document.addEventListener('DOMContentLoaded', function () {
+
     const slider = document.querySelector('.fs-testimonial-slider');
     const nextBtn = document.querySelector('.fs-arrow-right');
+    const prevBtn = document.querySelector('.fs-arrow-prev');
 
     let cards = document.querySelectorAll('.fs-testimonial-card');
     const visibleCards = 2;
-    let index = 0;
+    let index = visibleCards;
+    let timer;
 
-    // Clone first two cards and append (for smooth looping)
+    for (let i = cards.length - visibleCards; i < cards.length; i++) {
+        slider.insertBefore(cards[i].cloneNode(true), slider.firstChild);
+    }
+
     for (let i = 0; i < visibleCards; i++) {
         slider.appendChild(cards[i].cloneNode(true));
     }
 
     cards = document.querySelectorAll('.fs-testimonial-card');
-    const cardWidth = cards[0].offsetWidth + 24; // width + gap
 
-    function slideNext() {
+    const cardWidth = cards[0].offsetWidth + 24;
+    slider.style.transform = `translateX(-${index * cardWidth}px)`;
+
+    function next() {
         index++;
+        slider.style.transition = 'transform 0.6s ease';
         slider.style.transform = `translateX(-${index * cardWidth}px)`;
 
-        // When reaching cloned cards, reset invisibly
         if (index === cards.length - visibleCards) {
             setTimeout(() => {
                 slider.style.transition = 'none';
-                index = 0;
-                slider.style.transform = `translateX(0px)`;
-                slider.offsetHeight; // force reflow
-                slider.style.transition = 'transform 0.6s ease';
+                index = visibleCards;
+                slider.style.transform = `translateX(-${index * cardWidth}px)`;
             }, 600);
         }
     }
 
-    nextBtn.addEventListener('click', slideNext);
-    setInterval(slideNext, 4000);
+    function prev() {
+        index--;
+        slider.style.transition = 'transform 0.6s ease';
+        slider.style.transform = `translateX(-${index * cardWidth}px)`;
+
+        if (index === 0) {
+            setTimeout(() => {
+                slider.style.transition = 'none';
+                index = cards.length - visibleCards * 2;
+                slider.style.transform = `translateX(-${index * cardWidth}px)`;
+            }, 600);
+        }
+    }
+
+    function auto() {
+        timer = setInterval(next, 5000);
+    }
+
+    function reset() {
+        clearInterval(timer);
+        auto();
+    }
+
+    nextBtn.addEventListener('click', () => {
+        next();
+        reset();
+    });
+
+    prevBtn.addEventListener('click', () => {
+        prev();
+        reset();
+    });
+
+    auto();
 });
+
 
  // accordian section js
 

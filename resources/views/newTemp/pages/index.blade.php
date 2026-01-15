@@ -618,7 +618,7 @@
 <!-- end of languages section -->
 
 <!--Start Clients-->
-<section class="clients-section-app pad-tb" id="clients">
+<!-- <section class="clients-section-app pad-tb" id="clients">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-8">
@@ -685,7 +685,7 @@
             </div>
         </div>
     </div>
-</section>
+</section> -->
 <!--End Clients-->
 <!--Start Badges-->
 <section class="badges-section pad-tb">

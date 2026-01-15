@@ -1,16 +1,15 @@
+@extends('newTemp.layout.main')
+@section('content')
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>React Developement</title>
-    <link href="{{ asset('newTemp/css/style.css') }}" rel="stylesheet">
+    <title>Fullstack Developement</title>
     <!-- Bootstrap CSS -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
-
-</head>
-<body>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{{ asset('newTemp/css/style.css') }}" rel="stylesheet">
+    
 <section class="react-dev-hero">
     <div class="react-dev-container">
         <div class="react-dev-row">
@@ -65,7 +64,7 @@
 <!-- Trusted By Section -->
 <section class="fs-trusted-strip py-5 bg-white">
     <div class="container-fluid px-5">
-        <div class="row align-items-center fs-trusted-row">
+        <div class="d-flex flex-column flex-lg-row align-items-center justify-content-center gap-4">
 
             <!-- LEFT: TITLE -->
             <div class="col-lg-4 col-md-12 mb-3 mb-lg-0 fs-trusted-left">
@@ -78,7 +77,7 @@
             </div>
 
             <!-- RIGHT: LOGOS -->
-            <div class="col-lg-8 col-md-12 fs-trusted-right">
+            <div class="d-flex flex-wrap justify-content-center align-items-center gap-4">
                 <div class="fs-trusted-logos">
                     <img src="https://www.clariontech.com/hs-fs/hubfs/Clarion%20Tech%20(December2017)/Images/europeanwaxcenter.jpg" alt="Nucor">
                     <img src="https://www.clariontech.com/hs-fs/hubfs/Nucor-3.png" alt="SSENSE">
@@ -93,9 +92,9 @@
     </div>
 </section>
 
-<section class="react-dev-card-section py-5">
+<section class="react-dev-card-section py-0.5">
     <div class="react-dev-container">
-        <div class="react-dev-container-anchortag">
+        <div class="react-dev-container-anchortag mb-5">
             <a href="#top" class="react-dev-back-to-top">Home</a>/
             <a href="#top" class="react-dev-back-to-top">Technology</a>/
             <a href="#top" class="react-dev-back-to-top">Full Stack Development</a>
@@ -266,14 +265,21 @@
     <!-- Heading -->
     <div class="fs-testimonial-header text-left mb-4">
         <h2>Testimonials</h2>
+        <div class="fs-testimonial-row">
         <p class="fs-testimonial-subtitle">Hear first-hand accounts of the impact from our clients.</p>
+        <!-- Left and Right Arrow -->
+          <div class="fs-testimonial-arrows d-flex gap-2">
+            <button class="fs-testimonial-arrow fs-arrow-prev">←</button>
+            <button class="fs-testimonial-arrow fs-arrow-right">→</button>
+        </div>
+        </div>
     </div>
 
     <!-- Slider Wrapper -->
-    <div class="fs-testimonial-slider-wrapper position-relative d-flex justify-content-center">
+    <div class="fs-testimonial-slider-wrapper position-relative">
         
         <!-- Slider (2 cards visible) -->
-        <div class="fs-testimonial-slider d-flex gap-3 overflow-hidden">
+        <div class="fs-testimonial-slider d-flex gap-4 ">
             <!-- Testimonial Card 1 -->
             <div class="fs-testimonial-card">
                 <div class="fs-testimonial-top d-flex align-items-center mb-2">
@@ -323,15 +329,11 @@
             </div>
         </div>
 
-        <!-- Right Arrow -->
-        <button class="fs-testimonial-arrow fs-arrow-right position-absolute top-50 translate-middle-y">
-            &#8594;
-        </button>
     </div>
 
     <!-- More Testimonials Button -->
     <div class="fs-more-testimonials text-end mt-3">
-        <a href="https://www.clariontech.com/customer-success-stories" class="btn btn-primary">More Testimonials</a>
+        <a href="https://www.clariontech.com/customer-success-stories">More Testimonials</a>
     </div>
 </div>
     <!-- accordian section  -->
@@ -553,7 +555,7 @@
 
   </div>
 <div class="fs-job-cta-wrapper text-center mt-5 mb-5">
-  <a href="#form-section" class="fs-job-cta-btn btn btn-primary">
+  <a href="#form-section" class="fs-job-cta-btn btn ">
     Talk to Our Experts
   </a>
 </div>
@@ -564,9 +566,9 @@
     <!-- Heading -->
     <div class="fs-hire-heading text-center">
       <h2>
-        <span class="text-white">Why</span>
+        <span class="text-black">Why</span>
         Hire a Professional Full Stack Developer
-        <span class="text-white">from Clarion Tech</span>
+        <span class="text-black">from Clarion Tech</span>
       </h2>
       <p class="fs-hire-subtext">
         Clarion's Java developers possess a fervent passion for coding, coupled with industry-relevant talent.
@@ -685,7 +687,7 @@
 
         </div>
         <div class="fs-job-cta-wrapper text-center mt-5 mb-5">
-  <a href="#form-section" class="fs-job-cta-btn btn btn-primary">
+  <a href="#form-section" class="fs-job-cta-btn btn">
     Talk to Our Experts
   </a>
     </div>
@@ -700,7 +702,7 @@
         Industries We Serve with Our Technology Solutions
       </h2>
 
-      <p class="fs-industries-desc">
+      <p class="fs-industries-desc py-3">
         Over 1500 clients across 30+ industries, including healthcare, finance,
         and real estate, have leveraged our technology expertise to maximize
         business performance by 40% and reduce operational costs by 30%.
@@ -725,8 +727,8 @@
           <div class="fs-industries-overlay"><span>Manufacturing</span></div>
         </div>
         <div class="fs-industries-card">
-          <img src="https://www.clariontech.com/hs-fs/hubfs/Manufacturing.jpg?width=800&height=470" alt="Manufacturing">
-          <div class="fs-industries-overlay"><span>Manufacturing</span></div>
+          <img src="https://www.clariontech.com/hs-fs/hubfs/E-Commerce.jpg?width=500&length=500&name=E-Commerce.jpg" alt="Manufacturing">
+          <div class="fs-industries-overlay"><span>Retail</span></div>
         </div>
       </div>
 
@@ -741,8 +743,8 @@
           <div class="fs-industries-overlay"><span>Real Estate</span></div>
         </div>
         <div class="fs-industries-card">
-          <img src="https://www.clariontech.com/hs-fs/hubfs/Manufacturing.jpg?width=800&height=470" alt="Manufacturing">
-          <div class="fs-industries-overlay"><span>Manufacturing</span></div>
+          <img src="https://www.clariontech.com/hs-fs/hubfs/logistics-transports-collage-design.jpg?width=500&length=500&name=logistics-transports-collage-design.jpg" alt="Manufacturing">
+          <div class="fs-industries-overlay"><span>Logistic & Supply Change</span></div>
         </div>
       </div>
 
@@ -841,12 +843,13 @@
 </div>
 <!-- FAQ Section start -->
  <!-- FAQ SECTION -->
-<section class="clx-faq-section">
-    <div class="clx-faq-container">
-        
-        <div class="clx-faq-left">
-            <h2>Frequently Asked Questions:</h2>
-            <p class="clx-faq-subtext">Do you have more questions?</p>
+     <div class="faq-to-lst-bcg"
+      <section class="clx-faq-section">
+          <div class="clx-faq-container">
+         
+         <div class="clx-faq-left">
+             <h2>Frequently Asked Questions:</h2>
+             <p class="clx-faq-subtext">Do you have more questions?</p>
             <button class="clx-faq-btn">LET'S ANSWER</button>
         </div>
 
@@ -888,7 +891,7 @@
                     </div>
                 </div>
             </div>
-
+            
             <div class="clx-faq-item">
                 <div class="clx-faq-question" onclick="toggleFAQ(this)">
                     <h3>Can I hire developers of my choice?</h3>
@@ -917,7 +920,7 @@
                 <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=250&fit=crop">
             </div>
             <div class="clx-blog-content">
-                <h3>Dedicated Full-Stack Developers Vs Freelance</h3>
+                <h3>Dedicated Full-Stack Developers vs Freelance</h3>
                 <div class="clx-blog-arrow">→</div>
             </div>
         </div>
@@ -949,42 +952,88 @@
 </section>
 
 <!-- CONTACT SECTION -->
-<section class="clx-contact-section clx-container">
-    <div class="clx-contact-header">
-        <h2>Get Started with <span class="clx-highlight">2 Week Risk-Free Trial</span></h2>
-        <p>Our team will contact you within 48 hours.</p>
+<div class="fs-contact-wrapper">
+
+    <!-- Header -->
+    <div class="fs-contact-header">
+        <h2>
+            Get Started with
+            <span>2 Week Risk-Free Trial</span>
+        </h2>
+        <p>
+            Clarion's offshore development team will contact you within 48 hours.
+        </p>
     </div>
 
-    <form class="clx-contact-form" onsubmit="handleSubmit(event)">
-        <div class="clx-form-row">
-            <div class="clx-form-group">
-                <input type="text" placeholder="Full Name*" required>
+    <!-- Form -->
+    <form id="fsContactForm">
+        
+        <!-- Row 1 -->
+        <div class="row">
+            <div class="col-md-6 fs-contact-field">
+                <input
+                    type="text"
+                    class="fs-contact-control"
+                    placeholder="Full Name"
+                    required
+                >
             </div>
-            <div class="clx-form-group">
-                <input type="email" placeholder="Email Address*" required>
+
+            <div class="col-md-6 fs-contact-field">
+                <input
+                    type="email"
+                    class="fs-contact-control"
+                    placeholder="Email Address*"
+                    required
+                >
             </div>
         </div>
 
-        <div class="clx-form-row">
-            <div class="clx-form-group">
-                <input type="text" placeholder="Company Name">
-            </div>
-            <div class="clx-form-group">
-                <input type="tel" placeholder="Phone Number">
+        <!-- Row 2 -->
+        <div class="row">
+            <div class="col-md-6 fs-contact-field">
+                <input
+                type="text"
+                    class="fs-contact-control"
+                    placeholder="Company Name"
+                    >
+                </div>
+
+            <div class="col-md-6 fs-contact-field">
+                <input
+                    type="tel"
+                    class="fs-contact-control"
+                    placeholder="Phone Number"
+                >
             </div>
         </div>
 
-        <div class="clx-form-row">
-            <div class="clx-form-group">
-                <textarea placeholder="Tell us about your requirements"></textarea>
-            </div>
+        <!-- Message -->
+        <div class="fs-contact-field">
+            <textarea
+                class="fs-contact-control fs-contact-textarea"
+                placeholder="Tell us a bit about your requirements.."
+            ></textarea>
         </div>
 
-        <div class="clx-form-footer">
-            <button class="clx-submit-btn" type="submit">Get Started</button>
+        <!-- Recaptcha -->
+        <div class="fs-contact-recaptcha">
+            <div class="fs-contact-recaptcha-box">
+                <input type="checkbox" id="fsRecaptcha" required>
+                <label for="fsRecaptcha">I'm not a robot</label>
+            </div>
         </div>
+        
+        <!-- Submit -->
+        <button type="submit" class="fs-contact-submit">
+            Get Started
+        </button>
+
     </form>
-</section>
+
+</div>
+</div>
+
 
 
 
