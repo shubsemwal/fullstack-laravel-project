@@ -56,4 +56,14 @@ class HomeController extends Controller
         $job = CareerJob::where('slug', $slug)->firstOrFail();
         return view('jobs.show_job', compact('job'));
     }
+
+    public function getServicePageByName($getServicePageByName)
+    {
+        $view = "newTemp.pages.services.services";
+        return view($view, [
+            'pageTitle' => ucwords(str_replace('-', ' ', $getServicePageByName)),
+            'pageDescription' => 'Detailed information about our ' . str_replace('-', ' ', $getServicePageByName) . ' services.'
+        ]);
+    }
+
 }

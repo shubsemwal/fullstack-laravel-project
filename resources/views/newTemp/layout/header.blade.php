@@ -34,16 +34,15 @@
                                 <div class="col-md-3">
                                     <h6 class="mega-title mb-1">Web Development</h6>
                                     <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="#">Custom Software Developement</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('react.development') }}">React Development</a></li>
-                                        <li><a class="dropdown-item" href="#">Mobile App Services</a></li>
-                                        <li><a class="dropdown-item" href="#">.Net Development Services</a></li>
-                                        <li><a class="dropdown-item" href="#">PHP Development Services</a></li>
-                                        <li><a class="dropdown-item" href="#">Python Development Services</a></li>
-                                        <li><a class="dropdown-item" href="#">Digital Transformation</a></li>
-                                        <li><a class="dropdown-item" href="#">Java Development Services</a></li>
-                                        <li><a class="dropdown-item" href="#">Power Apps Development</a></li>
-                                        <li><a class="dropdown-item" href="#">JavaScript Development Outsourcing</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'custom-software-development'])}}">Custom Software Developement</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'web-app-development-services']) }}">Web App Development Services</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'mobile-app-services']) }}">Mobile App Services</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'php-development-services']) }}">PHP Development Services</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'python-development-services']) }}">Python Development Services</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'react-native-development']) }}">React Native Development</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'digital-transformation']) }}">Digital Transformation</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'javascript-development-outsourcing']) }}">JavaScript Development Outsourcing</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'microservices']) }}">Microservices</a></li>
                                     </ul>
                                 </div>
                                 <!-- Heading 2 -->
@@ -51,10 +50,8 @@
                                     <h6 class="mega-title mb-1">CLoud</h6>
                                     <ul class="mega-list list-unstyled">
                                         <li><a class="dropdown-item" href="#">Cloud Solutions</a></li>
-                                        <li><a class="dropdown-item" href="#">Azure</a></li>
                                         <li><a class="dropdown-item" href="#">Devops</a></li>
                                         <li><a class="dropdown-item" href="#">Cloud & AI Services</a></li>
-                                        <li><a class="dropdown-item" href="#">DevSecOps</a></li>
                                         <li><a class="dropdown-item" href="#">Site Reliability Engeneering</a></li>
                                     </ul>
                                 </div>
@@ -115,17 +112,16 @@
                     <div class="col-md-3">
                         <h6 class="mega-title mb-1">Web Development</h6>
                         <ul class="mega-list list-unstyled">
-                            <li><a class="dropdown-item" href="#">Custom Software Developement</a></li>
-                            <li><a class="dropdown-item" href="#">React Development</a></li>
-                            <li><a class="dropdown-item" href="#">Mobile App Services</a></li>
-                            <li><a class="dropdown-item" href="#">.Net Development Services</a></li>
-                            <li><a class="dropdown-item" href="#">PHP Development Services</a></li>
-                            <li><a class="dropdown-item" href="#">Python Development Services</a></li>
-                            <li><a class="dropdown-item" href="#">Digital Transformation</a></li>
-                            <li><a class="dropdown-item" href="#">Java Development Services</a></li>
-                            <li><a class="dropdown-item" href="#">Power Apps Development</a></li>
-                            <li><a class="dropdown-item" href="#">JavaScript Development Outsourcing</a></li>
-                        </ul>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'custom-software-development'])}}">Custom Software Developement</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'react-development'])}}">Web App Development Services</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'mobile-app-services'])}}">Mobile App Services</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'php-development-services'])}}">PHP Development Services</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'python-development-services'])}}">Python Development Services</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'react-native-development'])}}">React Native Development</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'digital-transformation'])}}">Digital Transformation</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'javascript-development-outsourcing'])}}">JavaScript Development Outsourcing</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'microservices'])}}">Microservices</a></li>
+                                    </ul>   
                     </div>
                     <!-- Heading 2 -->
                     <div class="col-md-3">

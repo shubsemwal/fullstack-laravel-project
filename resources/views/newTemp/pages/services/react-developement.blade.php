@@ -1,15 +1,6 @@
 @extends('newTemp.layout.main')
+@section('title', $pageTitle)
 @section('content')
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fullstack Developement</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="{{ asset('newTemp/css/style.css') }}" rel="stylesheet">
-    
 <section class="react-dev-hero">
     <div class="react-dev-container">
         <div class="react-dev-row">
@@ -17,11 +8,11 @@
             <!-- LEFT CONTENT -->
             <div class="react-dev-left">
                 <h1 class="react-dev-title">
-                    Full Stack Developers For Hire
+                    {{ $pageTitle }}
                 </h1>
 
                 <p class="react-dev-description">
-                    Hire our dedicated team of full-stack developers who possess expertise spanning modern front-end and back-end technologies.
+                   {{ $pageDescription }}
                 </p>
 
                 <ul class="react-dev-list">
@@ -94,11 +85,11 @@
 
 <section class="react-dev-card-section py-0.5">
     <div class="react-dev-container">
-        <div class="react-dev-container-anchortag mb-5">
+        <!-- <div class="react-dev-container-anchortag mb-5">
             <a href="#top" class="react-dev-back-to-top">Home</a>/
             <a href="#top" class="react-dev-back-to-top">Technology</a>/
             <a href="#top" class="react-dev-back-to-top">Full Stack Development</a>
-        </div>
+        </div> -->
         <div class="react-dev-card-heading">
             <h2>Our Full-Stack Developer's Expertise</h2>
             <p>Our full stack developers have technical knowledge and capabilities for all aspects involved in building websites and applications.
@@ -203,7 +194,7 @@
 </section>
  </div>
  <!-- Full Stack Process Section -->
-<div class="fsx-process-wrapper container">
+<div class="fsx-process-wrapper">
      <h2 class="fw-semibold fsx-process-heading">
         Hire a Full Stack Developers in 4 Easy Steps
     </h2>
@@ -332,9 +323,9 @@
     </div>
 
     <!-- More Testimonials Button -->
-    <div class="fs-more-testimonials text-end mt-3">
+    <!-- <div class="fs-more-testimonials text-end mt-3">
         <a href="https://www.clariontech.com/customer-success-stories">More Testimonials</a>
-    </div>
+    </div> -->
 </div>
     <!-- accordian section  -->
 <div class="fs-team-section container">
@@ -570,7 +561,7 @@
         Hire a Professional Full Stack Developer
         <span class="text-black">from Clarion Tech</span>
       </h2>
-      <p class="fs-hire-subtext">
+      <p class="fs-hire-subtext text-center">
         Clarion's Java developers possess a fervent passion for coding, coupled with industry-relevant talent.
       </p>
     </div>
@@ -702,7 +693,7 @@
         Industries We Serve with Our Technology Solutions
       </h2>
 
-      <p class="fs-industries-desc py-3">
+      <p class="fs-industries-desc text-center py-3">
         Over 1500 clients across 30+ industries, including healthcare, finance,
         and real estate, have leveraged our technology expertise to maximize
         business performance by 40% and reduce operational costs by 30%.
@@ -1033,13 +1024,8 @@
 
 </div>
 </div>
-
-
-
-
-
-
+@push('scripts')
 <!-- js for effect  -->
 <script src="{{ asset('js/jobs-styling.js') }}"></script>
-</body>
-</html>
+@endpush
+@endsection

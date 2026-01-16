@@ -19,9 +19,7 @@ Route::get('/contact', [HomeController::class, 'contact'])->name('contact');
 Route::get('/career', [HomeController::class, 'getJobs'])->name('getJobs');
 Route::get('/jobs', [HomeController::class, 'getAllJobs'])->name('getAllJobs');
 Route::get('/jobs/{slug}', [HomeController::class, 'showJobDetails'])->name('showJobDetails');
-Route::get('/react-development', function () {
-    return view('newtemp.pages.services.react-developement');
-})->name('react.development');
+Route::get('services/{serviceName}', [HomeController::class, 'getServicePageByName'])->name('getServicePageByName');
 
 
 // Route::get('/contact', function () { return view('contact'); })->name('contact');

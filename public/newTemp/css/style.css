@@ -10575,7 +10575,7 @@ h1 {
 /* Container */
 .react-dev-container {
     max-width: 1200px;
-    margin: 40px auto;
+    margin: 0px auto;
     padding: 0 20px;
 }
 
@@ -10584,6 +10584,7 @@ h1 {
     display: flex;
     align-items: flex-start;
     gap: 40px;
+    padding-top: 40px;
 }
 
 /* Left Content */
@@ -10711,6 +10712,8 @@ h1 {
     font-size: 2.5rem;
     font-weight: 700;
     color: #000;
+    padding-top: 3rem;
+    padding-bottom: 20px;
 }
 .react-dev-card-heading p {
     text-align: center;
@@ -10818,8 +10821,8 @@ h1 {
 }
 
 .react-dev-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 5px 10px #E91E63;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 10px gray;
 }
 
 /* ICON */
@@ -10894,22 +10897,11 @@ h1 {
 ====================================== */
 .fsx-process-wrapper {
     margin: 0 auto;
-    padding-left: 40px;
     padding-right: 40px;
     max-width: 1250px;
     position: relative;
 }
 
-/* ======================================
-   FSX GRID (same as inner-progress-step)
-====================================== */
-.fsx-process-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-gap: 100px;
-    position: relative;
-    z-index: 1;
-}
 
 /* ======================================
    FSX CARD (same as inner-progress-step-item)
@@ -10956,7 +10948,6 @@ h1 {
 .fsx-process-wrapper {
     margin: 0 auto;
     max-width: 1250px;
-    padding-left: 40px;
     padding-right: 40px;
 }
 
@@ -10965,8 +10956,8 @@ h1 {
 ====================================== */
 .fsx-process-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-gap: 100px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
 }
 
 /* ======================================
@@ -10997,7 +10988,6 @@ h1 {
     border-color: #E91E63; 
     box-shadow: 0 8px 22px rgba(13, 110, 253, 0.15);
 }
-
 /* ======================================
    ICON SECTION
 ====================================== */
@@ -11044,7 +11034,7 @@ h1 {
    CTA SECTION
 ====================================== */
 .fsx-process-cta {
-    margin-top: 80px;
+    margin-top: 30px;
     text-align: center;
 }
 
@@ -11081,7 +11071,6 @@ h1 {
 
 @media (max-width: 768px) {
     .fsx-process-wrapper {
-        padding-left: 20px;
         padding-right: 20px;
     }
 
@@ -11219,28 +11208,6 @@ h1 {
     color: #fff;
 }
 
-/* More Testimonials Button */
-.fs-more-testimonials {
-    text-align: right;
-}
-
-/* Responsive */
-/* @media (max-width: 992px) {
-    .fs-testimonial-card {
-        flex: 0 0 80%;
-        max-width: 80%;
-    }
-}
-
-@media (max-width: 576px) {
-    .fs-testimonial-slider {
-        flex-direction: column;
-    }
-    .fs-testimonial-arrow {
-        position: static !important;
-        margin: 10px 0;
-    }
-} */
 
 @media (max-width: 576px) {
     .fs-testimonial-slider {
@@ -11395,6 +11362,10 @@ h1 {
     .fs-team-heading h2 {
         font-size: 26px;
     }
+    .fs-team-heading p {
+    font-size: 20px;
+    text-align: center;
+}
 
     .fs-team-item h3 {
         font-size: 18px;
@@ -11411,7 +11382,7 @@ h1 {
 /* Titles */
 .tt-acc-title h2 {
   font-size: 28px;
-  margin-bottom: 20px;
+  padding-top: 20px;
 }
 .tabs-acc-wrapper{
     margin: 20px 0px 20px 0px;
@@ -11602,7 +11573,7 @@ h1 {
 }
 
 .fs-hire-heading p {
-  color: #ffffff;
+  color: black;
   max-width: 800px;
   margin: 0 auto 40px;
 }
@@ -11629,10 +11600,6 @@ h1 {
   position: relative;
 }
 .fs-hire-benefit-card:hover {
-  border-color: #E91E63;
-  box-shadow:
-    0 0 10px rgba(233, 30, 99, 0.35),
-    0 0 24px rgba(233, 30, 99, 0.20);
   transform: translateY(-3px);
 }
 .fs-hire-benefit-card img {
@@ -11726,6 +11693,7 @@ filter: invert(34%)
   color: #555;
   max-width: 850px;
   margin: 0 auto;
+  text-align: center;
 }
 
 /* =========================
@@ -11750,16 +11718,12 @@ filter: invert(34%)
 
 /* Card hover – blue glow */
 .fs-clarion-card:hover {
-  border-color: #E91E63;
-  box-shadow:
-    0 0 14px rgba(233, 30, 99, 0.45),
-    0 0 36px rgba(233, 30, 99, 0.25);
   transform: translateY(-4px);
 }
 
 /* Card title */
 .fs-clarion-card h4 {
-  font-size: 20px;            /* SAME on all screens */
+  font-size: 20px;
   line-height: 1.4;
   font-weight: 500;
   color: #E91E63;
@@ -11768,49 +11732,35 @@ filter: invert(34%)
 
 /* Card description */
 .fs-clarion-card p {
-  font-size: 16px;            /* SAME on all screens */
+  font-size: 16px;
   line-height: 1.6;
   color: #444;
   margin: 0 auto;
   max-width: 280px;
 }
 
-/* =========================
-   MOBILE SPACING ONLY
-   (NO FONT SIZE CHANGE)
-   ========================= */
-
-@media (max-width: 767px) {
-  .fs-choose-clarion-section {
-    padding: 60px 0;
-  }
-
-  .fs-clarion-card {
-    padding: 22px 20px;
-  }
-}
-
+/* Industries Grid - Desktop Layout */
 .fs-industries-grid {
   display: flex;
   flex-direction: column;
-  gap: 30px; /* space between rows */
+  gap: 30px;
 }
 
-/* Row styling */
+/* Row styling - Desktop */
 .fs-industries-row {
   display: flex;
-  justify-content: flex-start; /* align items to left initially */
+  justify-content: flex-start;
   gap: 20px;
   flex-wrap: wrap;
 }
 
-/* First row: 4 cards */
+/* First row: 4 cards - Desktop */
 .fs-industries-row:first-child .fs-industries-card {
-  flex: 1 1 calc(25% - 15px); /* 4 cards with gap */
+  flex: 1 1 calc(25% - 15px);
   max-width: calc(25% - 15px);
 }
 
-/* Second row: 3 cards, centered with stagger */
+/* Second row: 3 cards, centered - Desktop */
 .fs-industries-row:nth-child(2) {
   justify-content: flex-start; 
   padding: 0px 8.5%; 
@@ -11818,7 +11768,7 @@ filter: invert(34%)
 }
 
 .fs-industries-row:nth-child(2) .fs-industries-card {
-  flex: 1 1 calc(33.33% - 15px); /* 3 cards width */
+  flex: 1 1 calc(33.33% - 15px);
   max-width: calc(33.33% - 15px);
 }
 
@@ -11829,11 +11779,12 @@ filter: invert(34%)
   border-radius: 12px;
   cursor: pointer;
 }
+
 /* Image styling */
 .fs-industries-card img {
   width: 100%;
-  height: 200px; /* fixed height for uniformity */
-  object-fit: cover; /* ensures image fills the card */
+  height: 200px;
+  object-fit: cover;
   display: block;
   border-radius: 12px;
   transition: transform 0.3s ease;
@@ -11850,7 +11801,7 @@ filter: invert(34%)
   left: 0;
   width: 100%;
   height: 100%;
-  background-color:rgba(220, 220, 220, 0.8);
+  background-color: rgba(220, 220, 220, 0.8);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -11870,7 +11821,49 @@ filter: invert(34%)
   text-align: center;
 }
 
-/* Container */
+/* =========================
+   MOBILE SPACING ONLY
+   ========================= */
+@media (max-width: 767px) {
+  .fs-choose-clarion-section {
+    padding: 60px 0;
+  }
+
+  .fs-clarion-card {
+    padding: 22px 20px;
+  }
+
+  /* Mobile - Single column layout */
+  .fs-industries-grid {
+    gap: 20px;
+  }
+
+  .fs-industries-row {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 !important;
+  }
+
+  /* Make ALL cards full width on mobile */
+  .fs-industries-row:first-child .fs-industries-card,
+  .fs-industries-row:nth-child(2) .fs-industries-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  /* Keep fixed image dimensions */
+  .fs-industries-card img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  /* Keep overlay text readable */
+  .fs-industries-overlay span {
+    font-size: 1.1rem;
+  }
+}
+/* Container new section */
 .fs-success-section {
     max-width: 1200px;
     margin: 0 auto;
@@ -11897,7 +11890,10 @@ filter: invert(34%)
     color: #666;
     font-size: 1.1rem;
     line-height: 1.6;
-    margin: 5px 160px 5px 160px;
+    max-width: 900px;          /* controls paragraph width */
+    margin: 5px auto;          /* centers it */
+    padding: 0 16px;           /* mobile side spacing */
+    text-align: center;
 }
 
 .fs-success-heading p .fs-vemployees {
@@ -12002,7 +11998,7 @@ filter: invert(34%)
 /* CTA Button */
 .fs-cta-button {
     text-align: center;
-    margin-top: 40px;
+    margin: 40px;
 }
 
 .fs-cta-button button {
@@ -12027,6 +12023,13 @@ filter: invert(34%)
     .fs-slide {
         flex-direction: column;
     }
+    
+    .fs-success-heading p {
+        font-size: 1rem;
+        line-height: 1.7;
+        text-align: center;
+        padding: 0 12px;
+}
 
     .fs-slide-image,
     .fs-slide-content {
@@ -12041,15 +12044,18 @@ filter: invert(34%)
         font-size: 1.5rem;
     }
 }
-
+@media (max-width: 1024px) {
+    .fs-success-heading p {
+        max-width: 700px;
+    }
+}
  /* faq full page  to the  address details */
  /* ===============================
    COMMON CONTAINER
 ================================ */
 .faq-to-lst-bcg {
   background-color: #f3f7ff;
-  margin: 10px 0;      /* Y-axis margin */
-  padding: 20px;      /* inner spacing (optional but recommended) */
+  padding: 3rem; 
 }
 .clx-container {
     max-width: 1200px;
@@ -12067,7 +12073,7 @@ filter: invert(34%)
 
 .clx-faq-container {
     max-width: 1200px;
-    margin: 0 auto;
+    margin: 30px auto;
     display: grid;
     grid-template-columns: 1fr 2fr;
     gap: 40px;
@@ -12080,7 +12086,7 @@ filter: invert(34%)
 
 .clx-faq-left h2 {
     font-size: 2.5rem;
-    color: var(--clx-text-dark);
+    color: #E91E63;
     margin-bottom: 20px;
 }
 
@@ -12161,7 +12167,65 @@ filter: invert(34%)
 .clx-faq-item.active .clx-faq-answer {
     max-height: 300px;
 }
+@media (max-width: 767px) {
 
+    /* Stack left & right vertically */
+    .clx-faq-container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    /* Center left content */
+    .clx-faq-left {
+        text-align: center;
+    }
+
+    .clx-faq-left h2 {
+        font-size: 1.6rem;
+        margin-bottom: 10px;
+    }
+
+    .clx-faq-subtext {
+        font-size: 0.95rem;
+        margin-bottom: 16px;
+    }
+
+    .clx-faq-left button {
+        padding: 10px 22px;
+        font-size: 0.9rem;
+    }
+
+    /* FAQ card spacing */
+    .clx-faq-right {
+        border-radius: 10px;
+    }
+
+    .clx-faq-question {
+        padding: 16px 14px;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .clx-faq-question h3 {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        flex: 1;
+    }
+
+    .clx-faq-arrow {
+        font-size: 16px;
+        margin-top: 3px;
+    }
+
+    .clx-faq-answer-content {
+        padding: 0 14px 16px;
+        font-size: 0.9rem;
+    }
+
+    .clx-faq-item.active .clx-faq-answer {
+        max-height: 500px;
+    }
+}
 /* ===============================
    BLOG SECTION
 ================================ */
@@ -12173,6 +12237,7 @@ filter: invert(34%)
 .clx-blogs-header {
     text-align: center;
     margin-bottom: 40px;
+    color: #E91E63;
 }
 
 .clx-blogs-header h2 {
