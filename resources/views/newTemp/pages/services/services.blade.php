@@ -25,7 +25,7 @@
             </div>
 
             <!-- RIGHT FORM -->
-            <!-- <div class="react-dev-right">
+            <div class="react-dev-right">
                 <div class="react-dev-form-card">
                     <h3 class="react-dev-form-title">
                         START 2 WEEK RISK FREE TRIAL
@@ -45,7 +45,7 @@
                         </button>
                     </form>
                 </div>
-            </div> -->
+            </div>
 
         </div>
     </div>
