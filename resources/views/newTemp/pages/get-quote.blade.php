@@ -38,7 +38,10 @@
                                 <i class="fas fa-map-marker"></i>
                             </div>
                             <div class="text pl-4">
-                                <p><span>Address:</span>123 Business Centre London SW1A 1AA</p>
+                                <p><span>Address 1:</span>Pune office: S/No 30/4A 1 1, Amar tech center,Pune Nagar Rd,Ramwadi, Viman Nagar, Pune, Maharashtra 411014 </br>
+                                   Years of operation 3+ </br>
+                                    Timings: 9 am to 6 pm </br>
+                                    Team size 35+</p>
                             </div>
                         </div>
                         <div class="dbox d-flex align-items-start">
@@ -46,7 +49,52 @@
                                 <i class="fas fa-phone-alt"></i>
                             </div>
                             <div class="text pl-4">
-                                <p><span>Phone:</span> <a href="tel://1234567920">+ 123 5647 89</a></p>
+                                <p><span>Phone:</span> <a href="tel://1234567920">+91 9373066082, +91 7387966157</a></p>
+                            </div>
+                        </div>
+                        <div class="dbox d-flex align-items-start">
+                            <div class="icon d-flex align-items-center justify-content-center">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="text pl-4">
+                                <p><span>Email:</span> <a href="mailto:info@tandaitsolutions.com">info@tandaitsolutions.com</a></p>
+                            </div>
+                        </div>
+                        <div class="dbox d-flex align-items-start">
+                            <div class="icon d-flex align-items-center justify-content-center">
+                                <i class="fa fa-globe"></i>
+                            </div>
+                            <div class="text pl-4">
+                                <p><span>Website</span> <a href="#">www.tandaitsolutions.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+<div class="col-lg-5 contact2dv mx-3">
+
+                    <div class="info-wrapr">
+                        <h3 class="mb-4">Contact us</h3>
+                        <div class="dbox d-flex align-items-start pt-5">
+                            <div class="icon d-flex align-items-center justify-content-center">
+                                <i class="fas fa-map-marker"></i>
+                            </div>
+                            <div class="text pl-4">
+                                <p><span>Address 2:</span>Jodhpur office: Plot No 270, Mahadev Nagar , Gayatri Nagar, Pal Road. Jodhpur , Rajasthan 342008
+                                    </br>
+                                    Years of operation 3+ </br>
+                                    Timings: 9 am to 6 pm </br>
+                                    Team size 35+</p>
+                            </div>
+                        </div>
+                        <div class="dbox d-flex align-items-start">
+                            <div class="icon d-flex align-items-center justify-content-center">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="text pl-4">
+                                <p><span>Phone:</span> <a href="tel://1234567920">+91 9373066082, +91 7387966157</a></p>
                             </div>
                         </div>
                         <div class="dbox d-flex align-items-start">
@@ -72,7 +120,7 @@
 
                 <div class="col-lg-7 m-mt30 pr30 pl30">
                     <div class="common-heading text-l">
-                        <h2 class="mt0 mb0">Get in touch</h2>
+                        <h2 class="mt-5 mb0">Get in touch</h2>
                         <p class="mb60 mt10">We will catch you as early as we receive the message</p>
                     </div>
                     <div class="form-block">
@@ -115,7 +163,7 @@
                                         href="javascript:void(0)">Terms &amp; Conditions</a> of Business Name.</label>
                             </div>
                             <button type="submit" id="form-submit" class="btn lnk btn-main bg-btn">Submit <span
-                                    class="circle"></span>Submit</button>
+                                    class="circle"></span></button>
                             <div id="msgSubmit" class="h3 text-center hidden"></div>
                             <div class="clearfix"></div>
                             <p class="trm"><i class="fas fa-lock"></i>We hate spam, and we respect your privacy.</p>

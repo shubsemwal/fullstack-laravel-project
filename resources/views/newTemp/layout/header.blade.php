@@ -23,134 +23,149 @@
                     <!-- </ul> -->
                 <!-- </div> -->
             </div>
-            <div class="custom-nav" role="navigation">
-                <ul class="nav-list onepge">
-                    <li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
-                    <li class="position-relative"><a href="{{ route('about') }}" class="menu-links">About</a></li>
-                    <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">Services</a>
-                        <div class="dropdown-menu mega-menu shadow ">
-                            <div class="row">
-                                <!-- Heading 1 -->
-                                <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">Web Development</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'custom-software-development'])}}">Custom Software Developement</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'web-app-development-services']) }}">Web App Development Services</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'mobile-app-services']) }}">Mobile App Services</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'php-development-services']) }}">PHP Development Services</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'python-development-services']) }}">Python Development Services</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'react-native-development']) }}">React Native Development</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'digital-transformation']) }}">Digital Transformation</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'javascript-development-outsourcing']) }}">JavaScript Development Outsourcing</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'microservices']) }}">Microservices</a></li>
-                                    </ul>
-                                </div>
-                                <!-- Heading 2 -->
-                                <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">Full Stack & Backend</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'full-stack-developer'])}}">Hire Full Stack Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'backend-developer'])}}">Hire Backend Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'dotnet-developer'])}}">Hire .NET Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'php-developer'])}}">Hire PHP Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'python-developer'])}}">Hire Python Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'java-developer'])}}">Hire Java Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'nodejs-developer'])}}">Hire NodeJS Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'laravel-developer'])}}">Hire Laravel Developer</a></li>
-                                    </ul>
-                                </div>
-                                <!-- Heading 3 -->
-                                <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">Data & Analytics</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'testing-qa'])}}">Testing & QA</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'power-bi'])}}">Power BI </a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'iot'])}}">IoT</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'it-infrastructure'])}}">IT Infrastructure</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'software-support-maintenance'])}}">Software Support & Maintenance</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'legacy-app-modernization'])}}">Legacy App Modernization</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'it-outsourcing'])}}">IT Outsourcing</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'golang-development-services'])}}">Golang Development Services</a></li>
-                                    </ul>
-                                </div>
-                                <!-- Heading 4 -->
-                                <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">Industries</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'finance-insurance'])}}">Finance & Insurance</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'healthcare'])}}">Healthcare</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'manufacturing'])}}">Manufacturing</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'retail'])}}">Retail</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'real-estate'])}}">Real Estate</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'logistics-supply-chain'])}}">Logistics & Supply Chain</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'elearning'])}}">eLearning</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'banking'])}}">Banking</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'telemedicine'])}}">Telemedicine</a></li>
-                                    </ul>
-                                </div>
-                                 <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">AI & Data Developers</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'ai-developer'])}}">Hire AI Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'power-bi-developer'])}}">Hire Power BI Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'tableau-developer'])}}">Hire Tableau Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'azure-developer'])}}">Hire Azure Developer</a></li>
-                                    </ul>
-                                </div>
-                                 <div class="col-md-3">
-                                  <h6 class="mega-title mb-1">CLoud</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cloud-solutions'])}}">Cloud Solutions</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'devops'])}}">DevOps</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cloud-ai-services'])}}">Cloud & AI Services</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'site-reliability-engineering'])}}">Site Reliability Engeneering</a></li>
-                                    </ul>  
-                                </div>
-                                 <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">Frontend Developer</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'frontend-developer'])}}">Hire Frontend Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'angular-developer'])}}">Hire Angular Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'reactjs-developer'])}}">Hire ReactJS Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'vuejs-developer'])}}">Hire VueJS Developer</a></li>
-                                    </ul>
-                                </div>
-                                 <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">Mobile App Developers</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'mobile-app-developer'])}}">Hire Mobile App Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'ios-developer'])}}">Hire iOS Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'android-developer'])}}">Hire Android Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'react-native-developer'])}}">Hire React Native Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'flutter-developer'])}}">Hire Flutter Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'xamarin-developer'])}}">Hire Xamarin Developer</a></li>
-                                    </ul>
-                                </div>
-                                 <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">CMS Developers</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cms-developer'])}}">Hire CMS Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'wordpress-developer'])}}">Hire WordPress Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'joomla-developer'])}}">Hire Joomla Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'drupal-developer'])}}">Hire Drupal Developer</a></li>
-                                    </ul>
-                                </div>
-                                 <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">E-Commerce Developer</h6>
-                                    <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'ecommerce-developer'])}}">Hire eCommerce Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'nopcommerce-developer'])}}">Hire nopCommerce Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'shopify-developer'])}}">Hire Shopify Developer</a></li>
-                                    </ul>
+                <div class="custom-nav" role="navigation">
+                    <ul class="nav-list onepge">
+                        <li><a href="{{ route('home') }}" class="menu-links">Home</a></li>
+                        <li class="position-relative"><a href="{{ route('about') }}" class="menu-links">About</a></li>
+                        <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">Services</a>
+                            <div class="dropdown-menu mega-menu shadow ">
+                                <div class="row">
+                                    <!-- Heading 1 -->
+                                    <div class="col-md-3">
+                                        <h6 class="mega-title mb-1">Web Development</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'custom-software-development'])}}">Custom Software Developement</a></li>
+                                            <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'web-app-development-services']) }}">Web App Development Services</a></li>
+                                            <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'mobile-app-services']) }}">Mobile App Services</a></li>
+                                            <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'php-development-services']) }}">PHP Development Services</a></li>
+                                            <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'python-development-services']) }}">Python Development Services</a></li>
+                                            <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'react-native-development']) }}">React Native Development</a></li>
+                                            <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'digital-transformation']) }}">Digital Transformation</a></li>
+                                            <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'javascript-development-outsourcing']) }}">JavaScript Development Outsourcing</a></li>
+                                            <li><a class="dropdown-item" href="{{ route('getServicePageByName', ['serviceName' => 'microservices']) }}">Microservices</a></li>
+                                        </ul>
+                                    </div>
+                                    <!-- Heading 2 -->
+                                    <div class="col-md-3">
+                                        <h6 class="mega-title mb-1">Full Stack & Backend</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'full-stack-developer'])}}">Hire Full Stack Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'backend-developer'])}}">Hire Backend Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'dotnet-developer'])}}">Hire .NET Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'php-developer'])}}">Hire PHP Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'python-developer'])}}">Hire Python Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'java-developer'])}}">Hire Java Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'nodejs-developer'])}}">Hire NodeJS Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'laravel-developer'])}}">Hire Laravel Developer</a></li>
+                                        </ul>
+                                    </div>
+                                    <!-- Heading 3 -->
+                                    <div class="col-md-3">
+                                        <h6 class="mega-title mb-1">Data & Analytics</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'testing-qa'])}}">Testing & QA</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'power-bi'])}}">Power BI </a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'iot'])}}">IoT</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'it-infrastructure'])}}">IT Infrastructure</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'software-support-maintenance'])}}">Software Support & Maintenance</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'legacy-app-modernization'])}}">Legacy App Modernization</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'it-outsourcing'])}}">IT Outsourcing</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'golang-development-services'])}}">Golang Development Services</a></li>
+                                        </ul>
+                                    </div>
+                                    <!-- Heading 4 -->
+                                    <div class="col-md-3">
+                                        <h6 class="mega-title mb-1">Industries</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'finance-insurance'])}}">Finance & Insurance</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'healthcare'])}}">Healthcare</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'manufacturing'])}}">Manufacturing</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'retail'])}}">Retail</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'real-estate'])}}">Real Estate</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'logistics-supply-chain'])}}">Logistics & Supply Chain</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'elearning'])}}">eLearning</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'banking'])}}">Banking</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'telemedicine'])}}">Telemedicine</a></li>
+                                        </ul>
+                                    </div>
+                                    
                                 </div>
                             </div>
-                        </div>
-                    </li>
-                    <li><a href="{{ route('getJobs') }}" class="menu-links">Career</a></li>
-                    <li><a href="{{ route('team') }}" class="menu-links">Team</a></li>
-                    <li><a href="{{ route('contact') }}" class="menu-links">Contact</a></li>
-                </ul>
-            </div>
+                        </li>
+                         <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">DedicatedService</a>
+                            <div class="dropdown-menu mega-menu shadow ">
+                                <div class="row">
+                                    <!-- Heading 1 -->
+                                    <div class="col-md-3">
+                                             <h6 class="mega-title mb-3">AI & Data Developers</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'ai-developer'])}}">Hire AI Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'power-bi-developer'])}}">Hire Power BI Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'tableau-developer'])}}">Hire Tableau Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'azure-developer'])}}">Hire Azure Developer</a></li>
+                                        </ul>
+                                    </div>
+                                    <!-- Heading 2 -->
+                                    <div class="col-md-3">
+                                         <h6 class="mega-title mb-3">Cloud</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cloud-solutions'])}}">Cloud Solutions</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'devops'])}}">DevOps</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cloud-ai-services'])}}">Cloud & AI Services</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'site-reliability-engineering'])}}">Site Reliability Engineering</a></li>
+                                        </ul>
+                                    </div>
+                                    <!-- Heading 3 -->
+                                    <div class="col-md-3">
+                                       <h6 class="mega-title mb-3">Frontend Developer</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'frontend-developer'])}}">Hire Frontend Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'angular-developer'])}}">Hire Angular Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'reactjs-developer'])}}">Hire ReactJS Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'vuejs-developer'])}}">Hire VueJS Developer</a></li>
+                                        </ul>
+                                    </div>
+                                    <!-- Heading 4 -->
+                                    <div class="col-md-3">
+                                      <h6 class="mega-title mb-3">Mobile App Developers</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'mobile-app-developer'])}}">Hire Mobile App Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'ios-developer'])}}">Hire iOS Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'android-developer'])}}">Hire Android Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'react-native-developer'])}}">Hire React Native Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'flutter-developer'])}}">Hire Flutter Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'xamarin-developer'])}}">Hire Xamarin Developer</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="row">
+                                    <!-- CMS Developers -->
+                                    <div class="col-md-3 col-sm-6 mb-4">
+                                        <h6 class="mega-title mb-3">CMS Developers</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cms-developer'])}}">Hire CMS Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'wordpress-developer'])}}">Hire WordPress Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'joomla-developer'])}}">Hire Joomla Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'drupal-developer'])}}">Hire Drupal Developer</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <!-- E-Commerce Developer -->
+                                    <div class="col-md-3 col-sm-6 mb-4">
+                                        <h6 class="mega-title mb-3">E-Commerce Developer</h6>
+                                        <ul class="mega-list list-unstyled">
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'ecommerce-developer'])}}">Hire eCommerce Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'nopcommerce-developer'])}}">Hire nopCommerce Developer</a></li>
+                                            <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'shopify-developer'])}}">Hire Shopify Developer</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li><a href="{{ route('getJobs') }}" class="menu-links">Career</a></li>
+                        <li><a href="{{ route('team') }}" class="menu-links">Team</a></li>
+                        <li><a href="{{ route('contact') }}" class="menu-links">Contact</a></li>
+                    </ul>
+                </div>
            
         </div>
         <!--Mobile Menu-->
@@ -274,7 +289,7 @@
                                     <ul class="mega-list list-unstyled">
                                         <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'ecommerce-developer'])}}">Hire eCommerce Developer</a></li>
                                         <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'nopcommerce-developer'])}}">Hire nopCommerce Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'shopify-developer'])}}"> Hire Shopify Developer</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'shopify-developer'])}}">Hire Shopify Developer</a></li>
                                     </ul>
                                 </div>
                 </div>
