@@ -47,12 +47,16 @@
                                 </div>
                                 <!-- Heading 2 -->
                                 <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">CLoud</h6>
+                                    <h6 class="mega-title mb-1">Full Stack & Backend</h6>
                                     <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cloud-solutions'])}}">Cloud Solutions</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'devops'])}}">DevOps</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cloud-ai-services'])}}">Cloud & AI Services</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'site-reliability-engineering'])}}">Site Reliability Engeneering</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'full-stack-developer'])}}">Hire Full Stack Developer</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'backend-developer'])}}">Hire Backend Developer</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'dotnet-developer'])}}">Hire .NET Developer</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'php-developer'])}}">Hire PHP Developer</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'python-developer'])}}">Hire Python Developer</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'java-developer'])}}">Hire Java Developer</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'nodejs-developer'])}}">Hire NodeJS Developer</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'laravel-developer'])}}">Hire Laravel Developer</a></li>
                                     </ul>
                                 </div>
                                 <!-- Heading 3 -->
@@ -94,17 +98,13 @@
                                     </ul>
                                 </div>
                                  <div class="col-md-3">
-                                    <h6 class="mega-title mb-1">Full Stack & Backend</h6>
+                                  <h6 class="mega-title mb-1">CLoud</h6>
                                     <ul class="mega-list list-unstyled">
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'full-stack-developer'])}}">Hire Full Stack Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'backend-developer'])}}">Hire Backend Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'dotnet-developer'])}}">Hire .NET Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'php-developer'])}}">Hire PHP Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'python-developer'])}}">Hire Python Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'java-developer'])}}">Hire Java Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'nodejs-developer'])}}">Hire NodeJS Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'laravel-developer'])}}">Hire Laravel Developer</a></li>
-                                    </ul>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cloud-solutions'])}}">Cloud Solutions</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'devops'])}}">DevOps</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'cloud-ai-services'])}}">Cloud & AI Services</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'site-reliability-engineering'])}}">Site Reliability Engeneering</a></li>
+                                    </ul>  
                                 </div>
                                  <div class="col-md-3">
                                     <h6 class="mega-title mb-1">Frontend Developer</h6>
@@ -140,7 +140,7 @@
                                     <ul class="mega-list list-unstyled">
                                         <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'ecommerce-developer'])}}">Hire eCommerce Developer</a></li>
                                         <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'nopcommerce-developer'])}}">Hire nopCommerce Developer</a></li>
-                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'shopify-developer'])}}"> Hire Shopify Developer</a></li>
+                                        <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'shopify-developer'])}}">Hire Shopify Developer</a></li>
                                     </ul>
                                 </div>
                             </div>
