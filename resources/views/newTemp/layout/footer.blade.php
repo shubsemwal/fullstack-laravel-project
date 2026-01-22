@@ -19,7 +19,7 @@
             </div>
         </div>
     </div>
-     <div class="footer-brands">
+     <!-- <div class="footer-brands">
         <div class="container">
             <div class="row">
                 <div class="col-lg-4 v-center">
@@ -38,7 +38,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> -->
     <div class="footer-row2">
         <div class="container">
             <div class="row justify-content-between">
@@ -56,11 +56,15 @@
                         </li>
                         <li>
                             <span><i class="fas fa-phone-alt"></i></span>
-                            <p>Phone <span> <a href="tel:+10000000000">+1 0000 000 000</a></span></p>
+                            <p>Phone <span> <a href="tel:+10000000000">+91 9373066082,</br>+91 7387966157</a></span></p>
                         </li>
                         <li>
                             <span><i class="fas fa-map-marker-alt"></i></span>
-                            <p>Address <span> 123 Business Centre London SW1A 1AA</span></p>
+                            <p>Address 1: <span>Pune office: S/No 30/4A 1 1, Amar tech center , Pune Nagar Rd, Ramwadi, Viman Nagar, Pune, Maharashtra 411014</span></p>
+                        </li>
+                        <li>
+                            <span><i class="fas fa-map-marker-alt"></i></span>
+                            <p>Address 2: <span>Jodhpur office: Plot No 270, Mahadev Nagar , Gayatri Nagar, Pal Road. Jodhpur , Rajasthan 342008</span></p>
                         </li>
                     </ul>
                 </div>

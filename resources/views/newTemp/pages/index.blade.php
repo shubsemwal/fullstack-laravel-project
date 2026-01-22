@@ -397,7 +397,7 @@
 </section>
 <!--End why choose-->
 <!--Start Portfolio-->
-<section class="portfolio-section pad-tb" id="work">
+<!-- <section class="portfolio-section pad-tb" id="work">
     <div class="container">
         <div class="row justify-content-center ">
             <div class="col-lg-8">
@@ -476,7 +476,7 @@
             </div>
         </div>
     </div>
-</section>
+</section> -->
 <!--End Portfolio-->
 
 <!-- languagesSection-->
@@ -687,7 +687,7 @@
     </div>
 </section> -->
 <!--End Clients-->
-<!--Start Badges-->
+<!-- Start Badges
 <section class="badges-section pad-tb">
     <div class="container">
         <div class="row justify-content-center">
@@ -732,7 +732,7 @@
             </div>
         </div>
     </div>
-</section>
+</section> -->
 <!--End Badges-->
 <!--Start work-category-->
 <section class="work-category pad-tb">

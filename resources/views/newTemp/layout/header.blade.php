@@ -92,7 +92,7 @@
                                 </div>
                             </div>
                         </li>
-                         <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">DedicatedService</a>
+                         <li class="dropdown position-relative"><a href="{{ route('services') }}" class="menu-links">Hire-Dedicated-Services</a>
                             <div class="dropdown-menu mega-menu shadow ">
                                 <div class="row">
                                     <!-- Heading 1 -->
