@@ -613,7 +613,7 @@ div.custom-nav>ul>li.sbmenu>a:after {
     font-family: Poppins, sans-serif;
     font-weight: 500;
     padding: 0 25px;
-    line-height: 20px;
+    line-height: 95px;
     text-transform: uppercase;
     position: relative
 }
@@ -9163,8 +9163,7 @@ html body .title-hero p {
 }
 
 .custom-nav .nav-list {
-    display: flex;
-    align-items: center
+   width: max-content;
 }
 
 .active-dark footer .ftr-brand-pp .f-dark-logo {
