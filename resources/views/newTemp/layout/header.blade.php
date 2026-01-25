@@ -241,7 +241,7 @@
                                 <div class="row">
                                     <!-- Heading 1 -->
                                     <div class="col-md-3">
-                                             <h6 class="mega-title mb-3">AI & Data Developers</h6>
+                                        <h6 class="mega-title mb-3">AI & Data Developers</h6>
                                         <ul class="mega-list list-unstyled">
                                             <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'ai-developer'])}}">Hire AI Developer</a></li>
                                             <li><a class="dropdown-item" href="{{route('getServicePageByName', ['serviceName' => 'power-bi-developer'])}}">Hire Power BI Developer</a></li>

@@ -12,7 +12,9 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('products', function (Blueprint $table) {
-            $table->foreignId('main_category_id')->nullable()->constrained()->onDelete('cascade');
+           $table->foreignId('product_sub_category_id')
+      ->constrained()
+      ->cascadeOnDelete();
         });
     }
 
