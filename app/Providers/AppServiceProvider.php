@@ -1,13 +1,11 @@
 <?php
+
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
-use App\Models\Distributor;
-use App\Models\MainCategory;
 use Illuminate\Support\Facades\View;
-use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Request;
-use Illuminate\Support\Facades\Cache;
+use App\Models\ServiceItem;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -20,24 +18,46 @@ class AppServiceProvider extends ServiceProvider
     {
         if (!Request::is('admin*')) {
             View::composer('*', function ($view) {
-                $ip = Request::ip();
-                $country = Cache::remember("country_for_ip_$ip", now()->addHours(24), function () use ($ip) {
-                    try {
-                        $response = Http::timeout(4)->get("https://api.iping.cc/v1/query?ip=$ip&language=en");
-                        return $response->json('data.country') ?? 'India';
-                    } catch (\Exception $e) {
-                        return 'India';
-                    }
-                });
+                // Load "Services" menu with 3 levels
+                $serviceMenus = ServiceItem::where('level', 'main_service')
+                    ->where('is_active', true)
+                    ->where('menu_type', 'services')
+                    ->orderBy('order')
+                    ->with([
+                        'children' => function ($q) {
+                            $q->where('is_active', true)
+                              ->orderBy('order')
+                              ->with([
+                                  'children' => function ($q2) {
+                                      $q2->where('is_active', true)
+                                         ->orderBy('order');
+                                  }
+                              ]);
+                        }
+                    ])
+                    ->get();
 
-                $distributor = Distributor::where('country', $country)->first()
-                    ?? Distributor::where('country', 'India')->first();
-                $mainCategories = MainCategory::with('productCategories.subcategories')->get();
+                // Load "Hire Dedicated Services" menu with 3 levels
+                $hireDedicatedMenus = ServiceItem::where('level', 'main_service')
+                    ->where('is_active', true)
+                    ->where('menu_type', 'hire_dedicated')
+                    ->orderBy('order')
+                    ->with([
+                        'children' => function ($q) {
+                            $q->where('is_active', true)
+                              ->orderBy('order')
+                              ->with([
+                                  'children' => function ($q2) {
+                                      $q2->where('is_active', true)
+                                         ->orderBy('order');
+                                  }
+                              ]);
+                        }
+                    ])
+                    ->get();
 
-                $view->with([
-                    'distributor' => $distributor,
-                    'mainCategories' => $mainCategories,
-                ]);
+                $view->with('serviceMenus', $serviceMenus);
+                $view->with('hireDedicatedMenus', $hireDedicatedMenus);
             });
         }
     }
